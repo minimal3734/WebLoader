@@ -34,9 +34,17 @@ function normalize(value: string) {
     .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 }
 
+// The forum handle, release name and repository owner can all be different.
+const authorAliases: Record<string, string[]> = {
+  bento909: ['Benjamin Thomas'],
+  dbx: ['MonCalamari'],
+  drelva: ['Rafael Cruz', 'rafaelcruz314', 'Zzzzzpt'],
+  waftlord: ['wftlrd', 'waft soft'],
+};
+
 function searchText(machine: Machine) {
   const fields = [machine.title, machine.code, machine.type, machine.manufacturer,
-    machine.name, machine.category, machine.key, ...machine.keywords];
+    machine.name, machine.category, machine.key, ...(authorAliases[machine.manufacturer] ?? []), ...machine.keywords];
   return fields.map(field => {
     const words = normalize(field);
     return words + ' ' + words.replaceAll(' ', '');

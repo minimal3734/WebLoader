@@ -1,6 +1,6 @@
 # Machinedrum WebLoader
 
-Browse 165 MDS User Machines, view their descriptions, and load them into
+Browse 213 MDS User Machines by seven authors, view their descriptions, and load them into
 **MDX X.20** over WebMIDI. The **Wavetables** view supports
 individual tables and original sample packs for WTB-03 and WTB-04.
 
@@ -187,6 +187,21 @@ The static build is in `artifacts/site/`; preview runs at
 Pushes to `main` run the tests, build, and Pages deployment.
 
 ## Library and sources
+
+The [credits and sources](CREDITS.md) list all seven authors. Search also
+recognizes forum handles such as BenjaminThomas and rafaelcruz314. The two
+SMP-G2 packages share a device code. Select **murdenihcam** for the original
+or **drelva** for the version with sample names and pitch compensation.
+Drum banks contain independent voices and can be loaded individually.
+
+The [community manifest](scripts/data/community.json) records the source URL
+and SysEx SHA-256 by author and device code. For a refresh, compare the
+actual download hashes, even if an embedded version has stayed the same.
+Use one active file per author and code. Check the package with both
+decoders, update the reference fixture and lock, and review the matching
+guide. With Playwright and Chrome available, `node scripts/render_community.mjs`
+renders the entries that have a summary and setup. The remaining descriptions
+are original images. Browser rendering is optional for a normal site build.
 
 Add matching `name.syx` and `name.png` files under `machines/<author>/`.
 In that folder, add the device code to `library.json`. Follow the

@@ -66,8 +66,8 @@
   },
   "browser_reference_fixture": {
     "path": "tests/fixtures/catalog-reference.json",
-    "sha256": "843ba0eb5603774dae7da722d9b6c4daa7ce452a55ff417416714a7f7a0116ff",
-    "source": "Python mdlab.protocol reference hashes, content IDs and word counts for 165 machines"
+    "sha256": "f809d13d1ef9e1dbffabd8397648fdda82bc66fd3f5fa9694ecd5250ebe19d25",
+    "source": "Python mdlab.protocol reference hashes, content IDs and word counts for 213 machines"
   },
   "github_pages": {
     "node": "26.12.1",
@@ -249,6 +249,37 @@
       "packer/js/sds.js": "c24a43c99c7394dec719a1ee6c3cc19ceb339eddfb6531cdfd53afaecd78e62a",
       "packer/js/synth.js": "860a47b6cb23d2464fee001df42deaa264a4d72d730ff7bc3b12f1d4ced09ea5",
       "packer/js/worklet.js": "0eb2f4d868ea063cff11602d756020e03b26273406383db3dfb22826d0925334"
+    }
+  },
+  "community_library": {
+    "path": "scripts/data/community.json",
+    "sha256": "a07ed43e18e7fc44e833611993a27935c8b9ca3e0dbe49ab030c90335e9f159c",
+    "scope": "119 unmodified machine downloads. 93 new or revised cards with editorial summaries.",
+    "repositories": {
+      "murdenihcam": {
+        "commit": "d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1",
+        "repo": "murdenihcam/murdenihcam-usr-machines",
+        "date": "2026-12-14T17:08:13Z"
+      },
+      "drelva": {
+        "commit": "70d6b939e0960c5a54b97cb570c2bf169c9fe721",
+        "repo": "Zzzzzpt/Machinedrum-USR-byDrelva",
+        "date": "2026-12-14T09:22:44Z"
+      },
+      "bento909": {
+        "commit": "c3d61367b10b75bc914917f9ce392d7974ea2288",
+        "repo": "bento909/MDX20-User-Machines",
+        "date": "2026-12-12T22:08:17Z"
+      }
+    },
+    "waftlord": {
+      "url": "https://wftlrd.uk/machinedrum-usr/downloads/USR-collection-v1.1.zip",
+      "sha256": "7522ee90c375eb15a2bb9f0e486e49be4b4f09cbb0005ad4b040befcf8b8547c",
+      "machines": 72
+    },
+    "dbx": {
+      "dr": "https://github.com/MonCalamari/DBX-DR/releases/tag/drone-v0.5",
+      "k2": "https://github.com/MonCalamari/DBX-K2/releases/tag/kick2-v0.9"
     }
   }
 }

@@ -1,0 +1,10 @@
+{
+  "NFX-BO": {"title": "Bouncing Ball Delay", "type": "Delay", "keywords": ["bounce", "decaying echoes", "neighbor capture", "reverse"]},
+  "NUW-G8": {"title": "Neighbour User Wave Granulator", "type": "Granular", "keywords": ["neighbor", "freeze", "grain", "12 bit", "granul 8"]},
+  "NUW-JT": {"title": "Overdub Freeze Sampler", "type": "Sampler", "keywords": ["neighbor", "self sampling", "loop", "jitter", "reverse"]},
+  "NUW-TS": {"title": "Tape Speed Sampler", "type": "Sampler", "keywords": ["neighbor", "overdub", "freeze", "pitch bend", "reverse"]},
+  "SYN-GC": {"title": "Group Curated Arpeggiator", "type": "Sequencer", "keywords": ["EDO", "equal divisions", "step list", "arp", "group theory"]},
+  "SYN-GP": {"title": "Group EDO Arpeggiator", "type": "Sequencer", "keywords": ["equal divisions", "octave", "group theory", "arp"]},
+  "SYN-RB": {"title": "Ratio Bounce Arpeggiator", "type": "Sequencer", "keywords": ["just intonation", "ratio", "probability", "arp"]},
+  "SYN-ST": {"title": "Shepard Tone Arpeggiator", "type": "Sequencer", "keywords": ["ratio bounce", "risset", "illusion", "arp"]}
+}

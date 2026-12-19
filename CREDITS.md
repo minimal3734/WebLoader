@@ -1,17 +1,33 @@
 # Credits
 
-The project owner supplied the User Machine library, grouped by author:
+## Machine library
 
-| Author | Machines |
-| --- | ---: |
-| dbx | 2 |
-| jmamma | 55 |
-| minimal | 39 |
-| murdenihcam | 13 |
-| waftlord | 56 |
+| Author | Machines | Collection and source |
+| --- | ---: | --- |
+| bento909 | 8 | [BenjaminThomas · MDX20 User Machines](https://github.com/bento909/MDX20-User-Machines/tree/c3d61367b10b75bc914917f9ce392d7974ea2288) |
+| dbx | 2 | [MonCalamari · DBX](https://moncalamari.github.io/dbx-usr-machines/) · [DR 0.5](https://github.com/MonCalamari/DBX-DR/releases/tag/drone-v0.5) · [K2 0.9](https://github.com/MonCalamari/DBX-K2/releases/tag/kick2-v0.9) |
+| drelva | 22 | [Rafael Cruz · rafaelcruz314 · Drelva source](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva/tree/70d6b939e0960c5a54b97cb570c2bf169c9fe721) |
+| jmamma | 55 | [X.20-C library](machines/jmamma/README.md) |
+| minimal | 39 | [MDLab snapshot](machines/minimal/README.md) |
+| murdenihcam | 15 | [USR machines](https://murdenihcam.github.io/murdenihcam-usr-machines/) · [Source](https://github.com/murdenihcam/murdenihcam-usr-machines/tree/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1) |
+| waftlord | 72 | [waft soft · wftlrd USR machines](https://wftlrd.uk/machinedrum-usr/) · USR collection v1.1 |
 
-SysEx files are unchanged. PNG files from dbx, murdenihcam, and waftlord are
-also unchanged originals. The jmamma images were generated from the supplied
+The [community manifest](scripts/data/community.json) identifies the original
+downloads by URL and SHA-256. Individual SysEx files retain their original
+bytes. WebLoader adds version suffixes to the murdenihcam filenames. The two
+DBX images and 24 unchanged waftlord images are the supplied originals.
+The other community cards combine editorial guides with package defaults.
+
+Copyright © 2026 murdenihcam. See the [author's notice](machines/murdenihcam/NOTICE.md).
+The murdenihcam and Drelva collections are distributed under the
+[GNU GPL version 3](licenses/GPL-3.0.txt) or later as described by their authors.
+The source links above point to the exact revisions used. Drelva's SMP-G2
+is Rafael Cruz's modification of murdenihcam's earlier E12 granulator.
+See the [modification history and notice](machines/drelva/SMP-G2-NOTICE.md).
+Both the current original and the independent modification are included.
+No demo audio is included.
+
+The jmamma images were generated from the supplied
 `USR-Machines/README.txt` and package metadata in the local X.20-C collection.
 See [sources and generation](machines/jmamma/README.md).
 

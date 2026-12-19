@@ -200,6 +200,13 @@ function renderDetail() {
     $('show-image').insertAdjacentHTML('beforebegin', '<button id="wave-shortcut">Browse wavetables →</button>');
     $('wave-shortcut').onclick = () => $('view-waves').click();
   }
+  const credits = document.createElement('a');
+  credits.href = 'https://github.com/minimal3734/WebLoader/blob/main/CREDITS.md';
+  credits.textContent = 'Sources and licenses';
+  credits.target = '_blank';
+  credits.rel = 'noopener noreferrer';
+  credits.className = 'credits-link';
+  $('detail-content').append(credits);
   $('show-image').onclick = () => navigation?.open({ view: mobileView, machine: m.key, image: true });
   $('send-sysex').onclick = () => reviewSysex(m);
   $('add-job').onclick = () => requestPlacement(m, Number($<HTMLSelectElement>('target-slot').value));

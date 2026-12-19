@@ -1,0 +1,783 @@
+{
+  "bento909/NFX-BO": {
+    "file": "bento909/NFX-BO.syx",
+    "sha256": "9af4642bdfac369483a70ee6395c13be4f66106877aa6a40c1c740dbf32490df",
+    "url": "https://raw.githubusercontent.com/bento909/MDX20-User-Machines/c3d61367b10b75bc914917f9ce392d7974ea2288/NFX-BO/NFX-BO.syx",
+    "summary": "A trig captures the preceding tracks and starts a bounce whose repeats change spacing and fade away.",
+    "setup": "Place after one or two sources. Set NBAL for the input blend, RATE and BEND for the bounce, then try RVRS on selected trigs."
+  },
+  "bento909/NUW-G8": {
+    "file": "bento909/NUW-G8.syx",
+    "sha256": "0d3f968f3d99806326f5c988c2066c1dfa74f8dc3e6849ae407c52df9424b460",
+    "url": "https://raw.githubusercontent.com/bento909/MDX20-User-Machines/c3d61367b10b75bc914917f9ce392d7974ea2288/NUW-G8/NUW-G8.syx",
+    "summary": "Builds a repeating grain from a short 12-bit recording. GRAN and SHFT change how it steps through that recording.",
+    "setup": "Put the sources on the preceding tracks. Trig with REC up, then back it off to keep the sound. Lock PTCH for a melody."
+  },
+  "bento909/NUW-JT": {
+    "file": "bento909/NUW-JT.syx",
+    "sha256": "3305c2a6f86a31e80ab56a3f690abb07cd7032f46a4c668b6ed6067aa9412e70",
+    "url": "https://raw.githubusercontent.com/bento909/MDX20-User-Machines/c3d61367b10b75bc914917f9ce392d7974ea2288/NUW-JT/NUW-JT.syx",
+    "summary": "Replays a captured fragment on each trig. REC blends new audio into the buffer, and JITR adds variation.",
+    "setup": "Place after the two tracks you want to sample. Set NBAL, capture a hit and turn REC down to hold it. Experiment with STRT, LOOP and RVRS."
+  },
+  "bento909/NUW-TS": {
+    "file": "bento909/NUW-TS.syx",
+    "sha256": "cf04178cfb7ff6c4cc3427d064467b39a8d7bf09c301fd89cf240024b71642f8",
+    "url": "https://raw.githubusercontent.com/bento909/MDX20-User-Machines/c3d61367b10b75bc914917f9ce392d7974ea2288/NUW-TS/NUW-TS.syx",
+    "summary": "A variation on the overdub sampler with tape-style playback speed. Changing SPED bends the pitch of the recorded sound.",
+    "setup": "Mix the two preceding tracks with NBAL. Record on a trig, reduce REC and lock SPED at different positions to bend the loop."
+  },
+  "bento909/SYN-GC": {
+    "file": "bento909/SYN-GC.syx",
+    "sha256": "a3bf2a4bc1a19342b66a65c8d5b1143e9ab037a7f0ac15fbb25be53477802389",
+    "url": "https://raw.githubusercontent.com/bento909/MDX20-User-Machines/c3d61367b10b75bc914917f9ce392d7974ea2288/SYN-GC/SYN-GC.syx",
+    "summary": "An arpeggiator that picks its intervals from a curated set of 13 step sizes within an equal division of the octave.",
+    "setup": "Choose the tuning with GRP, then contrast STP1 and STP2. Raise PROB to hear more pitch changes. Try SYN-GP for direct step control."
+  },
+  "bento909/SYN-GP": {
+    "file": "bento909/SYN-GP.syx",
+    "sha256": "9069d3d60ceba6015baa9ecefe57b312b71cda6d41a726d7dc30d2b342f00c65",
+    "url": "https://raw.githubusercontent.com/bento909/MDX20-User-Machines/c3d61367b10b75bc914917f9ce392d7974ea2288/SYN-GP/SYN-GP.syx",
+    "summary": "Each pitch move adds a signed number of steps within an equally divided octave. Successive moves stay in the selected tuning.",
+    "setup": "Choose GRP, set opposing intervals on STP1 and STP2 and tune BASE. Use ARAT for the speed of the sequence."
+  },
+  "bento909/SYN-RB": {
+    "file": "bento909/SYN-RB.syx",
+    "sha256": "9e570e4976845d2926dd20ff20f045755db091cff26a1655fbe2bfe799ea35ce",
+    "url": "https://raw.githubusercontent.com/bento909/MDX20-User-Machines/c3d61367b10b75bc914917f9ce392d7974ea2288/SYN-RB/SYN-RB.syx",
+    "summary": "A synth that builds a pitch path by multiplying the last note by a ratio. Probability changes the route through the notes.",
+    "setup": "Start a long note with BASE low. Set RAT1 and RAT2 to different intervals and adjust PROB and ARAT to vary the pattern."
+  },
+  "bento909/SYN-ST": {
+    "file": "bento909/SYN-ST.syx",
+    "sha256": "cffadf32380b2c52687cda3f13b373223f564d6350554af917e4346d25c763f3",
+    "url": "https://raw.githubusercontent.com/bento909/MDX20-User-Machines/c3d61367b10b75bc914917f9ce392d7974ea2288/SYN-ST/SYN-ST.syx",
+    "summary": "Layers octave-related tones over a ratio-based arpeggio for a Shepard tone effect. Repeating pitch moves can suggest a continuous climb.",
+    "setup": "Set the starting note with BASE. Try a slow ARAT and two rising ratios. Change WAVE while the sequence runs."
+  },
+  "dbx/DBX-DR": {
+    "file": "dbx/drone-0.5.syx",
+    "sha256": "77192d351018df8359fe4fa5c9cd7238fa876e7e2dedec03d345a5bd1d597e05",
+    "url": "https://github.com/MonCalamari/DBX-DR/releases/download/drone-v0.5/drone-0.5.syx"
+  },
+  "dbx/DBX-K2": {
+    "file": "dbx/kick2-0.9.slot1.syx",
+    "sha256": "379256024b58fa8bd302f161a6cc4a9cac0d5c9eb65ae5485651a50271ad38e8",
+    "url": "https://github.com/MonCalamari/DBX-K2/releases/download/kick2-v0.9/kick2-0.9.slot1.syx"
+  },
+  "drelva/DRV-AT": {
+    "file": "drelva/DRV-AT_v0.8.syx",
+    "sha256": "e56d16490504af4b365694624ea4b3220d1378e1ee11714fa5e90533eb6237ae",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/DRV-AT_v0.8.syx",
+    "summary": "A mono voice inspired by the SH-101 with saw and pulse shapes, a square sub and a resonant filter.",
+    "setup": "Set KEY and SCAL, then write notes as PTCH locks. Add SUB for weight and shorten DEC for plucks."
+  },
+  "drelva/DRV-BL": {
+    "file": "drelva/DRV-BL_v0.5.syx",
+    "sha256": "5338b654ddbf4ca475e4d13307d2dabefb3a0a1e1abaa4a89f3e222b5ac5a11f",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/DRV-BL_v0.5.syx",
+    "summary": "A two-operator FM voice with a bright attack that settles towards a sine. RATI sets the harmonic relationship.",
+    "setup": "Start with a short FDEC and a longer DEC. Lock FM to put bright accents into a tuned pattern."
+  },
+  "drelva/DRV-BR": {
+    "file": "drelva/DRV-BR_v0.2.syx",
+    "sha256": "7aad6d54d648259748b37c1223e7aa8468287ed8273b051edd2e129ef6fe8ead",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/DRV-BR_v0.2.syx",
+    "summary": "Six oscillators move together in a slowly swelling drone. BRTH shapes the breathing motion.",
+    "setup": "Set a close interval with INTV, widen SPRD gradually and adjust CUT to bring out the upper voices."
+  },
+  "drelva/DRV-ER": {
+    "file": "drelva/DRV-ER_v0.1.syx",
+    "sha256": "4b463c41762e0da6bf08fc7289cee704f787b0ab4e397df9a644ea7241248ff7",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/DRV-ER_v0.1.syx",
+    "summary": "Sine and sub tones run through saturation and a four-pole low-pass filter. GRIT roughens the pitch.",
+    "setup": "Open LPF with FENV for a brief attack, then raise SUB to fill out the decay."
+  },
+  "drelva/DRV-NL": {
+    "file": "drelva/DRV-NL_v0.1.syx",
+    "sha256": "4ac2764305013a95faab5c7726f249e7d4156a1c8ada1fb73aa76cc75a7d0851",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/DRV-NL_v0.1.syx",
+    "summary": "A lighter noise sweep with rise and fall modes. The motion follows a count of incoming trigs.",
+    "setup": "Select MODE and set LEN to match your trig pattern. Reverse the direction or change CURV for the next phrase."
+  },
+  "drelva/DRV-NS": {
+    "file": "drelva/DRV-NS_v0.2.syx",
+    "sha256": "a7e112bec2c6b3cfe10978c1ddeeb5b1bcb72316da0c0a954f881339d091ec1f",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/DRV-NS_v0.2.syx",
+    "summary": "Sweeps filtered noise across a sequence of trigs. Modes include rises, falls, swells and short hits.",
+    "setup": "Match LEN to the number of gaps between trigs. Use FROM and TO for the range and STUT for rhythmic breaks."
+  },
+  "drelva/DRV-PU": {
+    "file": "drelva/DRV-PU_v0.2.syx",
+    "sha256": "42d2e5b97fa01a66dec53d8f83f7aca0577c7b6ad7744a797744b4807d988c01",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/DRV-PU_v0.2.syx",
+    "summary": "A pulse oscillator combines hard sync, ring modulation and pulse-width movement for bright electronic tones.",
+    "setup": "Choose KEY and SCAL, then lock PTCH. Try narrow PW and raise PWM before adding SYNC or RING."
+  },
+  "drelva/DRV-PZ": {
+    "file": "drelva/DRV-PZ_v0.2.syx",
+    "sha256": "4c61a2ea01fd22f7d00e6420474d12c3d4edbb11f7f0a9b6c48889cd1a407725",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/DRV-PZ_v0.2.syx",
+    "summary": "A Bastl Pizza inspired voice pairs phase modulation with a sine wavefolder. Harmonics change as the envelope moves.",
+    "setup": "Set RATI and FM for the initial spectrum. Add FOLD for extra edges and tame the top end with LPF."
+  },
+  "drelva/DRV-RS": {
+    "file": "drelva/DRV-RS_v0.4.syx",
+    "sha256": "513bd1fada307efd3c97bd742a613a841be9e725bd67ad295a1b6662480e3796",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/DRV-RS_v0.4.syx",
+    "summary": "Two detuned saws beat against a steady sine bass. The filter envelope shapes the upper layer.",
+    "setup": "Start low on PTCH and adjust DTUN until the beat fits the groove. Use ENV and DEC to define the attack."
+  },
+  "drelva/DRV-SI": {
+    "file": "drelva/DRV-SI_v0.9.syx",
+    "sha256": "d28ceb7a8fd590842acb7e8ce8afde181359195611d71adb92ea42b4968ea681",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/DRV-SI_v0.9.syx",
+    "summary": "Fills the space between kicks with a rolling bass pattern. GRV and VAR change the rhythm while PUMP shapes the gaps.",
+    "setup": "Place after the kick and trig on each beat, for example steps 1, 5, 9 and 13. Match the length of the rumble with TAIL."
+  },
+  "drelva/DRV-ST": {
+    "file": "drelva/DRV-ST_v0.6.syx",
+    "sha256": "f9d6c1dfd80a576fc01e8e5f72e0c3d1b2830cbd68be59da0b767981c87e43bc",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/DRV-ST_v0.6.syx",
+    "summary": "A four-voice chord stab with tape-like drift, a sub and a steep low-pass filter. CHRD selects one of eight voicings.",
+    "setup": "Lock PTCH and CHRD for a progression. Use short DEC and add DRIV before opening CUT."
+  },
+  "drelva/DRV-SW": {
+    "file": "drelva/DRV-SW_v0.3.syx",
+    "sha256": "faeb2601270a39e3db4b21ab05e335167ccc6b2bbb605dc36a3eba9bd9adb553",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/DRV-SW_v0.3.syx",
+    "summary": "A cluster of drifting oscillators for slow pads and sustained drones. SPRD determines the width of the cluster.",
+    "setup": "Pick an interval and wave, then lengthen ATK and REL. Raise MOVE for a more animated texture."
+  },
+  "drelva/DRV-WT": {
+    "file": "drelva/DRV-WT_v0.8.syx",
+    "sha256": "a332a36e8e83eed3c565bfdc88cd48b768824444346acef6baa3be7b4acdbf2d",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/DRV-WT_v0.8.syx",
+    "summary": "Two oscillators scan eight built-in banks of eleven waves each. The second oscillator can drift away from the first.",
+    "setup": "Select BANK before playing to allow the waves to build. Animate POS and add DTUN. This voice uses its own tables."
+  },
+  "drelva/EFX-CL": {
+    "file": "drelva/EFX-CL_v0.2.syx",
+    "sha256": "58d03eec0834325715578fc27b156c9b7c779fd96dcb180e4d44a196dfd77eb0",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/EFX-CL_v0.2.syx",
+    "summary": "A bit and sample rate reducer with hard clipping. This lighter version of Crusher leaves out wavefolding.",
+    "setup": "Choose a preceding source with TRK and set its level to zero. Lower BITS or RATE, then trig the envelope and adjust DEC for a brief burst."
+  },
+  "drelva/EFX-CR": {
+    "file": "drelva/EFX-CR_v0.2.syx",
+    "sha256": "5a4b1743bd3416b2d0a47bb6b1c7390801af11b5c388128854aebd9cbfe71127",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/EFX-CR_v0.2.syx",
+    "summary": "Combines bit reduction, sample rate reduction and wavefolding. The envelope can accent individual hits.",
+    "setup": "Select a preceding track with TRK and set its level to zero. Compare low BITS with low RATE, then bring in DRIV and blend with MIX."
+  },
+  "drelva/EFX-EC": {
+    "file": "drelva/EFX-EC_v0.7.syx",
+    "sha256": "696f31aed9b4a13d5c03ca4a817b805de4f4bf9bd4fa3db2d69a74a62cdb0135",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/EFX-EC_v0.7.syx",
+    "summary": "A tempo-based echo with progressively darker repeats. FEEL moves them against the grid.",
+    "setup": "Use TRK to pick a source one to four tracks earlier. Trig on each beat for tempo. Keep FB low at first and mix the dry track separately."
+  },
+  "drelva/EFX-FG": {
+    "file": "drelva/EFX-FG_v0.1.syx",
+    "sha256": "bdc79e658296bfeefdcb78dd6c2375920b7eb206ed7666fc1bf2bde73187d509",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/EFX-FG_v0.1.syx",
+    "summary": "A resonant filter whose envelope opens with each trig. MODE changes the response and DRIV adds grit.",
+    "setup": "Select an earlier track with TRK and set its level to zero. Lock ENV for accents and use ATK and DEC to set the groove."
+  },
+  "drelva/EFX-RN": {
+    "file": "drelva/EFX-RN_v0.2.syx",
+    "sha256": "98fa9d9c2d2b535e6dddca2ef571ccc6c6eb1435490b59aa53177de8c92356be",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/EFX-RN_v0.2.syx",
+    "summary": "Excites three tuned string resonances from an earlier track. A single percussive hit can ring as a chord.",
+    "setup": "Pick a short sound with TRK and set PTCH and CHRD. Start with a brief DEC, then extend it towards a drone."
+  },
+  "drelva/EFX-RV": {
+    "file": "drelva/EFX-RV_v0.7.syx",
+    "sha256": "2c54fae5ca4e0e73794b46f28073f72d930465ae5ea1ae26615624dd6412f937",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/EFX-RV_v0.7.syx",
+    "summary": "A small dark reverb with four input levels. DIRT colours the tail as it builds up.",
+    "setup": "Put the return after its sources. L1 is the closest preceding track. Trig on step 1 to start the effect and increase DEC gradually."
+  },
+  "drelva/EFX-SC": {
+    "file": "drelva/EFX-SC_v0.3.syx",
+    "sha256": "44318d8a1409725780738331213e55d81f592ed6eaa7d87e9b2d498700c0d263",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/EFX-SC_v0.3.syx",
+    "summary": "Applies a triggered dip in level to a mix of up to four preceding tracks. HOLD and REL set the recovery.",
+    "setup": "Set source track levels to zero and blend them with L1 through L4. Trig on kick steps and lock DPTH to vary the pump."
+  },
+  "drelva/SMP-G2": {
+    "file": "drelva/SMP-G2_mod_v0.63.syx",
+    "sha256": "f2bf603d25ad31bfd3127a124ca482552891d44530693c2de372046c4466a6e1",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/SMP-G2_mod_v0.63.syx",
+    "summary": "Rafael Cruz adapted murdenihcam’s E12 granular sampler with named sample selection and pitch compensation across slots.",
+    "setup": "Choose one of 21 internal sounds with SMPL. PTCH 64 restores its original pitch. Use DEC for the grain envelope. The original SMP-G2 is listed separately."
+  },
+  "drelva/SMP-PL": {
+    "file": "drelva/SMP-PL_v1.6.syx",
+    "sha256": "3d3e715ef08acedccb0ef0d6a93d5953fae794247b5cb573a52b898b43173567",
+    "url": "https://raw.githubusercontent.com/Zzzzzpt/Machinedrum-USR-byDrelva/70d6b939e0960c5a54b97cb570c2bf169c9fe721/docs/downloads/SMP-PL_v1.6.syx",
+    "summary": "Plays the 21 internal E12 sounds with variable start position, reverse playback and looping.",
+    "setup": "Choose SMPL and start with PTCH 64 for the original pitch. Try STRT locks or use SCAN to vary the attack."
+  },
+  "murdenihcam/NFX-MO": {
+    "file": "murdenihcam/mo-v0.12.syx",
+    "sha256": "4cbb58f151a6fe6f93675f6f2eeb8136a02c9d7b0101e2f928dfe602c4768e7a",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/NFX-MO/mo.syx",
+    "summary": "Switch between flanging, chorus, doubling and two shifting delays with MODE. Feedback lets a tail from one mode colour the next.",
+    "setup": "Put it after one or two sources. NBAL sets their balance. The effect returns only the processed sound, so use the source tracks for the dry mix."
+  },
+  "murdenihcam/RAM-BR": {
+    "file": "murdenihcam/RAM-BR_U03-v0.5.syx",
+    "sha256": "7858ef92a2e7990acc37c00f130a2bec5f7ac6f84f0fbc8c54b0790472375926",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/RAM-BR/RAM-BR_U03.syx",
+    "summary": "Rolls the end of a live recording. LEN sizes the fragment, RPT sets the repeat count and STEP changes pitch on each pass.",
+    "setup": "Reserve a free UW RAM slot and select INPT. Let audio accumulate before the first trig. Use GATE to separate the hits and FLUX to introduce reversals."
+  },
+  "murdenihcam/RAM-GR": {
+    "file": "murdenihcam/RAM-GR_U11-v0.6.syx",
+    "sha256": "e6b1d927b794b882e0a7688c83f35f2d2eca1a1a4e786701c037cb7a7f6ba5a8",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/RAM-GR/RAM-GR_U11.syx",
+    "summary": "Scatter grains from incoming audio or freeze a short passage and move through it at a different speed.",
+    "setup": "Leave a UW RAM slot free. Start with SCAN at 0 for live delay. Turn it to 64 and trig to hold a position, then move either side to scan."
+  },
+  "murdenihcam/RAM-PS": {
+    "file": "murdenihcam/RAM-PS_U04-v0.3.syx",
+    "sha256": "6990768a1e315aaab1f9da1c3e1e41cbaadd1559bea1914e497415a8f9df4c93",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/RAM-PS/RAM-PS_U04.syx",
+    "summary": "Two pitch shifts draw on the same live recording. Offset the voices with PTCH and PTC2 and space them out with DLAY.",
+    "setup": "Leave a UW RAM slot free. Start with a single input and low feedback. MAIN or ALL can capture the return and shift it again."
+  },
+  "murdenihcam/RAM-ST": {
+    "file": "murdenihcam/RAM-ST_U10-v0.5.syx",
+    "sha256": "58b9e07fc007c245d408073c6ed31a899b750b2868718cca86f7ef873f8e96ca",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/RAM-ST/RAM-ST_U10.syx",
+    "summary": "Stretches a recent recording in short overlapping slices while keeping pitch independent. FLUX varies the splice points.",
+    "setup": "Use a free UW RAM slot. Choose INPT and record in REC before switching to HOLD. Try TIME 42 for half speed or 127 for a freeze."
+  },
+  "murdenihcam/SMP-CO": {
+    "file": "murdenihcam/SMP-CO-v0.4.syx",
+    "sha256": "8886faf6e1f637e42ac7682faf6b526684bfd5315c4f10f64194c7f4312a8a57",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/SMP-CO/SMP-CO.syx",
+    "summary": "Layers copies of a sample at different speeds. MODE switches between pitch scatter and related tunings, with RNGE controlling the spread.",
+    "setup": "Requires UW. Pick a ROM or E12 sound with SMPL. Try a short clap, narrow the playback window and lock RNGE on alternate hits."
+  },
+  "murdenihcam/SMP-G2": {
+    "file": "murdenihcam/SMP-G2_e12-v0.7.syx",
+    "sha256": "3f16706f0a54092603ddadec8eb1ab871cdbd5e3ac28f27406997d8c6dfc1940",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/SMP-GR/SMP-G2_e12.syx",
+    "summary": "Up to three grains read different parts of a sample. SHPE adjusts the fades while DENS and GRAN change how the grains overlap.",
+    "setup": "Choose an internal E12 sound. Trig to pick up a new SMPL value. SCAN 64 holds position. Move it down for reverse motion or up for forward motion."
+  },
+  "murdenihcam/SMP-GM": {
+    "file": "murdenihcam/SMP-GM_rom-v0.7.syx",
+    "sha256": "e5c0b52ed44e0d6e4cba25786b459be2e0a8ed6f2514efd02ecc72c6ca9afefa",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/SMP-GR/SMP-GM_rom.syx",
+    "summary": "Up to three grains read different parts of a sample. SHPE adjusts the fades while DENS and GRAN change how the grains overlap.",
+    "setup": "Select a UW ROM sample. Trig to pick up a new SMPL value. SCAN 64 holds position. Move it down for reverse motion or up for forward motion."
+  },
+  "murdenihcam/SMP-GR": {
+    "file": "murdenihcam/SMP-GR_allbanks-v0.7.syx",
+    "sha256": "efb9521ff966107edeb4aeeb8b3848543f5b496e8cfad6f8c0159748a3448ed0",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/SMP-GR/SMP-GR_allbanks.syx",
+    "summary": "Up to three grains read different parts of a sample. SHPE adjusts the fades while DENS and GRAN change how the grains overlap.",
+    "setup": "Select a ROM or E12 sound on a UW model. Trig to pick up a new SMPL value. SCAN 64 holds position. Move it down for reverse motion or up for forward motion."
+  },
+  "murdenihcam/SMP-S2": {
+    "file": "murdenihcam/SMP-S2_e12-v0.8.syx",
+    "sha256": "4cd992cc9d8e980b677404bea6517b5d10418439e3c412132eba9ec0e723151d",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/SMP-ST/SMP-S2_e12.syx",
+    "summary": "Repeats short sections of a sample to slow it down without lowering its pitch. GRAN sets the splice length.",
+    "setup": "Choose an internal E12 sound. Try TIME 42 for half speed or 127 for a freeze. Shape the tail with the track amp envelope."
+  },
+  "murdenihcam/SMP-SL": {
+    "file": "murdenihcam/SMP-SL-v0.7.syx",
+    "sha256": "b2570e49917f728edc4a00b45068359a747834b0af99a11084554fac89ff6c98",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/SMP-SL/SMP-SL.syx",
+    "summary": "Finds transients and turns a break into playable slices. SLIC sets the slice count and SLNO picks the next fragment.",
+    "setup": "Select a ROM or E12 sound on a UW model. Give the detector a moment after selecting a sound. Lock SLNO across the pattern and use THRS to refine the attacks."
+  },
+  "murdenihcam/SMP-SM": {
+    "file": "murdenihcam/SMP-SM-v0.7.syx",
+    "sha256": "24639af286d4e21593c676c15f0ad1f4f90ebae19c6b7db7d1ec19f3416af05f",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/SMP-SL/SMP-SM.syx",
+    "summary": "Finds transients and turns a break into playable slices. SLIC sets the slice count and SLNO picks the next fragment.",
+    "setup": "Select a UW ROM sample. Give the detector a moment after selecting a sound. Lock SLNO across the pattern and use THRS to refine the attacks."
+  },
+  "murdenihcam/SMP-SN": {
+    "file": "murdenihcam/SMP-SN-v0.7.syx",
+    "sha256": "a485ca3ebb63fd83d068e5db153a46427c87f374135c582586364a69a329cdea",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/SMP-SL/SMP-SN.syx",
+    "summary": "Finds transients and turns a break into playable slices. SLIC sets the slice count and SLNO picks the next fragment.",
+    "setup": "Choose an internal E12 sound. Give the detector a moment after selecting a sound. Lock SLNO across the pattern and use THRS to refine the attacks."
+  },
+  "murdenihcam/SMP-SR": {
+    "file": "murdenihcam/SMP-SR_rom-v0.8.syx",
+    "sha256": "28e2561e48a4d5d59166ca2725485b50001a52393cf39c391f7cd59cc97db7af",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/SMP-ST/SMP-SR_rom.syx",
+    "summary": "Repeats short sections of a sample to slow it down without lowering its pitch. GRAN sets the splice length.",
+    "setup": "Select a UW ROM sample. Try TIME 42 for half speed or 127 for a freeze. Shape the tail with the track amp envelope."
+  },
+  "murdenihcam/SMP-ST": {
+    "file": "murdenihcam/SMP-ST_allbanks-v0.8.syx",
+    "sha256": "482e42512c75b8b132e877be2d0b4df2dc88a21573a69df34ea824bd6fce39ae",
+    "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/SMP-ST/SMP-ST_allbanks.syx",
+    "summary": "Repeats short sections of a sample to slow it down without lowering its pitch. GRAN sets the splice length.",
+    "setup": "Select a ROM or E12 sound on a UW model. Try TIME 42 for half speed or 127 for a freeze. Shape the tail with the track amp envelope."
+  },
+  "waftlord/D11-BD": {
+    "file": "waftlord/D11-BD-v1.0.syx",
+    "sha256": "93469b3abee672713ac62dd22cac694915a84675591ea028f46ff64b417eb6ea",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/D11-BD-v1.0.syx"
+  },
+  "waftlord/D11-CP": {
+    "file": "waftlord/D11-CP-v1.0.syx",
+    "sha256": "9065bc13ba699df3eaaf6f6531162581deff376d7a1031cdd9bc767c1950414f",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/D11-CP-v1.0.syx"
+  },
+  "waftlord/D11-CY": {
+    "file": "waftlord/D11-CY-v1.0.syx",
+    "sha256": "f6e763f820524ac0e9657649cf90e7c576cdbe85e2657c426573c76147ad3e24",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/D11-CY-v1.0.syx"
+  },
+  "waftlord/D11-HH": {
+    "file": "waftlord/D11-HH-v1.0.syx",
+    "sha256": "64eb6d5e905b86dfa3e07b598af68f9a18aef93fb3976eb541f89235d3c1ee76",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/D11-HH-v1.0.syx"
+  },
+  "waftlord/D11-SD": {
+    "file": "waftlord/D11-SD-v1.0.syx",
+    "sha256": "3e49b0847fae196d3887f726148862b563ae3b0ae46a9308ea63db545ec5383d",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/D11-SD-v1.0.syx"
+  },
+  "waftlord/GM-AG": {
+    "file": "waftlord/GM-AG-v1.1.syx",
+    "sha256": "e71733b4c51f7595cdd9708003b2d70db9e3fa5f0d8c44fcc6303f0653ab37bf",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/GM-AG-v1.1.syx",
+    "summary": "A low Digital Gamelan gong with a secondary tone derived from its deepest resonance.",
+    "setup": "Increase RING to hear the beating between strikes. Set BEAT for the extra tone and MALT for a harder attack."
+  },
+  "waftlord/GM-GB": {
+    "file": "waftlord/GM-GB-v1.1.syx",
+    "sha256": "d3b32b488f27d7faeeb7537ad3f150a2d9ecf2a0dd06cb687656874957757c94",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/GM-GB-v1.1.syx",
+    "summary": "A wooden bar voice from Digital Gamelan. The attack and the ringing body respond separately.",
+    "setup": "Set pitch with TUNE. Keep RING short for dry notes and lock HIT and MALT for alternating accents."
+  },
+  "waftlord/GM-KD": {
+    "file": "waftlord/GM-KD-v1.1.syx",
+    "sha256": "0e5ffb7b5d243e07eeba8a717674d288482306d3feeffadbdea3223ae5462d5d",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/GM-KD-v1.1.syx",
+    "summary": "A pitched hand drum from Digital Gamelan. Successive hits excite a body that can continue ringing.",
+    "setup": "Use a short RING and contrast soft HIT values with bright MALT accents. Try TUNE locks to contrast high and low hits."
+  },
+  "waftlord/GM-KT": {
+    "file": "waftlord/GM-KT-v1.1.syx",
+    "sha256": "4e35c7225229683f5bc9e8df9288db9e492960e0838efd68cd22819b3a5abdc1",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/GM-KT-v1.1.syx",
+    "summary": "Three families of kettle gongs share a mallet and a resonant body.",
+    "setup": "Select Kempul, Kenong or Bonang with TYPE. Change DAMP to control how long the upper tones linger."
+  },
+  "waftlord/GM-MB": {
+    "file": "waftlord/GM-MB-v1.1.syx",
+    "sha256": "c212f4552d2236920dbfc19b4039bf2ad5b0270865986b569f63aae1795ec599",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/GM-MB-v1.1.syx",
+    "summary": "Metal bars with two selectable instrument colours and separate control of the strike and decay.",
+    "setup": "Choose Saron or Gender with TYPE. Raise MALT for a brighter strike and use DAMP to soften the tail."
+  },
+  "waftlord/K55-BD": {
+    "file": "waftlord/K55-BD-v1.0.syx",
+    "sha256": "13961d207253f2bb8e26f01d944b16eeffc859e97f0f84410c5c4cc7e8272d44",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/K55-BD-v1.0.syx"
+  },
+  "waftlord/K55-CB": {
+    "file": "waftlord/K55-CB-v1.0.syx",
+    "sha256": "72fd47b7c7fc3bc133f07d6f737db3f489cc3234ce130bbcfb74901c6ea14d3a",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/K55-CB-v1.0.syx"
+  },
+  "waftlord/K55-CG": {
+    "file": "waftlord/K55-CG-v1.0.syx",
+    "sha256": "f9c60209bf2ac48057f2c4bdd4b8a6660716a1d55945afd04d7a83aba7fa4fbd",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/K55-CG-v1.0.syx"
+  },
+  "waftlord/K55-CY": {
+    "file": "waftlord/K55-CY-v1.0.syx",
+    "sha256": "972e5e3e00e283643126f75505cc895faf867f501a2aa68d97e28d21b3f32cb1",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/K55-CY-v1.0.syx"
+  },
+  "waftlord/K55-HH": {
+    "file": "waftlord/K55-HH-v1.0.syx",
+    "sha256": "cf4db969aecc57f8760994461b0a0354db9255e18289b7fb0ff9d809ee146659",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/K55-HH-v1.0.syx"
+  },
+  "waftlord/K55-RS": {
+    "file": "waftlord/K55-RS-v1.0.syx",
+    "sha256": "ab24a6b7c3792222e69caeb7549ca476a2a882a59f77ece9dd8221f9fe0f7d98",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/K55-RS-v1.0.syx"
+  },
+  "waftlord/K55-SD": {
+    "file": "waftlord/K55-SD-v1.0.syx",
+    "sha256": "12be03e6ff9eaeeb938bb68f7c4970b3e9b2754f90683984f28afff1b8acbfc0",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/K55-SD-v1.0.syx"
+  },
+  "waftlord/K55-TM": {
+    "file": "waftlord/K55-TM-v1.0.syx",
+    "sha256": "173ee76391bdfb2f515b0832fdb47814a4146110d04effaf4d91716425be6784",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/K55-TM-v1.0.syx"
+  },
+  "waftlord/LXF-DR": {
+    "file": "waftlord/LXF-DR-v1.1.syx",
+    "sha256": "2eb0edc23c2cd3165dce160f767d6419990e905175918b60911777f83a86c533",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/LXF-DR-v1.1.syx",
+    "summary": "A tuned drum with a burst of FM and separate pitch movement in the modulator. The attack ranges from round to hollow.",
+    "setup": "Build the clean body with FM at zero. Increase RATI and FM for texture and use BEND for an upward knock."
+  },
+  "waftlord/LXF-MT": {
+    "file": "waftlord/LXF-MT-v1.1.syx",
+    "sha256": "5840096f2e97b59cf95ddb1684beb1dd462f969d9ea6846cbe54c4b1bfb0cc66",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/LXF-MT-v1.1.syx",
+    "summary": "Two modulators create metallic partials around the carrier. SPRD moves their pitches in opposite directions.",
+    "setup": "Set RAT1 and RAT2 for different resonances. Add each FM amount separately and raise SPRD to roughen the tail."
+  },
+  "waftlord/LXF-SN": {
+    "file": "waftlord/LXF-SN-v1.1.syx",
+    "sha256": "80379e03229aa53db74679fc02483d4ced8ca8201ced6711c891d0f55350c54e",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/LXF-SN-v1.1.syx",
+    "summary": "Combines a pitched centre and a noise burst. Separate controls shape the sweep and the noise decay.",
+    "setup": "Use MIX to hear the tone at zero or the noise at 127. Set NDEC for the wires, blend the layers and add SNAP."
+  },
+  "waftlord/MP7-BD": {
+    "file": "waftlord/MP7-BD-v1.0.syx",
+    "sha256": "025715c69f73638821004235c147079cf02368b13d45d1c9d0f2d89e0a4ecbe6",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/MP7-BD-v1.0.syx"
+  },
+  "waftlord/MP7-CB": {
+    "file": "waftlord/MP7-CB-v1.0.syx",
+    "sha256": "49e3872a2644b693e801d1973aebc9c64bb9034a04f239460dd1abde7bcef381",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/MP7-CB-v1.0.syx"
+  },
+  "waftlord/MP7-CL": {
+    "file": "waftlord/MP7-CL-v1.0.syx",
+    "sha256": "424a2692357cc5033b67fef76aabcf866426929d1a54cabc195f7296648b0db9",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/MP7-CL-v1.0.syx"
+  },
+  "waftlord/MP7-GU": {
+    "file": "waftlord/MP7-GU-v1.0.syx",
+    "sha256": "aa930cd4288357f3b1b9c89da5af39a813178a7086328a69f9b4240e92f93cf6",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/MP7-GU-v1.0.syx"
+  },
+  "waftlord/MP7-NZ": {
+    "file": "waftlord/MP7-NZ-v1.1.syx",
+    "sha256": "1ce558558ef4f3b34b36f618a08883ae1f9556bb710acaa527635e571668427b",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/MP7-NZ-v1.1.syx",
+    "summary": "Mini Pops metal percussion with hat, two cymbal settings and tambourine. Noise and attack can be tuned separately.",
+    "setup": "Use TYPE to switch voices per step. Shorten NDEC and raise HPF for a lighter sound."
+  },
+  "waftlord/MP7-PC": {
+    "file": "waftlord/MP7-PC-v1.1.syx",
+    "sha256": "4251b72231a0e29ecaa514619cb12cac8f56e78c144ccc50699ec75447038725",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/MP7-PC-v1.1.syx",
+    "summary": "A set of Mini Pops percussion sounds with a pitched resonator and an adjustable trigger pulse.",
+    "setup": "Switch TYPE between CONG, LB and SB. BEND 64 gives a neutral start. Use HIT locks for dynamics."
+  },
+  "waftlord/MP7-QU": {
+    "file": "waftlord/MP7-QU-v1.1.syx",
+    "sha256": "a3312e57381cf8b898d504792f74146a975adce2d580812475a87c1f81c04163",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/MP7-QU-v1.1.syx",
+    "summary": "A rattling jawbone voice with a pulse train that changes speed over the course of a hit.",
+    "setup": "Set RATE and DUTY for the initial chatter. Use FALL and RSPD to change how the rattle dies away."
+  },
+  "waftlord/MP7-RS": {
+    "file": "waftlord/MP7-RS-v1.1.syx",
+    "sha256": "4e75554c5cd80c124e144a7122a9fee10aa581f64c857bce6b0ba6e455220e98",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/MP7-RS-v1.1.syx",
+    "summary": "A Mini Pops rimshot with a short tick and a pitched body that responds to repeated hits.",
+    "setup": "Tune the body, adjust PULS for the attack and vary the balance with BAL. Add DRIV for sharper accents."
+  },
+  "waftlord/MP7-SN": {
+    "file": "waftlord/MP7-SN-v1.1.syx",
+    "sha256": "7dcfac14fe8a77e1aa99fe88fb083c288a22dbd7e267792483d458de14cde022",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/MP7-SN-v1.1.syx",
+    "summary": "Mini Pops snare colours with separate controls for the ringing shell and the noise burst.",
+    "setup": "Pick TYPE, tune the shell and blend in NOIS. Alternate short and long NDEC settings for accents."
+  },
+  "waftlord/NFX-CM": {
+    "file": "waftlord/NFX-CM-v1.1.syx",
+    "sha256": "b03a55fafcd61594fc810bf56e5c1ce2a9b0147ec0ab0aaa05a7ac74a6d8fb2a",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-CM-v1.1.syx",
+    "summary": "Four moving delay taps thicken nearby tracks. Filtering the feedback changes the colour of the longer tails.",
+    "setup": "Choose a source blend with NBAL. Start with low FB and raise DEP slowly. Use HP and LP to shape the repeats."
+  },
+  "waftlord/NFX-DU": {
+    "file": "waftlord/NFX-DU-v1.1.syx",
+    "sha256": "5dd3b797b8013bfff413fb7cac31bf4323d17bff734bfca8c393668aeec7835c",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-DU-v1.1.syx",
+    "summary": "A tape-style echo spills into a reverb chamber. ECHO and VERB balance the two returns.",
+    "setup": "Place after the sources and select their blend with NBAL. Lock TIME between echoes for pitch bends. Keep FDBK low at first."
+  },
+  "waftlord/NFX-FQ": {
+    "file": "waftlord/NFX-FQ-v1.1.syx",
+    "sha256": "c1ed71f70c5013e6eba9ab7f35a88b738abd60d0bee26c281a849fcbdd5c5353",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-FQ-v1.1.syx",
+    "summary": "Samples the spectrum of the preceding track on a trig. The captured partials can drift or bend away from the original pitch.",
+    "setup": "Trig on a sustained chord with HOLD at 127. Mute the source to hear the frozen sound, then lower HOLD for a fading return."
+  },
+  "waftlord/NFX-FS": {
+    "file": "waftlord/NFX-FS-v1.1.syx",
+    "sha256": "3f0e0fd6d37a0219b6330e2ed531a8b209c7f6d32488839533fba9b9553a9676",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-FS-v1.1.syx",
+    "summary": "Moves the input frequencies up or down by a fixed offset. Feedback can build a rising or falling series of echoes.",
+    "setup": "Select the preceding tracks with NBAL and try small FINE offsets. Start with little FDBK before increasing SHFT."
+  },
+  "waftlord/NFX-GT": {
+    "file": "waftlord/NFX-GT-v1.1.syx",
+    "sha256": "8e3d920d421807c39805c40c73b85bbb484466bc7211f199d0d80f26abb72dac",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-GT-v1.1.syx",
+    "summary": "A key signal opens, shapes or ducks nearby audio. The detector can listen to a separate preceding track.",
+    "setup": "Set the audio blend with NBAL and choose the detector with KEY. Pick MODE, set THR and adjust HOLD and REL to the beat."
+  },
+  "waftlord/NFX-HR": {
+    "file": "waftlord/NFX-HR-v1.1.syx",
+    "sha256": "50217372c798edb33662e7f76446f04b0f8437d3bb6b992e56d95c034b573e52",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-HR-v1.1.syx",
+    "summary": "A chord resonator driven by preceding tracks. It offers 32 chords and eight ways to space their notes.",
+    "setup": "Choose the source with NBAL and tune ROOT. Change CHRD and VOIC on trigs. MORF smooths the pitch moves."
+  },
+  "waftlord/NFX-MR": {
+    "file": "waftlord/NFX-MR-v1.1.syx",
+    "sha256": "f30d8c8151112e42089c8def59f5eeb6b802a2253072b555e6ff9c2136724077",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-MR-v1.1.syx",
+    "summary": "Turns a band of frequencies upside down. Tones move to the opposite side of the centre frequency.",
+    "setup": "Place after the source and set NBAL. Sweep PIVT with a narrow WDTH before widening the reflected band."
+  },
+  "waftlord/NFX-PC": {
+    "file": "waftlord/NFX-PC-v1.1.syx",
+    "sha256": "205b69a18be857dbc67178a0817f185020f4458fbf7873fa70263e59ff977671",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-PC-v1.1.syx",
+    "summary": "A delay that follows pitch and can freeze its recording. The motion can come from a nearby track or the return.",
+    "setup": "Select an empty UW slot R1 or R2 with RAM. Record in LIVE before choosing FRZE. Switching the RAM slot clears the recording."
+  },
+  "waftlord/NFX-RU": {
+    "file": "waftlord/NFX-RU-v1.0.syx",
+    "sha256": "15b9b41977dc443bb3419eb92ba43b637c60f2c33e58994db9a5e68b2153b9c6",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-RU-v1.0.syx"
+  },
+  "waftlord/NFX-VC": {
+    "file": "waftlord/NFX-VC-v1.1.syx",
+    "sha256": "bdbcbcc697765e1438306993f440c8b971bc30a87571bf23783a7a758bde46ea",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-VC-v1.1.syx",
+    "summary": "Sixteen analysis bands transfer the rhythm and tone of a modulator onto a chord or another carrier.",
+    "setup": "Use ROUT to assign both inputs. Try speech on input A with an internal chord, then adjust FORM around 64 and add SIB for clarity."
+  },
+  "waftlord/NFX-VS": {
+    "file": "waftlord/NFX-VS-v1.1.syx",
+    "sha256": "45977c801ac21874528f865ef07f477f4e7ebb6a0789318d9ed0780be4cc210d",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-VS-v1.1.syx",
+    "summary": "Combines compression, slow pitch wobble and fast flutter. WEAR rolls off the high end of the return.",
+    "setup": "Blend the preceding tracks with NBAL. Start with a little WOW, bring in FLUT and adjust both speeds with RATE."
+  },
+  "waftlord/NFX-ZG": {
+    "file": "waftlord/NFX-ZG-v1.1.syx",
+    "sha256": "84ad935e7a40065a8b2aea4fa5ed7ff1feee7fbf3de41880a508aa9837c366bd",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-ZG-v1.1.syx",
+    "summary": "Amplitude and ring modulation driven by an oscillator, a second input or both at once.",
+    "setup": "Place after the source. Pick the internal carrier with CARR to start, then try both sources and vary BLND."
+  },
+  "waftlord/SMP-EL": {
+    "file": "waftlord/SMP-EL-v1.1.syx",
+    "sha256": "b3727824ef6567677f6a4a8c2e6551c7ff0bc3da38ac8615edb84d7d99c41d7d",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SMP-EL-v1.1.syx",
+    "summary": "Plays the internal E12 sounds with a pitch envelope and adjustable start and end points.",
+    "setup": "Pick one of the 21 sounds with E12. Set STRT higher than END for reverse playback and try short BTIM values for a punchy bend."
+  },
+  "waftlord/SMP-LQ": {
+    "file": "waftlord/SMP-LQ-v1.1.syx",
+    "sha256": "08995a3ad0ebb23e2479cee3f67afe4a9822382c85bededb63d0e79dcb3f0621",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SMP-LQ-v1.1.syx",
+    "summary": "A tempo-aware grain player for E12, UW ROM or completed RAM recordings. Pitch and playback speed move independently.",
+    "setup": "Choose SMPL and trim with STRT and END. Cross the endpoints to reverse the phrase or take TIME to zero to hold a grain."
+  },
+  "waftlord/SNS-PC": {
+    "file": "waftlord/SNS-PC-v1.1.syx",
+    "sha256": "c5b131412ad4f6ec98d599da0ba9f04a623c358cc5047518181fbac7214cc817",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SNS-PC-v1.1.syx",
+    "summary": "Six percussion colours with independent pitch motion and digital reduction.",
+    "setup": "Select the voice per trig with HIT. Use BEND and BTIM for the attack and add BRR for a rougher finish."
+  },
+  "waftlord/SNS-PK": {
+    "file": "waftlord/SNS-PK-v1.1.syx",
+    "sha256": "c7133f84f84249ea6ec807a04b36b8c623ad5e884cf90c5637cc37831dd85c58",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SNS-PK-v1.1.syx",
+    "summary": "A collection of thirteen instrument sounds with pitch sweeps and a lo-fi control.",
+    "setup": "Lock SND on different steps, tune with PTCH and shape the pitch movement with SWP before adding BRR."
+  },
+  "waftlord/SY1-BD": {
+    "file": "waftlord/SY1-BD-v1.0.syx",
+    "sha256": "fe6408bcb11222fac25f46177896d78f72e4b48894d80e7430ca42e693573b43",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SY1-BD-v1.0.syx",
+    "summary": "Blends a pitched drum core with noise and distortion. The tonal layer stays present even at high noise settings.",
+    "setup": "Tune the body first and use SWEP and TIME for the attack. Add NOIS for texture before raising DRIV."
+  },
+  "waftlord/SY1-FM": {
+    "file": "waftlord/SY1-FM-v1.0.syx",
+    "sha256": "858885d2e8f9b4b474792d6b157d06ab4c51318c00e13dade7905a10ad146e10",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SY1-FM-v1.0.syx",
+    "summary": "An FM percussion voice whose carrier moves from a triangle to a ramp. RATI sets the spacing of the overtones.",
+    "setup": "Start with low FM and add a short pitch sweep. Turn SHAP to sharpen the edge and lock RATI for different strikes."
+  },
+  "waftlord/SY1-NZ": {
+    "file": "waftlord/SY1-NZ-v1.0.syx",
+    "sha256": "686863c297bb18c05bedf3a132889604f174034017e9d152cd4361c8fcbe9856",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SY1-NZ-v1.0.syx",
+    "summary": "A noise voice with a sweeping resonant filter for brushes, hats and metallic accents.",
+    "setup": "Start with a short TIME, set the colour with COLR and raise RESO until the sweep rings."
+  },
+  "waftlord/SY1-TW": {
+    "file": "waftlord/SY1-TW-v1.0.syx",
+    "sha256": "11d80e9b5f3d4f1105422ce514f9f563d9fc46522e6770def31f4d94d2cf3f89",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SY1-TW-v1.0.syx",
+    "summary": "Two triangles create beating toms and electronic zaps. Their pitch contours can move together or pull apart.",
+    "setup": "Balance the oscillators with BLND. Try a close RATI, then adjust BEND against SWEP to spread the pitch movement."
+  },
+  "waftlord/SYN-AT": {
+    "file": "waftlord/SYN-AT-v1.1.syx",
+    "sha256": "4d50005a790c45a9c7fa14a929c0a0c4eb916a4cefd016ae953e756f414656ca",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-AT-v1.1.syx",
+    "summary": "A four-pole acid filter drives two interacting resonators. XFM changes how strongly they modulate each other.",
+    "setup": "The author recommends U01 on MKI UW with X.20 C. Try XFM 0 and DRIV 30. Recheck CUT, RES and XFM locks in older kits."
+  },
+  "waftlord/SYN-BM": {
+    "file": "waftlord/SYN-BM-v1.1.syx",
+    "sha256": "941a2a7f6d16a19f709b66edf5a0b60712e4141c26b61973ed858ddb7382995d",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-BM-v1.1.syx",
+    "summary": "Bow noise excites four linked resonances. Small pitch differences and slow motion keep the sustained tone moving.",
+    "setup": "Set ROOT and BODY, then increase LINK. Try gentle DRFT and a slow RATE to hear the changing interference."
+  },
+  "waftlord/SYN-C1": {
+    "file": "waftlord/SYN-C1-v1.1.syx",
+    "sha256": "17d175e754255269d581245d624294925e4cbff83c0e746f286a0563d7f96112",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-C1-v1.1.syx",
+    "summary": "A CS01-inspired synth with a filter envelope and pulse-width modulation.",
+    "setup": "Choose WAVE and tune PTCH. Set the filter bite with EGD and DEC. Try PWMS on a square wave."
+  },
+  "waftlord/SYN-CL": {
+    "file": "waftlord/SYN-CL-v1.1.syx",
+    "sha256": "5dee2a5cb167488780058124c28f4b9599e03b07e030ebcb1580b54a752f8387",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-CL-v1.1.syx",
+    "summary": "A melody grows from a repeating cell. Each Machinedrum trig advances the pattern and a phrase can mutate as it repeats.",
+    "setup": "Choose a POOL and set LEN. In LIVE mode start with EVOL at zero, then raise it for changes at phrase boundaries."
+  },
+  "waftlord/SYN-CZ": {
+    "file": "waftlord/SYN-CZ-v1.1.syx",
+    "sha256": "077f722c9f5aa2e607037753201611925346b13d90f2633e280c70da6de0e5ed",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-CZ-v1.1.syx",
+    "summary": "A pair of phase-distortion oscillators produces a changing spectrum. MODE determines how the two signals combine.",
+    "setup": "Select WAVE and add a little DTUN. Animate DCW and TIME to move from soft attacks to brighter shapes."
+  },
+  "waftlord/SYN-DR": {
+    "file": "waftlord/SYN-DR-v1.0.syx",
+    "sha256": "82564b3327405a0c362ca9320c7f0308adcc96d4cc7f3b778409f76643fc5a9e",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-DR-v1.0.syx"
+  },
+  "waftlord/SYN-FR": {
+    "file": "waftlord/SYN-FR-v1.0.syx",
+    "sha256": "e180f53ff23f46b7ac197e6e912b53268a1b3ea5a8a573a13521f8c8a7d6ba14",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-FR-v1.0.syx"
+  },
+  "waftlord/SYN-HV": {
+    "file": "waftlord/SYN-HV-v1.1.syx",
+    "sha256": "b05bdda7615e99eb7e50f56ff5c2a00d2c4c49ae5404a28a6d3da750e60cb6f5",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-HV-v1.1.syx",
+    "summary": "Saw, pulse and sub tones combine with moving pulse width and a pitched attack for a classic hoover sound.",
+    "setup": "Set TUNE for the settled note. Use BEND and TIME for the swoop and adjust RATE for the PWM motion."
+  },
+  "waftlord/SYN-J6": {
+    "file": "waftlord/SYN-J6-v1.1.syx",
+    "sha256": "42a5ccd50ff8dad60af6f34a0542618fb2486f716b6e57a96061ea67e8af6762",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-J6-v1.1.syx",
+    "summary": "A Juno-inspired voice combines saw, pulse and sub oscillators with a resonant filter. Sixteen voicings are available.",
+    "setup": "Lock CHRD and PTCH to write changes. Use PW for colour and GLDE to join the notes."
+  },
+  "waftlord/SYN-KN": {
+    "file": "waftlord/SYN-KN-v1.0.syx",
+    "sha256": "dc803de2a54d6a5a07602d405d533b8d6c67949206f4bfe919e2a508603e09f9",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-KN-v1.0.syx"
+  },
+  "waftlord/SYN-LA": {
+    "file": "waftlord/SYN-LA-v1.1.syx",
+    "sha256": "647022557d2a41f1fd997affeef89703e96f5c1b795f2abe96418c5fd48202f5",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-LA-v1.1.syx",
+    "summary": "Four partials build a soft, detuned pad. A pair of fifths can swell above the root sound.",
+    "setup": "Begin with HALO low to hear the main pair. Increase it as the note grows and use RATE to control the motion."
+  },
+  "waftlord/SYN-MO": {
+    "file": "waftlord/SYN-MO-v1.0.syx",
+    "sha256": "9ca0d36d4624d36eda8f21de2d27520e04827ac1e4825afb15b04cc4c5b7a3c2",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-MO-v1.0.syx"
+  },
+  "waftlord/SYN-MT": {
+    "file": "waftlord/SYN-MT-v1.1.syx",
+    "sha256": "823c1b8219cd384a38fb9bcd6f9672b6d70931a7bd13b7b40306e7f2bd850cc9",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-MT-v1.1.syx",
+    "summary": "A Monotron-inspired synth with a resonant filter and a saw-shaped low-frequency oscillator.",
+    "setup": "Set CUT and RES for the basic tone. Select a modulation mode with TYPE and bring up DPTH while adjusting RATE."
+  },
+  "waftlord/SYN-MW": {
+    "file": "waftlord/SYN-MW-v1.2.syx",
+    "sha256": "c231e6b2a9474b9e9a227a5f5192479def735fc155cc6daa776bbc28ebcf5eb4",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-MW-v1.2.syx",
+    "summary": "A morphing oscillator with 32 waveforms, sync and folding. A phase-distortion envelope shapes the opening of each note.",
+    "setup": "Choose WAVE, vary TIM and try a short BEND with BTIM. Add FOLD or BRR after shaping the bend."
+  },
+  "waftlord/SYN-P3": {
+    "file": "waftlord/SYN-P3-v1.1.syx",
+    "sha256": "9220cffcc939407ea41497a0fc0b3602aa2381d0ce2c421710b375bb970b7aad",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-P3-v1.1.syx",
+    "summary": "A bass drum with two pitch contours, waveshaping and a separate attack component.",
+    "setup": "Tune the tail first. Use PCH and PTIM to shape the drop, then raise HIT for definition and DRV for sharper edges."
+  },
+  "waftlord/SYN-PX": {
+    "file": "waftlord/SYN-PX-v1.1.syx",
+    "sha256": "2a22b148ce007c97fb7630b09d8ae58b268b5deb7b7ec09cbf66a84322ce201f",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-PX-v1.1.syx",
+    "summary": "Seven wave shapes feed a Polivoks-style low-pass filter with adjustable drive.",
+    "setup": "Pick WAVE and lower CUT. Raise RES gradually, then shape each attack with EGD and DEC."
+  },
+  "waftlord/SYN-RL": {
+    "file": "waftlord/SYN-RL-v1.0.syx",
+    "sha256": "177d97c3a7ede3d41b1d33178a699b9ebbe90c70bc075bfd2fe09066b45521fd",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-RL-v1.0.syx"
+  },
+  "waftlord/SYN-S1": {
+    "file": "waftlord/SYN-S1-v1.1.syx",
+    "sha256": "d2f1968761404b116919ae2311c894846c4c3123a42599a87d12def5946edfeb",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-S1-v1.1.syx",
+    "summary": "A voice inspired by the SH-1000 with sixteen oscillator and noise choices and a resonant filter.",
+    "setup": "Choose WAVE and set the cutoff. Add WAW for a triggered sweep or raise GRWL for rapid filter motion."
+  },
+  "waftlord/SYN-SI": {
+    "file": "waftlord/SYN-SI-v1.1.syx",
+    "sha256": "04bacb24383d5eef49e9f464f75f8b1944d8afe58f0bb68066cdd11c5e9a7998",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-SI-v1.1.syx",
+    "summary": "A SID-style pulse voice runs short arpeggios with selectable phrases, octave span and direction.",
+    "setup": "Choose a sequence with CHRD. Fit the steps with LEN, vary INTL and use PW to change the pulse colour."
+  },
+  "waftlord/SYN-SP": {
+    "file": "waftlord/SYN-SP-v1.0.syx",
+    "sha256": "4fbf4e9715fb419ee170a1dab3b7c708b77fb248fbe09d8b27b5de67630f05a3",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-SP-v1.0.syx"
+  },
+  "waftlord/SYN-WC": {
+    "file": "waftlord/SYN-WC-v1.1.syx",
+    "sha256": "1c8f8c39d185fa05647250d6f56c303f08b5f1f6759a03d8bc6b262772665c0f",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-WC-v1.1.syx",
+    "summary": "An FM voice with a wavefolder and a low-pass gate. Brightness and level can decay together.",
+    "setup": "Set RATI and FM, then raise FOLD and move SYMM. Increase LPG for a more pronounced plucked response."
+  },
+  "waftlord/SYN-WS": {
+    "file": "waftlord/SYN-WS-v1.0.syx",
+    "sha256": "0bcb4e805dba94360568818124e985d16bae57da5e646c98de0c3495652a821b",
+    "url": "https://wftlrd.uk/machinedrum-usr/downloads/SYN-WS-v1.0.syx",
+    "summary": "Seven wavetable oscillators form a supersaw with three detuned pairs around the centre voice. PM and NOIS add texture.",
+    "setup": "The author recommends starting in U01 on MKI UW with X.20 C. Try sweeping POS and SWAV while varying DTUN."
+  }
+}

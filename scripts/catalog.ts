@@ -12,7 +12,7 @@ for (const manufacturer of (await readdir(new URL('machines/', root), { withFile
     const raw = new Uint8Array(await readFile(new URL(encodeURIComponent(filename), directory))), { info, slot } = await decodeDump(raw);
     const code = info.category + '-' + info.label;
     const entry = readEntry(entries[code], manufacturer.name + '/' + code);
-    unused.delete(code);
+    if (!unused.delete(code)) throw new Error('Duplicate machine code in ' + manufacturer.name + ': ' + code);
     machines.push({ ...info, ...entry, code, key: manufacturer.name + '/' + filename, manufacturer: manufacturer.name,
       fileVersion: filename.match(/(?:^|[-_.])v?(\d+\.\d+)(?=[-.]|$)/i)?.[1] ?? '',
       file: 'machines/' + encodeURIComponent(manufacturer.name) + '/' + encodeURIComponent(filename),
