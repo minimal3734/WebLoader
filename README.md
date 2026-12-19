@@ -1,14 +1,27 @@
 # Machinedrum WebLoader
 
-Browse 131 MDS User Machines, view their descriptions, and load them into
-**MDX X.20** over WebMIDI.
+Browse 165 MDS User Machines, view their descriptions, and load them into
+**MDX X.20** over WebMIDI. The **Wavetables** view supports
+individual tables and original sample packs for WTB-03 and WTB-04.
 
-**[Open WebLoader](https://gerdtanck.github.io/WebLoader/)**
+**[Open WebLoader](https://minimal3734.github.io/WebLoader/)**
 
 The app runs in your browser. GitHub Pages serves the static files; MIDI
 access stays on the device running the browser.
 
-## Usage
+**Development builds.** Of the 39 machines by **minimal**, 38 are Quick
+builds. Most use average MKI cycle counts, which can understate peak DSP
+load. Check the [development notes](machines/minimal/README.md#development-status)
+and back up affected slots before testing.
+
+## Finding a machine
+
+Search for a sound, a device code or an author. Try `vocal formant`, `kick dbx`,
+`TX8BD`, `Hikari Monos` or `OTT Kompressor`. All search terms must match, in any order. Combine
+the sound type with the author and device category to narrow the results.
+**Reset** clears all filters. The short code identifies the machine on the MD.
+
+## Loading User Machines
 
 1. Choose **Connect MIDI → Allow MIDI access**, allow SysEx, and select the
    MIDI input and output. Close other applications using those ports.
@@ -16,7 +29,7 @@ access stays on the device running the browser.
    profile is for the MKI UW+ with X.20 C examined in this project.
 3. Choose a machine in **Library**. On a phone, choose **Choose slot**, tap
    a slot, then **Add to queue**. On desktop, drag a machine onto a slot
-   or select a target in its details.
+   or select a target in its details. A master queues its complete chain.
 4. Open **Transfers** and choose **Load machines**. Keep the device idle and
    leave the current bank selected during the transfer.
 
@@ -26,21 +39,112 @@ and Android Back dismiss the image first, then return to the library.
 Filters and the list position are preserved. Selecting a machine or adding
 it to the queue does not send it to the device.
 
-WebLoader works with the bank selected on the Machinedrum. Use **Refresh**
+The queue works with the bank selected on the Machinedrum. Use **Refresh**
 after changing banks on the device. Before sending, it checks the target
 contents and prevents replacing a machine used by the current kit. Enhanced
 GUI must be available; the loader sends four NO key presses to leave an open
 MACHINE MGR. Retargeting preserves the MDS payload bytes.
 
-**Loaded** means the device returned the final commit ACK. There is no
-automatic backup or readback comparison. If a commit is unconfirmed, refresh
+For a User Machine, **Loaded** means the device returned the final commit ACK.
+Machine transfers have no automatic backup or readback comparison. If a commit is unconfirmed, refresh
 the target slot before retrying. Canceling cannot undo a completed commit.
 **Export transfer log** saves the current session status and SysEx trace as JSON.
 
+## Send SysEx with the destination chosen on the MD
+
+1. Open a machine in the library and choose **Send SysEx**. If needed,
+   allow MIDI and select both ports. A separate connection and scan
+   is unnecessary. The existing connection is reused when available.
+2. On the Machinedrum, open **Global → File → Machine Mgr**. Choose the
+   bank and an empty or backed-up destination, including U17–U48 if
+   available. Arm **RECV → YES** and leave it active.
+3. Verify the destination on the MD, check the confirmation box and
+   select **Send SysEx**. Check the actual destination on the device
+   after the final acknowledgment. Repeat for each chain member.
+
+Manual sends use the original file byte for byte. The slot on the grid
+does not affect them. **Without an armed receiver, the device may replace
+the slot embedded in the file.** The review shows that slot. WebLoader
+sends no slot queries, kit checks, remote key presses or automatic backup
+requests in this mode. It waits for the correct reply to each packet and
+a matching commit acknowledgment. The replies repeat the file slot even
+when the receiver redirects storage. Refresh before using the grid again.
+
+## Placing a chain
+
+Drag a master onto the first slot or choose its start slot in Details.
+On a phone, tap the start slot and check the list before confirming.
+A master shows its chain length in the library. You can find it by its
+code even when the other members are hidden by your search.
+
+| Master by minimal | Machines queued in order |
+| --- | --- |
+| NOI-H1 | NOI-H1 → NOI-H2 |
+| NOI-T1 | NOI-T1 → NOI-T2 |
+| RVB-M1 | RVB-M1 → RVB-M2 |
+| RVB-X1 | RVB-X1 → RVB-X2 → RVB-X3 → RVB-X4 → RVB-X5 → RVB-X6 |
+| RVB-Y1 | RVB-Y1 → RVB-Y2 → RVB-Y3 |
+
+For example, dropping RVB-X1 on U04 fills U04–U09 across grid rows.
+The whole chain must fit within U01–U16 without overlapping pending
+transfers. If a scan shows an occupied slot, review the replacements.
+For a conflict discovered after an offline placement, remove and re-add
+the affected transfer before loading.
+
+Each transfer can be removed separately. Dropping any follower on its own
+queues just that machine. **Load machines** sends the queue one item at a
+time. A failed transfer can leave earlier items installed. Assign the
+machines to neighboring kit tracks on the device as described on their cards.
+
+## Wavetables for WTB-03 and WTB-04
+
+Open **Wavetables** in the top bar or use **Browse wavetables** in either
+machine's details. The library has 168 tables in 21 original packs.
+Misc has 24 tables, Shrub has 64, and Tonverk has 80. The waveform display
+uses the actual 256-sample frames. **Play** previews the base oscillator
+with adjustable pitch and volume. Auto sweep moves through POS and back.
+Use the slider or the step buttons to hold a particular source frame.
+The preview approximates the loader timing and omits warp, extra voices,
+scale quantization and track processing.
+
+- **Single table** places the selected sound in entry zero. The other
+  seven entries are empty. For ROM1 set WAVE to 0, for ROM2 use 8, and
+  for ROM16 use 120.
+- **Full pack** uses the original eight tables in order. Select a pack
+  or a member to audition. The current pack's original target is suggested.
+  Changing the destination updates every WAVE value. For example, on ROM16
+  the pack occupies WAVE 120–127.
+- **Download SysEx** saves the current selection addressed to the chosen ROM.
+  It works offline from MIDI. Machine slots U01–U16 and UW sample slots
+  ROM1–16 are separate.
+
+Both modes replace **one entire sample slot** in the current UW bank.
+Some collections share destination numbers. Check the target after
+switching packs. Stop playback on the MD, check available sample memory
+and keep the same sample bank active. For a populated slot, use **Back up
+sample slot** and check the downloaded SDS file before confirming the load.
+The app flags packs above 102,912 samples, the largest previously tested
+in the local MKI UW study. Actual free memory depends on the device and bank.
+
+Connect MIDI and choose **Load table** or **Load pack**. Review the
+replacement and confirm to start. Sample transfers require matching SDS
+acknowledgments through the last packet. WebLoader then reads back the
+sample and compares every PCM value. A failed verification or cancellation
+can leave the destination changed. This path was tested with a simulated
+device. Physical WebMIDI sample transfers remain unverified.
+
+The sample catalog is generated from the original MDLab checkout with
+`python -B scripts/import_wavetables.py ..\..\MDLab` from the WebLoader
+root. The importer checks the original WAV, manifest and SDS files, preserves
+each pack and verifies each extracted single-table sample. Use
+`npm run build` and `npm test` after refreshing it.
+
 ## Version 0.1 limits
 
-- U01–U16 are supported. U17–U48 remain unavailable; an earlier U17 hardware
-  read timed out. The bank number and remote bank switching are unverified.
+- Scanning and queued installs are limited to U01–U16. Direct reads of
+  U17–U48 timed out on the tested device. Manual RECV redirection to high
+  slots was tested in simulation only. The bank number and remote bank
+  switching remain unverified.
 - The MKI UW+ / X.20 C profile treats matching dump-request **NAK 12, detail 0**
   as an empty slot. This is a user-approved heuristic checked against the
   observed slot contents, not a general rule for all firmware or models.
@@ -85,28 +189,26 @@ Pushes to `main` run the tests, build, and Pages deployment.
 ## Library and sources
 
 Add matching `name.syx` and `name.png` files under `machines/<author>/`.
-`npm run catalog` validates the packages and generates `catalog.json` with
-metadata, content IDs, hashes, and image paths.
+In that folder, add the device code to `library.json`. Follow the
+[dbx example](machines/dbx/library.json) for the English title, sound type and
+search keywords. Include common aliases and local spellings where useful.
+`npm run catalog` joins these fields to the decoded machine by author and code.
+It checks for missing or unused entries and rebuilds `catalog.json`, preserving
+package names, content IDs, hashes and image paths.
+
+The 39 machines by **minimal** are an [MDLab development snapshot](machines/minimal/README.md).
+Their cards show track order, memory requirements and revision status.
 
 The 55 original X.20-C machines by **jmamma** have generated description
 images. See [image generation](machines/jmamma/README.md) and [credits](CREDITS.md).
-The **RVB-XA + RVB-XB** pair by **minimal** includes English cards with setup
-and control descriptions. This experimental UW reverb uses almost all of the
-MD's DSP capacity and is intended primarily for an external input.
-See [CROSSFIELD setup and development status](machines/minimal/README.md).
-**minimal** also provides [NFX-OT](machines/minimal/NFX-OT.md), a mono OTT
-compressor with internal dry/wet mixing, as the Quick-checked r0003 development build.
-[NFX-DC](machines/minimal/NFX-DC.md) adds stereo width to mono sources and
-reverbs through a decorrelated Neighbor output; it is the Quick-checked r0001 build.
-[RVB-MR](machines/minimal/RVB-MR.md) is a fully wet Rings-based UW reverb with
-mono and stereo setups, published as the Quick-checked r0001 development build.
+
 Original machine payloads are unchanged. No firmware or ROM files are included.
 
 - `src/protocol.ts`: package validation, checksums, content IDs, retargeting.
 - `src/session.ts`, `src/webmidi.ts`: serial transfers, WAIT/NAK/timeouts and
   final commit validation. `src/demo.ts` is a test adapter only.
 - `src/main.ts`, `src/navigation.ts`, CSS: interface and browser history.
-- `tests/`: 27 tests covering navigation, all library packages, corrupt and
+- `tests/`: tests covering navigation, all library packages, corrupt and
   unrelated responses, time limits, and missing or incorrect final ACKs.
 - `package-lock.json`, `toolchain.lock.json`: pinned dependencies and sources.
 

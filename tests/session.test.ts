@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { DemoLink, demoKit } from '../src/demo.ts';
 import { Session, Rejected, TimeoutError } from '../src/session.ts';
 import type { Commit } from '../src/session.ts';
-import { CMD, packet, decodePacket, encodePacket, decodeDump, equal } from '../src/protocol.ts';
+import { CMD, packet, decodePacket, encodePacket, decodeDump, encodeDump, concat, equal } from '../src/protocol.ts';
 import type { Packet } from '../src/protocol.ts';
 const sample = await decodeDump(new Uint8Array(await readFile(new URL('../machines/dbx/drone-0.5.syx', import.meta.url))));
 const replacement = await decodeDump(new Uint8Array(await readFile(new URL('../machines/dbx/kick2-0.9.slot1.syx', import.meta.url))));
@@ -55,7 +55,7 @@ test('NAK12 is empty only for the configured X20 profile; timeout stays unknown'
   session.compatibility = false; await assert.rejects(session.readSlot(1), Rejected);
   session.compatibility = true; link.behavior = 'read-timeout'; await assert.rejects(session.readSlot(1), TimeoutError);
 });
-test('No high-slot write/read is admitted by v0.1', async () => {
+test('The scanned queue cannot address high slots directly', async () => {
   const { link, session } = await setup(); await assert.rejects(session.readSlot(17));
   await assert.rejects(session.upload(sample.data, 17, () => {})); assert.equal(link.commands().filter(p => p.command === CMD.HEADER).length, 0);
 });
@@ -131,4 +131,64 @@ test('Abort releases the remote NO key and never uploads a package', async () =>
 test('Concurrent operations are rejected without opening another MIDI transaction', async () => {
   const { session, link } = await setup('read-timeout'); const running = session.scan(() => {});
   await assert.rejects(session.scan(() => {}), /already/); await assert.rejects(running); assert.equal(session.busy, false);
+});
+
+test('Manual RECV sends the unchanged dump alone, with the destination chosen on the MD', async () => {
+  for (const destination of [17, 48]) {
+    const link = new Device();
+    // Model RECV redirecting storage without changing any ACK address.
+    const save = link.memory.set.bind(link.memory);
+    link.memory.set = (_, bytes) => save(destination, bytes);
+    const session = new Session(link);
+    const raw = new Uint8Array(await readFile(new URL('../machines/minimal/RVB-X1.syx', import.meta.url)));
+    const parsed = await decodeDump(raw);
+    const result = await session.sendSysex(raw, () => {});
+    assert.deepEqual(concat(...link.sent), raw);
+    assert.deepEqual(link.memory.get(destination), parsed.data);
+    assert.equal(link.memory.size, 1);
+    assert.ok(!('slot' in result));
+    assert.equal(result.wireSlot, parsed.slot);
+    assert.equal(result.contentPrefix, parsed.info.contentId.slice(0, 16));
+    assert.equal(link.listeners.size, 0);
+  }
+});
+
+test('Manual RECV preserves wire addresses up to U48 and ignores WAIT, corrupt or unrelated replies', async () => {
+  for (const behavior of ['wait', 'foreign', 'lost-final-once']) {
+    const { session, link } = await setup(behavior);
+    link.sent = [];
+    session.state!.enhancedGui = false;
+    const file = concat(...(await encodeDump(sample.data, 48, 25)).map(encodePacket));
+    const result = await session.sendSysex(file, () => {});
+    assert.equal(result.wireSlot, 48);
+    assert.ok(link.commands().every(p => p.slot === 47 && p.transaction === 25));
+    assert.equal(link.generation, 2);
+    assert.equal(link.commands().filter(p => p.command === CMD.HEADER).length, 1);
+  }
+});
+
+test('Manual RECV requires the final commit and stops on rejection, timeout or wrong contents', async () => {
+  const file = concat(...(await encodeDump(sample.data, 1, 23)).map(encodePacket));
+  for (const behavior of ['nak', 'endless-wait', 'missing-final', 'wrong-final']) {
+    const { session, link } = await setup(behavior);
+    link.sent = [];
+    await assert.rejects(session.sendSysex(file, () => {}));
+    assert.ok(link.commands().length > 0);
+    assert.ok(link.commands().every(p => [CMD.HEADER, CMD.DATA, CMD.END].includes(p.command as 1)));
+    assert.equal(link.listeners.size, 0);
+  }
+});
+
+test('Manual RECV rejects corrupt files, closed sessions and cancellation before sending', async () => {
+  const { session, link } = await setup();
+  link.sent = [];
+  const file = concat(...(await encodeDump(sample.data, 1, 33)).map(encodePacket));
+  const corrupt = file.slice(); corrupt[10] ^= 1;
+  for (const bad of [corrupt, file.slice(0, -1), concat(file, Uint8Array.of(248)), demoKit()]) {
+    await assert.rejects(session.sendSysex(bad, () => {}));
+  }
+  await assert.rejects(session.sendSysex(file, () => {}, AbortSignal.abort()));
+  session.needsReconnect = true;
+  await assert.rejects(session.sendSysex(file, () => {}), /Reconnect/);
+  assert.equal(link.sent.length, 0);
 });

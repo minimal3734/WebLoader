@@ -1,0 +1,100 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { decodeDump } from '../src/protocol.ts';
+import { filterMachines, machineLabel, readEntry, type Machine } from '../src/library.ts';
+
+const root = new URL('../', import.meta.url);
+const { machines }: { machines: Machine[] } = JSON.parse(await readFile(new URL('catalog.json', root), 'utf8'));
+const codes = (query: string) => filterMachines(machines, { query }).map(m => m.code);
+
+test('Editorial metadata matches the catalog and leaves all package identities intact', async () => {
+  const sources = new Map<string, Record<string, unknown>>();
+  for (const m of machines) {
+    if (!sources.has(m.manufacturer)) {
+      const file = new URL('machines/' + m.manufacturer + '/library.json', root);
+      sources.set(m.manufacturer, JSON.parse(await readFile(file, 'utf8')));
+    }
+    const { info } = await decodeDump(new Uint8Array(await readFile(new URL(m.file, root))));
+    assert.equal(m.code, info.category + '-' + info.label);
+    assert.equal(m.name, info.name);
+    assert.equal(m.sha256, info.sha256);
+    assert.equal(m.contentId, info.contentId);
+    assert.notEqual(m.title, m.code);
+    const entry = readEntry(sources.get(m.manufacturer)![m.code], m.key);
+    assert.deepEqual(entry, { title: m.title, type: m.type, keywords: m.keywords });
+    assert.equal(machineLabel(m), m.title + ' · ' + m.code);
+  }
+});
+
+test('Search recognizes codes, file names, descriptions and aliases in any order', () => {
+  assert.deepEqual(codes('  mO  formant    VOCAL  '), ['SYN-MO']);
+  assert.deepEqual(codes('tx8bd'), ['TX8-BD']);
+  assert.deepEqual(codes('DBX-K2'), ['DBX-K2']);
+  assert.deepEqual(codes('kick2-0.9.slot1.syx'), ['DBX-K2']);
+  assert.deepEqual(codes('guirO'), ['MP7-GU']);
+  assert.deepEqual(codes('GÜIRO'), ['MP7-GU']);
+  assert.deepEqual(codes('kompressor'), ['NFX-BC', 'NFX-FC', 'OTT-01']);
+  assert.deepEqual(codes('  '), machines.map(m => m.code));
+  assert.deepEqual(codes('no-such-machine'), []);
+});
+
+test('The minimal catalog contains the active MDLab snapshot with its original dumps and guides', async () => {
+  const local = filterMachines(machines, { manufacturer: 'minimal' });
+  const snapshots = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
+  const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
+  assert.equal(local.length, 39);
+  assert.deepEqual(local.map(m => m.code), Object.keys(snapshots).sort());
+  assert.deepEqual(Object.keys(guides).sort(), Object.keys(snapshots).sort());
+  for (const code of ['NOI-05', 'NFX-DC', 'NFX-OT', 'RVB-MR', 'RVB-XA', 'RVB-XB']) {
+    assert.ok(!snapshots[code], code);
+  }
+  for (const m of local) {
+    const source = snapshots[m.code];
+    assert.equal(m.mdsVersion, '1.1');
+    assert.equal(m.fileHash, source.sysex_sha256);
+    assert.equal(m.originalSlot, source.slot);
+    assert.equal(m.file, 'machines/minimal/' + m.code + '.syx');
+    assert.equal(m.image, 'machines/minimal/' + m.code + '.png');
+    const card = await readFile(new URL(m.image, root));
+    assert.equal(card.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
+  }
+});
+
+test('MDLab adaptations can be found by original name, alias or chain', () => {
+  assert.deepEqual(codes('hikari monos'), ['NOI-H1', 'NOI-H2']);
+  assert.deepEqual(codes('over the top kompressor'), ['OTT-01']);
+  assert.deepEqual(codes('ott compressor'), ['OTT-01']);
+  assert.deepEqual(codes('Schlappi Interstellar Radio'), ['NOI-03']);
+  assert.deepEqual(codes('xaoc oradea'), ['RES-OA']);
+  assert.deepEqual(codes('xaoc odessa'), ['SYN-OD']);
+  assert.deepEqual(codes('endorphin.es pacific'), ['RVB-08']);
+  assert.deepEqual(codes('Alesis MIDIVerb P41'), ['RVB-M1', 'RVB-M2']);
+  assert.deepEqual(filterMachines(machines, { manufacturer: 'minimal', category: 'NOI', query: 'monos' })
+    .map(m => m.title), ['Hikari Monos CV – Voice', 'Hikari Monos CV – Filter Controls']);
+});
+
+test('Full codes match exactly, with or without separators and with other terms', () => {
+  for (const { code, manufacturer } of machines) {
+    for (const query of [code, code.replaceAll('-', ''), code.replaceAll('-', ' '), manufacturer + ' ' + code]) {
+      assert.deepEqual([...new Set(codes(query))], [code], query);
+    }
+  }
+});
+
+test('Author, category and sound type combine with the query', () => {
+  const filters = { manufacturer: 'waftlord', category: 'MP7', type: 'Kick', query: 'mini pops' };
+  const results = filterMachines(machines, filters);
+  assert.deepEqual(results.map(m => m.code), ['MP7-BD']);
+  assert.deepEqual(filterMachines(machines, { ...filters, manufacturer: 'jmamma' }), []);
+  assert.deepEqual(filterMachines(machines, { ...filters, type: 'Filter' }), []);
+  assert.ok(filterMachines(machines, { type: 'Kick' }).length > 2);
+});
+
+test('Catalog rejects blank titles and invalid keywords and protects decoded fields', () => {
+  const entry = { title: 'Analog Kick', type: 'Kick', keywords: ['bass drum'] };
+  for (const bad of [undefined, {}, { ...entry, title: ' ' }, { ...entry, keywords: [1] }]) {
+    assert.throws(() => readEntry(bad, 'test'), /invalid library metadata/);
+  }
+  assert.deepEqual(readEntry({ ...entry, name: 'changed', sha256: 'changed' }, 'test'), entry);
+});

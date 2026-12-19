@@ -1,0 +1,1876 @@
+{
+  "format": "WTB-03 PACK v1",
+  "packs": [
+    {
+      "collection": "Misc",
+      "name": "PACK1",
+      "rom": 1,
+      "file": "Misc/PACK1.syx",
+      "counts": [
+        4,
+        46,
+        64,
+        2,
+        64,
+        64,
+        46,
+        10
+      ],
+      "sha256": "b58db7cb7f2fc8fa989d89cb72764dd26e9469bbcae87f199106c4ef2039222b"
+    },
+    {
+      "collection": "Misc",
+      "name": "PACK2",
+      "rom": 2,
+      "file": "Misc/PACK2.syx",
+      "counts": [
+        33,
+        64,
+        12,
+        7,
+        29,
+        21,
+        10,
+        8
+      ],
+      "sha256": "41b15736e4b856cb94d44d93e56d38c41ad3e5a1a510e37115aec278a3828894"
+    },
+    {
+      "collection": "Misc",
+      "name": "PACK3",
+      "rom": 3,
+      "file": "Misc/PACK3.syx",
+      "counts": [
+        64,
+        63,
+        64,
+        61,
+        64,
+        43,
+        64,
+        64
+      ],
+      "sha256": "aab24850b24cc3a82dc477c7265469668c2f893b48f8958ea55b14b767cad17a"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PACK1",
+      "rom": 1,
+      "file": "Shrub/PACK1.syx",
+      "counts": [
+        9,
+        40,
+        64,
+        38,
+        18,
+        16,
+        15,
+        64
+      ],
+      "sha256": "8d1350bc75729b97b4bab5d7df66fa62dd217c97c7a2ed1d86841e346a34908e"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PACK2",
+      "rom": 2,
+      "file": "Shrub/PACK2.syx",
+      "counts": [
+        7,
+        64,
+        4,
+        3,
+        25,
+        20,
+        16,
+        61
+      ],
+      "sha256": "d6e48fa17900e9e2c3136d034bf0356bedb7f7e173e7d6c930a06578f46924f3"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PACK3",
+      "rom": 3,
+      "file": "Shrub/PACK3.syx",
+      "counts": [
+        64,
+        6,
+        64,
+        10,
+        24,
+        4,
+        12,
+        16
+      ],
+      "sha256": "4f1bd4d29008cb88ed49aaa3e33dcc6b992c6860bc67ed605b9634bb87034783"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PACK4",
+      "rom": 4,
+      "file": "Shrub/PACK4.syx",
+      "counts": [
+        11,
+        64,
+        3,
+        32,
+        12,
+        16,
+        61,
+        64
+      ],
+      "sha256": "8e5d15c649155eedb4b416dc54dc115a120fd348a2602b97cb94e0a53a8f2e4f"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PACK5",
+      "rom": 5,
+      "file": "Shrub/PACK5.syx",
+      "counts": [
+        16,
+        2,
+        64,
+        9,
+        61,
+        32,
+        16,
+        64
+      ],
+      "sha256": "d6e0ee0287c2b7cadd7437fe8c6718a379d79f051073046ab798aca0881ef238"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PACK6",
+      "rom": 6,
+      "file": "Shrub/PACK6.syx",
+      "counts": [
+        64,
+        36,
+        32,
+        20,
+        16,
+        16,
+        16,
+        21
+      ],
+      "sha256": "d7bb47c113a0b1daeb6ac53eb3031cc7abfcd5578efc73fe1df3261fef2fbf8f"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PACK7",
+      "rom": 7,
+      "file": "Shrub/PACK7.syx",
+      "counts": [
+        16,
+        64,
+        8,
+        8,
+        64,
+        24,
+        16,
+        21
+      ],
+      "sha256": "35ec626a59e32ef7fcaa6d7ff9e7cfc7f6104df84e8dc5ccab51ad3049e09fe3"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PACK8",
+      "rom": 8,
+      "file": "Shrub/PACK8.syx",
+      "counts": [
+        43,
+        14,
+        64,
+        16,
+        16,
+        15,
+        32,
+        4
+      ],
+      "sha256": "4c5bf75afef7a8d10e996d350b7f792ca69c005f6ad22c6d4ddd99887aab1487"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "PACK4",
+      "rom": 4,
+      "file": "Tonverk/PACK4.syx",
+      "counts": [
+        4,
+        64,
+        64,
+        64,
+        15,
+        64,
+        64,
+        64
+      ],
+      "sha256": "81d40df6dbe65871b5ee3cc7021aed8e18c7bcb2e672af279a25e5dd98ef287f"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "PACK5",
+      "rom": 5,
+      "file": "Tonverk/PACK5.syx",
+      "counts": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        32
+      ],
+      "sha256": "a2b26e4ea3456d034a5581d322d22187fe1f1ff393d2c2936dddb8b3dad9c448"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "PACK6",
+      "rom": 6,
+      "file": "Tonverk/PACK6.syx",
+      "counts": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "sha256": "37adb47c5f468f812544e035ab9608d7255e6a21972fb985bf37c4a685714926"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "PACK7",
+      "rom": 7,
+      "file": "Tonverk/PACK7.syx",
+      "counts": [
+        32,
+        64,
+        64,
+        64,
+        41,
+        64,
+        64,
+        15
+      ],
+      "sha256": "dc34f43b2b9de7b940029471317e984ce11bfa8c998b838bdded549af488bb96"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "PACK8",
+      "rom": 8,
+      "file": "Tonverk/PACK8.syx",
+      "counts": [
+        60,
+        64,
+        64,
+        64,
+        11,
+        64,
+        64,
+        64
+      ],
+      "sha256": "145eaa437837729de1fd3a10caa6474b130fd3610eaf336995b39075f411e277"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "PACK9",
+      "rom": 9,
+      "file": "Tonverk/PACK9.syx",
+      "counts": [
+        8,
+        9,
+        64,
+        11,
+        64,
+        29,
+        64,
+        32
+      ],
+      "sha256": "aeda296541666b9f33aa11d18d01a0a3250c5195d199c665926dcea278be7da4"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "PACK10",
+      "rom": 10,
+      "file": "Tonverk/PACK10.syx",
+      "counts": [
+        7,
+        64,
+        20,
+        64,
+        12,
+        32,
+        53,
+        64
+      ],
+      "sha256": "5090ae9983c3b679186dadf67445e86194fd97424189f0e133a5fd0f3ce85208"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "PACK11",
+      "rom": 11,
+      "file": "Tonverk/PACK11.syx",
+      "counts": [
+        64,
+        64,
+        2,
+        64,
+        64,
+        58,
+        64,
+        32
+      ],
+      "sha256": "59887f21966547a14bfadf904581a54a4b4910c9f98950024fc011ede8a152a5"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "PACK12",
+      "rom": 12,
+      "file": "Tonverk/PACK12.syx",
+      "counts": [
+        64,
+        64,
+        64,
+        64,
+        32,
+        64,
+        32,
+        64
+      ],
+      "sha256": "ac74f45905f1f8c4781bc8730271046e84f98f68c835818910e5c151f8e95e45"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "PACK13",
+      "rom": 13,
+      "file": "Tonverk/PACK13.syx",
+      "counts": [
+        64,
+        29,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "sha256": "99c5fafc50f53ef325ab53bfedc2ca91dc2e2a7de0b50c33c46c78e78296e847"
+    }
+  ],
+  "tables": [
+    {
+      "collection": "Misc",
+      "name": "Basic_McB",
+      "frames": 4,
+      "pack": "Misc/PACK1.syx",
+      "entry": 0,
+      "file": "Misc/01-0.syx",
+      "sha256": "caeaff3dd9f891b2d7badff6a91cb78e9fe5f1e945fb3e2b81be52f1fbc93367"
+    },
+    {
+      "collection": "Misc",
+      "name": "PWM MedicineHat",
+      "frames": 46,
+      "pack": "Misc/PACK1.syx",
+      "entry": 1,
+      "file": "Misc/01-1.syx",
+      "sha256": "c7785f658b3faf548c4705492f180a73227aa0b2d4bad929f940bb1c096fd705"
+    },
+    {
+      "collection": "Misc",
+      "name": "Sweep20",
+      "frames": 64,
+      "pack": "Misc/PACK1.syx",
+      "entry": 2,
+      "file": "Misc/01-2.syx",
+      "sha256": "6fa5c5df807538b63f34530af590dcbc4ae8ea991ee77001d9af93283aafa402"
+    },
+    {
+      "collection": "Misc",
+      "name": "SQR_SAW_Wrd",
+      "frames": 2,
+      "pack": "Misc/PACK1.syx",
+      "entry": 3,
+      "file": "Misc/01-3.syx",
+      "sha256": "f24424e5f20a907c44ab9d356cd03d405a243a665cacb488f14b8f1b4c5d6dd1"
+    },
+    {
+      "collection": "Misc",
+      "name": "PWM_Mdc",
+      "frames": 64,
+      "pack": "Misc/PACK1.syx",
+      "entry": 4,
+      "file": "Misc/01-4.syx",
+      "sha256": "7e6fa1143b28b783c9cf0306518ff44ab5a3b2c72c9c4729314f03b4bf9db000"
+    },
+    {
+      "collection": "Misc",
+      "name": "PWM Mini",
+      "frames": 64,
+      "pack": "Misc/PACK1.syx",
+      "entry": 5,
+      "file": "Misc/01-5.syx",
+      "sha256": "01e11e1296392b0cd80d06caf05a48dbf9485fa4c59d244c114dc1a003a828dc"
+    },
+    {
+      "collection": "Misc",
+      "name": "PWM Inception",
+      "frames": 46,
+      "pack": "Misc/PACK1.syx",
+      "entry": 6,
+      "file": "Misc/01-6.syx",
+      "sha256": "72bc55e43a433d028d69bbb8b24228bde500488c04ed6640493c1a26dbfa25d1"
+    },
+    {
+      "collection": "Misc",
+      "name": "Jno",
+      "frames": 10,
+      "pack": "Misc/PACK1.syx",
+      "entry": 7,
+      "file": "Misc/01-7.syx",
+      "sha256": "8e493991d913d0253e21b79d0ec31ee28abe74706f2a62047ab3be9fbcf56961"
+    },
+    {
+      "collection": "Misc",
+      "name": "Compressor",
+      "frames": 33,
+      "pack": "Misc/PACK2.syx",
+      "entry": 0,
+      "file": "Misc/02-0.syx",
+      "sha256": "ca66864e671d340965282abb2aebf99fa7a1b4fdaf3656bb02ba76d023776842"
+    },
+    {
+      "collection": "Misc",
+      "name": "Cracking-02",
+      "frames": 64,
+      "pack": "Misc/PACK2.syx",
+      "entry": 1,
+      "file": "Misc/02-1.syx",
+      "sha256": "c9d13c29cf11c5f1c5455916723b462c6834a3e970086cf6323ecefe08791e79"
+    },
+    {
+      "collection": "Misc",
+      "name": "Demon-02",
+      "frames": 12,
+      "pack": "Misc/PACK2.syx",
+      "entry": 2,
+      "file": "Misc/02-2.syx",
+      "sha256": "044635fb36a8214bba3a3949cfbfe462c7ad4d21f6f5b2443def54bb4061452e"
+    },
+    {
+      "collection": "Misc",
+      "name": "MaschinesRising-01",
+      "frames": 7,
+      "pack": "Misc/PACK2.syx",
+      "entry": 3,
+      "file": "Misc/02-3.syx",
+      "sha256": "bc5f79d6c5b999fc3dfd0cc36d0a8be5d3354d0b335b2f1e165ec389ec3cca0d"
+    },
+    {
+      "collection": "Misc",
+      "name": "MaschinesRising-02",
+      "frames": 29,
+      "pack": "Misc/PACK2.syx",
+      "entry": 4,
+      "file": "Misc/02-4.syx",
+      "sha256": "1299e98638f7aafa3c531a5ad6c2a2794347c4aab1ad1bbce21706a6818facdd"
+    },
+    {
+      "collection": "Misc",
+      "name": "PhaserCloud-01",
+      "frames": 21,
+      "pack": "Misc/PACK2.syx",
+      "entry": 5,
+      "file": "Misc/02-5.syx",
+      "sha256": "790ef7e99752429bbde5dcfc871b5cfa1272d97b56e565847f0ca12cf7c86698"
+    },
+    {
+      "collection": "Misc",
+      "name": "Afterparty",
+      "frames": 10,
+      "pack": "Misc/PACK2.syx",
+      "entry": 6,
+      "file": "Misc/02-6.syx",
+      "sha256": "d4b99dd4773bf6d74598cf359b8c6a3af91b272f242bffb26172998d11f5e95b"
+    },
+    {
+      "collection": "Misc",
+      "name": "Bounce",
+      "frames": 8,
+      "pack": "Misc/PACK2.syx",
+      "entry": 7,
+      "file": "Misc/02-7.syx",
+      "sha256": "53aa1a5ca1c2a6d8639c189e815e4a3f27e238be625f8bfb43d76e64dfa8ac07"
+    },
+    {
+      "collection": "Misc",
+      "name": "Cockroach",
+      "frames": 64,
+      "pack": "Misc/PACK3.syx",
+      "entry": 0,
+      "file": "Misc/03-0.syx",
+      "sha256": "e08f14d9822721eab83671fd98ca11e0dd92f808dbed1e4c50c5d213db01e307"
+    },
+    {
+      "collection": "Misc",
+      "name": "Customizer",
+      "frames": 63,
+      "pack": "Misc/PACK3.syx",
+      "entry": 1,
+      "file": "Misc/03-1.syx",
+      "sha256": "566a3b1d4f5d7fb926c6ea61da0986d5100047a18378df7a8375cddce1259d42"
+    },
+    {
+      "collection": "Misc",
+      "name": "DronePad 2",
+      "frames": 64,
+      "pack": "Misc/PACK3.syx",
+      "entry": 2,
+      "file": "Misc/03-2.syx",
+      "sha256": "b694b17692930e74f202a90bbf6c86a557887be92a202e463b49772a376f4fd0"
+    },
+    {
+      "collection": "Misc",
+      "name": "Just Do It",
+      "frames": 61,
+      "pack": "Misc/PACK3.syx",
+      "entry": 3,
+      "file": "Misc/03-3.syx",
+      "sha256": "56ff3e111622895fb9bc99bbe373bdd59d7048118efc40416e87589d6fa2cd2d"
+    },
+    {
+      "collection": "Misc",
+      "name": "Krispy Kremey",
+      "frames": 64,
+      "pack": "Misc/PACK3.syx",
+      "entry": 4,
+      "file": "Misc/03-4.syx",
+      "sha256": "0c328eb25e3e095e62e8627de9e11191784390c4024ad852654ca32e288c56b1"
+    },
+    {
+      "collection": "Misc",
+      "name": "Lowpassed Wub",
+      "frames": 43,
+      "pack": "Misc/PACK3.syx",
+      "entry": 5,
+      "file": "Misc/03-5.syx",
+      "sha256": "1efa5ce91b1b5212a1e84c0f27bd782ae077ae4fa6800fa648030c9b765db735"
+    },
+    {
+      "collection": "Misc",
+      "name": "abs2",
+      "frames": 64,
+      "pack": "Misc/PACK3.syx",
+      "entry": 6,
+      "file": "Misc/03-6.syx",
+      "sha256": "13b30a2f14a29257af9d9c210c7c4543cc19e94cba8af6d8e5576db346bc6ab3"
+    },
+    {
+      "collection": "Misc",
+      "name": "AWG Comb2",
+      "frames": 64,
+      "pack": "Misc/PACK3.syx",
+      "entry": 7,
+      "file": "Misc/03-7.syx",
+      "sha256": "e5ff3c36b77e56b1657437ed860defc31387944b94467828431bf7a1bc67915c"
+    },
+    {
+      "collection": "Shrub",
+      "name": "DEFAULT",
+      "frames": 9,
+      "pack": "Shrub/PACK1.syx",
+      "entry": 0,
+      "file": "Shrub/01-0.syx",
+      "sha256": "feaeaf9c987d8008cc5927fce56b96096870aa09da0cc92bd251bf02b8793524"
+    },
+    {
+      "collection": "Shrub",
+      "name": "ACID",
+      "frames": 40,
+      "pack": "Shrub/PACK1.syx",
+      "entry": 1,
+      "file": "Shrub/01-1.syx",
+      "sha256": "f41dc0be1f2cb385b761f28e0eda900f3d5ca0b7bd59fce153de2f149d028d27"
+    },
+    {
+      "collection": "Shrub",
+      "name": "SCREAM",
+      "frames": 64,
+      "pack": "Shrub/PACK1.syx",
+      "entry": 2,
+      "file": "Shrub/01-2.syx",
+      "sha256": "7dc6f5cf85fa89ac510ba40de778dcc18953635820fba1b24b7078ab9bb26aa2"
+    },
+    {
+      "collection": "Shrub",
+      "name": "DUDA CHOIR",
+      "frames": 38,
+      "pack": "Shrub/PACK1.syx",
+      "entry": 3,
+      "file": "Shrub/01-3.syx",
+      "sha256": "819dbad4e345b883b679ddaf494b26702bb5859686daeae3335f9fd4c270d46c"
+    },
+    {
+      "collection": "Shrub",
+      "name": "FRED BASS",
+      "frames": 18,
+      "pack": "Shrub/PACK1.syx",
+      "entry": 4,
+      "file": "Shrub/01-4.syx",
+      "sha256": "46f1bd10c715bfeede9c10caff5a766670bc7b97a5b0b504de8b1592b0f6c38f"
+    },
+    {
+      "collection": "Shrub",
+      "name": "FFT ADD 2NDS",
+      "frames": 16,
+      "pack": "Shrub/PACK1.syx",
+      "entry": 5,
+      "file": "Shrub/01-5.syx",
+      "sha256": "2532937a3fe676198108c7b45c61907eb1b7d9613d2c35c12fd9f3205ecec550"
+    },
+    {
+      "collection": "Shrub",
+      "name": "NU SKOOL RAV",
+      "frames": 15,
+      "pack": "Shrub/PACK1.syx",
+      "entry": 6,
+      "file": "Shrub/01-6.syx",
+      "sha256": "6d44f813927c4fcd32a25b35fe74a94f1dc330fecd47ea902dd9e810be13d234"
+    },
+    {
+      "collection": "Shrub",
+      "name": "Cymatics FM Table 2",
+      "frames": 64,
+      "pack": "Shrub/PACK1.syx",
+      "entry": 7,
+      "file": "Shrub/01-7.syx",
+      "sha256": "7cbc08901ecc5105fa4e17674168d0f3c7ab5a355f3ba376281bc00034a80143"
+    },
+    {
+      "collection": "Shrub",
+      "name": "BASIC SHAPES",
+      "frames": 7,
+      "pack": "Shrub/PACK2.syx",
+      "entry": 0,
+      "file": "Shrub/02-0.syx",
+      "sha256": "8f995e66e6f24001f1c829c41b5094f828b02c41277d071836a30552b6a88fa8"
+    },
+    {
+      "collection": "Shrub",
+      "name": "BIG SLAB",
+      "frames": 64,
+      "pack": "Shrub/PACK2.syx",
+      "entry": 1,
+      "file": "Shrub/02-1.syx",
+      "sha256": "4d131bd6ddb8bf33a14dc49b9c7702c1d0430194a87fd96eeef4ce3c63458828"
+    },
+    {
+      "collection": "Shrub",
+      "name": "TRI SUB",
+      "frames": 4,
+      "pack": "Shrub/PACK2.syx",
+      "entry": 2,
+      "file": "Shrub/02-2.syx",
+      "sha256": "510f5876d2765f7fae535c48d46f5beae99619174f1858cf3b411d5f584123fb"
+    },
+    {
+      "collection": "Shrub",
+      "name": "RAZOR",
+      "frames": 3,
+      "pack": "Shrub/PACK2.syx",
+      "entry": 3,
+      "file": "Shrub/02-3.syx",
+      "sha256": "b0a1c7cc63057e300ced9439c9d6752ce21e567d984b2a2e59a496cbf559cc60"
+    },
+    {
+      "collection": "Shrub",
+      "name": "FMFM",
+      "frames": 25,
+      "pack": "Shrub/PACK2.syx",
+      "entry": 4,
+      "file": "Shrub/02-4.syx",
+      "sha256": "7eee0493026f17bd0720509b23ab51b66acdfa5e8867f8354b31b31df898acd1"
+    },
+    {
+      "collection": "Shrub",
+      "name": "NATIVE CURSE",
+      "frames": 20,
+      "pack": "Shrub/PACK2.syx",
+      "entry": 5,
+      "file": "Shrub/02-5.syx",
+      "sha256": "02d1c03ef3a1026fff0371e5e9adee0057ad41bff29384243a002f72b5ba08f8"
+    },
+    {
+      "collection": "Shrub",
+      "name": "RETRO SPEAK",
+      "frames": 16,
+      "pack": "Shrub/PACK2.syx",
+      "entry": 6,
+      "file": "Shrub/02-6.syx",
+      "sha256": "75343352f303a9dba33fbb1d3848ffa4813a106f00cf05ec0a13e3ef56ae871b"
+    },
+    {
+      "collection": "Shrub",
+      "name": "S1 PRESETS 2",
+      "frames": 61,
+      "pack": "Shrub/PACK2.syx",
+      "entry": 7,
+      "file": "Shrub/02-7.syx",
+      "sha256": "9384af3d104791d0589207f1e6118b2c8a3208e1216bf2a20f696150b9165efb"
+    },
+    {
+      "collection": "Shrub",
+      "name": "SAW>SQUARE",
+      "frames": 64,
+      "pack": "Shrub/PACK3.syx",
+      "entry": 0,
+      "file": "Shrub/03-0.syx",
+      "sha256": "01cf3065609b6daa17d478417c337286a2fdae60d630d830857aa0596be63bb3"
+    },
+    {
+      "collection": "Shrub",
+      "name": "MODEL D",
+      "frames": 6,
+      "pack": "Shrub/PACK3.syx",
+      "entry": 1,
+      "file": "Shrub/03-1.syx",
+      "sha256": "8626b1defd4fb2477d75566819b9632d01583c97e585f96be05f3881302786c3"
+    },
+    {
+      "collection": "Shrub",
+      "name": "SOLINA VIOLA",
+      "frames": 64,
+      "pack": "Shrub/PACK3.syx",
+      "entry": 2,
+      "file": "Shrub/03-2.syx",
+      "sha256": "aafde7d0043663c39f5f15046d95057170966119d800b52f7b9d1d7e99a2546b"
+    },
+    {
+      "collection": "Shrub",
+      "name": "JNO",
+      "frames": 10,
+      "pack": "Shrub/PACK3.syx",
+      "entry": 3,
+      "file": "Shrub/03-3.syx",
+      "sha256": "bfbd88c48f673a617635821b6bebf494dd8e9d12ec66788bd3894f4ebd5e9974"
+    },
+    {
+      "collection": "Shrub",
+      "name": "HARMONICS",
+      "frames": 24,
+      "pack": "Shrub/PACK3.syx",
+      "entry": 4,
+      "file": "Shrub/03-4.syx",
+      "sha256": "1d9ea2fb7b892a4f1f68d3f86e73cee536138a9a03dd52a2e79b691230754f64"
+    },
+    {
+      "collection": "Shrub",
+      "name": "MARIO",
+      "frames": 4,
+      "pack": "Shrub/PACK3.syx",
+      "entry": 5,
+      "file": "Shrub/03-5.syx",
+      "sha256": "44d68abec758d87879a7fec30808000834af1b1443793034680c765d94242235"
+    },
+    {
+      "collection": "Shrub",
+      "name": "MONSTER 1",
+      "frames": 12,
+      "pack": "Shrub/PACK3.syx",
+      "entry": 6,
+      "file": "Shrub/03-6.syx",
+      "sha256": "7bf6ca577aa941c5aed35334d6e028a966ded929d14e85654ab2b8e86e3fbc71"
+    },
+    {
+      "collection": "Shrub",
+      "name": "FFT ADD 4THS",
+      "frames": 16,
+      "pack": "Shrub/PACK3.syx",
+      "entry": 7,
+      "file": "Shrub/03-7.syx",
+      "sha256": "d910e0a3132a9745560f3b9d583687197d75f112a18b0c7db3d61887c0a3315d"
+    },
+    {
+      "collection": "Shrub",
+      "name": "808 SUB",
+      "frames": 11,
+      "pack": "Shrub/PACK4.syx",
+      "entry": 0,
+      "file": "Shrub/04-0.syx",
+      "sha256": "ec3be51b7a958ac51c9e8ea786f76d72cfe3506a6c3323b45175da461efb987c"
+    },
+    {
+      "collection": "Shrub",
+      "name": "DX BRASS 2",
+      "frames": 64,
+      "pack": "Shrub/PACK4.syx",
+      "entry": 1,
+      "file": "Shrub/04-1.syx",
+      "sha256": "91c387c515684cb5ddd2d6a53c93055fa3deba82febfe4a66f3e68df4a45e4e4"
+    },
+    {
+      "collection": "Shrub",
+      "name": "OOH YAH OO",
+      "frames": 3,
+      "pack": "Shrub/PACK4.syx",
+      "entry": 2,
+      "file": "Shrub/04-2.syx",
+      "sha256": "36a5026b1ec1eff3d9a22a31c8f7d7c913f7646edd47edcac754cce1e5172fa9"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PWM JUNO",
+      "frames": 32,
+      "pack": "Shrub/PACK4.syx",
+      "entry": 3,
+      "file": "Shrub/04-3.syx",
+      "sha256": "a8e65d53d27a3b8ab56fb17f3d8d7b769565346c395a3c9b5627070a3d13a636"
+    },
+    {
+      "collection": "Shrub",
+      "name": "SUBBASS 1",
+      "frames": 12,
+      "pack": "Shrub/PACK4.syx",
+      "entry": 4,
+      "file": "Shrub/04-4.syx",
+      "sha256": "eaa24f81f431e32d330648f0f8be572376d85688d8a6ffd05358d778231a56e2"
+    },
+    {
+      "collection": "Shrub",
+      "name": "FM SPLAT",
+      "frames": 16,
+      "pack": "Shrub/PACK4.syx",
+      "entry": 5,
+      "file": "Shrub/04-5.syx",
+      "sha256": "92f14ec60a9308791720d2cb0bf12e71992642aeb0e49111eca392f0f54e0ed4"
+    },
+    {
+      "collection": "Shrub",
+      "name": "S1 PRESETS 1",
+      "frames": 61,
+      "pack": "Shrub/PACK4.syx",
+      "entry": 6,
+      "file": "Shrub/04-6.syx",
+      "sha256": "76a12216329d8bc7f097cff47d51de5e55eced2fd1faced9e03b514583a6fb96"
+    },
+    {
+      "collection": "Shrub",
+      "name": "DronePad 2",
+      "frames": 64,
+      "pack": "Shrub/PACK4.syx",
+      "entry": 7,
+      "file": "Shrub/04-7.syx",
+      "sha256": "b694b17692930e74f202a90bbf6c86a557887be92a202e463b49772a376f4fd0"
+    },
+    {
+      "collection": "Shrub",
+      "name": "4088",
+      "frames": 16,
+      "pack": "Shrub/PACK5.syx",
+      "entry": 0,
+      "file": "Shrub/05-0.syx",
+      "sha256": "ecc241534851cbfca2777d5b30d26a598cfb50b1c51341fd8545c11b33d35eb4"
+    },
+    {
+      "collection": "Shrub",
+      "name": "FM PIANO",
+      "frames": 2,
+      "pack": "Shrub/PACK5.syx",
+      "entry": 1,
+      "file": "Shrub/05-1.syx",
+      "sha256": "c97d4d7b938ca45edfb494419e7f9788ff36db957f60aa8c7a5308478c2316a3"
+    },
+    {
+      "collection": "Shrub",
+      "name": "YOY64",
+      "frames": 64,
+      "pack": "Shrub/PACK5.syx",
+      "entry": 2,
+      "file": "Shrub/05-2.syx",
+      "sha256": "f9006e62f42ccebb59598088055ee4eba575bb5b94795108b8e15cd60d81b88f"
+    },
+    {
+      "collection": "Shrub",
+      "name": "BOWED METAL",
+      "frames": 9,
+      "pack": "Shrub/PACK5.syx",
+      "entry": 3,
+      "file": "Shrub/05-3.syx",
+      "sha256": "fe4f5d9c03e6fddbe4eaf7ece041315406d06b90942151efacb5a88e77502091"
+    },
+    {
+      "collection": "Shrub",
+      "name": "S1 PACK 1",
+      "frames": 61,
+      "pack": "Shrub/PACK5.syx",
+      "entry": 4,
+      "file": "Shrub/05-4.syx",
+      "sha256": "26d04568af4ea306d7161216c8ef5082601cf1fff086417991fefa9d8d15fdbb"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PERFECT SQ",
+      "frames": 32,
+      "pack": "Shrub/PACK5.syx",
+      "entry": 5,
+      "file": "Shrub/05-5.syx",
+      "sha256": "06db70342674c7c1dc49d22831c976f7dc57ad31f5d21ddb979683dc8f3cc044"
+    },
+    {
+      "collection": "Shrub",
+      "name": "DEBUSSY",
+      "frames": 16,
+      "pack": "Shrub/PACK5.syx",
+      "entry": 6,
+      "file": "Shrub/05-6.syx",
+      "sha256": "c1281635496a61cc9c2335a69877016883bd3e53807556356c28084d0446048e"
+    },
+    {
+      "collection": "Shrub",
+      "name": "CodeOrange-01",
+      "frames": 64,
+      "pack": "Shrub/PACK5.syx",
+      "entry": 7,
+      "file": "Shrub/05-7.syx",
+      "sha256": "e860b867837e0b7fae7b3d61aa88068b212be88f37d640c66ec7b0b5b8ce0997"
+    },
+    {
+      "collection": "Shrub",
+      "name": "BASIC MG",
+      "frames": 64,
+      "pack": "Shrub/PACK6.syx",
+      "entry": 0,
+      "file": "Shrub/06-0.syx",
+      "sha256": "f52047e5dafd9879aaccf4c8f7639419f27a826d4c5d00f24336dc4668cbe05b"
+    },
+    {
+      "collection": "Shrub",
+      "name": "S1 PACK 2",
+      "frames": 36,
+      "pack": "Shrub/PACK6.syx",
+      "entry": 1,
+      "file": "Shrub/06-1.syx",
+      "sha256": "c46c35d7a6ec4cbc54f1d966f6b0af65ed39a0a025dbae44bb8407ae4159413c"
+    },
+    {
+      "collection": "Shrub",
+      "name": "MATRIXY C64",
+      "frames": 32,
+      "pack": "Shrub/PACK6.syx",
+      "entry": 2,
+      "file": "Shrub/06-2.syx",
+      "sha256": "068896525c7914576a0c6e02b3adff7a7827c5ebd352a7ca932bf5f329b71063"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PWM C64",
+      "frames": 20,
+      "pack": "Shrub/PACK6.syx",
+      "entry": 3,
+      "file": "Shrub/06-3.syx",
+      "sha256": "409ee7bb3cc1acc5525207a8cbab514ff7171a70a29567931525cd740cb8ce45"
+    },
+    {
+      "collection": "Shrub",
+      "name": "BOTTLEBLOW",
+      "frames": 16,
+      "pack": "Shrub/PACK6.syx",
+      "entry": 4,
+      "file": "Shrub/06-4.syx",
+      "sha256": "b1529070a1b84c0f17b61a89dbb6227855c78628a949bd528f446aa8fed11daf"
+    },
+    {
+      "collection": "Shrub",
+      "name": "VINTAGESYNTH",
+      "frames": 16,
+      "pack": "Shrub/PACK6.syx",
+      "entry": 5,
+      "file": "Shrub/06-5.syx",
+      "sha256": "d2b25598c761e6a70b96aa7c6ebdfb386995a916d3881108835f8aeb2f689316"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PRIME",
+      "frames": 16,
+      "pack": "Shrub/PACK6.syx",
+      "entry": 6,
+      "file": "Shrub/06-6.syx",
+      "sha256": "93f1ccfc8002434385e4188424e87b8e341ac5bb32f74e09f60eaf827a6ebd62"
+    },
+    {
+      "collection": "Shrub",
+      "name": "ANgryDrill-01",
+      "frames": 21,
+      "pack": "Shrub/PACK6.syx",
+      "entry": 7,
+      "file": "Shrub/06-7.syx",
+      "sha256": "b01c7eddc6cc4722c2668137c59ca257461c02450d0afbf97b2ed5769e2b839a"
+    },
+    {
+      "collection": "Shrub",
+      "name": "FFT ADD 3RDS",
+      "frames": 16,
+      "pack": "Shrub/PACK7.syx",
+      "entry": 0,
+      "file": "Shrub/07-0.syx",
+      "sha256": "b1962492d8510a44078cd25f781e797bb3ae6b9c4fb7e07b134526c2e079b83d"
+    },
+    {
+      "collection": "Shrub",
+      "name": "LONGREECE",
+      "frames": 64,
+      "pack": "Shrub/PACK7.syx",
+      "entry": 1,
+      "file": "Shrub/07-1.syx",
+      "sha256": "4f81e9ffb40fd0894441dc0d607598575dc6fa3c6e11078593c0b3f42ccd2d56"
+    },
+    {
+      "collection": "Shrub",
+      "name": "BASIC OPL",
+      "frames": 8,
+      "pack": "Shrub/PACK7.syx",
+      "entry": 2,
+      "file": "Shrub/07-2.syx",
+      "sha256": "4d7458cfa65960fdb94d66f13cea97c15f0e0810ea52040302d3ca23dcf7caf4"
+    },
+    {
+      "collection": "Shrub",
+      "name": "MEMORY ORGAN",
+      "frames": 8,
+      "pack": "Shrub/PACK7.syx",
+      "entry": 3,
+      "file": "Shrub/07-3.syx",
+      "sha256": "4a5f246a815dd9b2b2b49a28cb245a918616537b43015064d042337417f37ff5"
+    },
+    {
+      "collection": "Shrub",
+      "name": "HARDWARE",
+      "frames": 64,
+      "pack": "Shrub/PACK7.syx",
+      "entry": 4,
+      "file": "Shrub/07-4.syx",
+      "sha256": "1412165e0ae270a4a9a99d20108462932adafe80a1c972be0e032354328ed0d2"
+    },
+    {
+      "collection": "Shrub",
+      "name": "HARM SERIES",
+      "frames": 24,
+      "pack": "Shrub/PACK7.syx",
+      "entry": 5,
+      "file": "Shrub/07-5.syx",
+      "sha256": "1d9ea2fb7b892a4f1f68d3f86e73cee536138a9a03dd52a2e79b691230754f64"
+    },
+    {
+      "collection": "Shrub",
+      "name": "SAW ROUNDED",
+      "frames": 16,
+      "pack": "Shrub/PACK7.syx",
+      "entry": 6,
+      "file": "Shrub/07-6.syx",
+      "sha256": "cd1986504b758c714617e786c3140153aca934a06f4c98b4576e230c033003a1"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PhaserCloud-01",
+      "frames": 21,
+      "pack": "Shrub/PACK7.syx",
+      "entry": 7,
+      "file": "Shrub/07-7.syx",
+      "sha256": "790ef7e99752429bbde5dcfc871b5cfa1272d97b56e565847f0ca12cf7c86698"
+    },
+    {
+      "collection": "Shrub",
+      "name": "REESE",
+      "frames": 43,
+      "pack": "Shrub/PACK8.syx",
+      "entry": 0,
+      "file": "Shrub/08-0.syx",
+      "sha256": "f971b1c96e80a7e7cdf2de2027e236d114d726466e4f85e67b7fa95ad1ac686d"
+    },
+    {
+      "collection": "Shrub",
+      "name": "REESEY MESS",
+      "frames": 14,
+      "pack": "Shrub/PACK8.syx",
+      "entry": 1,
+      "file": "Shrub/08-1.syx",
+      "sha256": "14292dce1bd6a2d915c071d5e66178dc2e7120edeea9aca2140d4677bdfa4334"
+    },
+    {
+      "collection": "Shrub",
+      "name": "ICANHASKICK",
+      "frames": 64,
+      "pack": "Shrub/PACK8.syx",
+      "entry": 2,
+      "file": "Shrub/08-2.syx",
+      "sha256": "99f7ae39250f2a9d879bedf365e6e48088b7aea16798451920ff02b5417f0409"
+    },
+    {
+      "collection": "Shrub",
+      "name": "PWM MDC",
+      "frames": 16,
+      "pack": "Shrub/PACK8.syx",
+      "entry": 3,
+      "file": "Shrub/08-3.syx",
+      "sha256": "23e41796fe1dca1a81d7fb2ced376c87c88bdc77f241407abbf9df85b5e2d8bd"
+    },
+    {
+      "collection": "Shrub",
+      "name": "SWEEP20",
+      "frames": 16,
+      "pack": "Shrub/PACK8.syx",
+      "entry": 4,
+      "file": "Shrub/08-4.syx",
+      "sha256": "aab54636183e508997aa8c05efbebc06208f830d49eb2bb688535a287c47c3e2"
+    },
+    {
+      "collection": "Shrub",
+      "name": "E YEAH",
+      "frames": 15,
+      "pack": "Shrub/PACK8.syx",
+      "entry": 5,
+      "file": "Shrub/08-5.syx",
+      "sha256": "4fe3b8994476cf0956216d96ae0bae6df8340a43773929e323be2a0d5071199a"
+    },
+    {
+      "collection": "Shrub",
+      "name": "NICE PLUGGER",
+      "frames": 32,
+      "pack": "Shrub/PACK8.syx",
+      "entry": 6,
+      "file": "Shrub/08-6.syx",
+      "sha256": "f13a108fc2b6da8baae8dcd87ccc09d1567c89d4f2589eb00b80023b89ce4eae"
+    },
+    {
+      "collection": "Shrub",
+      "name": "StarFall-01",
+      "frames": 4,
+      "pack": "Shrub/PACK8.syx",
+      "entry": 7,
+      "file": "Shrub/08-7.syx",
+      "sha256": "52f803f4a24476c4008711d8a2511a2a4985e805bb5b6c0605e4232c92fed60f"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "All Waves",
+      "frames": 4,
+      "pack": "Tonverk/PACK4.syx",
+      "entry": 0,
+      "file": "Tonverk/04-0.syx",
+      "sha256": "25a60d2701fa785528c73efb276085b40f8a7b299bcba66255a3059d3b6efa8a"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Basic Sine2Saw",
+      "frames": 64,
+      "pack": "Tonverk/PACK4.syx",
+      "entry": 1,
+      "file": "Tonverk/04-1.syx",
+      "sha256": "88da320c3ea857ef0e2258fcc1eac0ebf872ae0f720f91031b238145ad02c342"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Basic Sine2Square",
+      "frames": 64,
+      "pack": "Tonverk/PACK4.syx",
+      "entry": 2,
+      "file": "Tonverk/04-2.syx",
+      "sha256": "433999c34ba603d3294325b5c26e652cb09549e626788a3a04f64e3f326014fc"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Bass Bridge",
+      "frames": 64,
+      "pack": "Tonverk/PACK4.syx",
+      "entry": 3,
+      "file": "Tonverk/04-3.syx",
+      "sha256": "784bfb09bcac6c7ca15c35fd154a279354fd37b58fe75955b1b08c7c913bb80b"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Bowed Lowed",
+      "frames": 15,
+      "pack": "Tonverk/PACK4.syx",
+      "entry": 4,
+      "file": "Tonverk/04-4.syx",
+      "sha256": "6263984348b4d36105dc1e5fcad13fe8624ef81404250b0f751516967785ac84"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Cyber",
+      "frames": 64,
+      "pack": "Tonverk/PACK4.syx",
+      "entry": 5,
+      "file": "Tonverk/04-5.syx",
+      "sha256": "0587fd2c233ebb82f9c21e870b61d7851e7f65ae5775264a6ad6c7809a646afe"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Cyber Sweep",
+      "frames": 64,
+      "pack": "Tonverk/PACK4.syx",
+      "entry": 6,
+      "file": "Tonverk/04-6.syx",
+      "sha256": "420f8f8da9d57f60f3bb0f735cc6feaca3734305ee880adc718fc12f7183d251"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Doom Cymbal",
+      "frames": 64,
+      "pack": "Tonverk/PACK4.syx",
+      "entry": 7,
+      "file": "Tonverk/04-7.syx",
+      "sha256": "2f0cb5b5bafe42302a494bf140398119d39d6638323b1bc4847f805b5abd557a"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Dystopian",
+      "frames": 64,
+      "pack": "Tonverk/PACK5.syx",
+      "entry": 0,
+      "file": "Tonverk/05-0.syx",
+      "sha256": "d44b342d005796b96f5e25c141b49aa9c655c3d28fb9379d6f36215cd690b06e"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Engine",
+      "frames": 64,
+      "pack": "Tonverk/PACK5.syx",
+      "entry": 1,
+      "file": "Tonverk/05-1.syx",
+      "sha256": "2ff831839630d5a55cb0d8c63a9d55f56ad98c1be89d18266449e0e56520315e"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Engineered",
+      "frames": 64,
+      "pack": "Tonverk/PACK5.syx",
+      "entry": 2,
+      "file": "Tonverk/05-2.syx",
+      "sha256": "50e3c58c6d5e179745bc9ef6d756568f5508ca4fe24fda741e007f70535c9da8"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Engines",
+      "frames": 64,
+      "pack": "Tonverk/PACK5.syx",
+      "entry": 3,
+      "file": "Tonverk/05-3.syx",
+      "sha256": "6cc11d2b2d4a6571b19691227dfbf3f618eb7182ef22083f723d30535c90f9e4"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "FM Two",
+      "frames": 64,
+      "pack": "Tonverk/PACK5.syx",
+      "entry": 4,
+      "file": "Tonverk/05-4.syx",
+      "sha256": "8a034b05499ac65246a4b40cd6e6cd143f1f4184c10a52f04af88d1374afca72"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Folded Fun",
+      "frames": 64,
+      "pack": "Tonverk/PACK5.syx",
+      "entry": 5,
+      "file": "Tonverk/05-5.syx",
+      "sha256": "75f2d03d65c316949e78af63fd642a813a2cb936920609a2571654ad970456ed"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Folder",
+      "frames": 64,
+      "pack": "Tonverk/PACK5.syx",
+      "entry": 6,
+      "file": "Tonverk/05-6.syx",
+      "sha256": "708aea34d52a5b1cb65c84aabab5c4bc7777f34bc93b77f432bd9c12b7667f34"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Friendly House",
+      "frames": 32,
+      "pack": "Tonverk/PACK5.syx",
+      "entry": 7,
+      "file": "Tonverk/05-7.syx",
+      "sha256": "4b7f1d8156dd10ae57682b675a0661e6eaf5fee27eac04f5a79e591f364dc604"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Growlaren",
+      "frames": 64,
+      "pack": "Tonverk/PACK6.syx",
+      "entry": 0,
+      "file": "Tonverk/06-0.syx",
+      "sha256": "67301f28f01b06da677801077d8888b26d168134db72e4f5846fa11de44fa230"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Hex Chaos",
+      "frames": 64,
+      "pack": "Tonverk/PACK6.syx",
+      "entry": 1,
+      "file": "Tonverk/06-1.syx",
+      "sha256": "42a97c42a1dc23e844206be8abcf36576e4923f17f5a13708c5af7efc3de505f"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Hexen Bottle",
+      "frames": 64,
+      "pack": "Tonverk/PACK6.syx",
+      "entry": 2,
+      "file": "Tonverk/06-2.syx",
+      "sha256": "8631e56bf0a9c69c0a2ccb1accac70bc6aa631fd984430e794fe710843da5b3e"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "HS Saw",
+      "frames": 64,
+      "pack": "Tonverk/PACK6.syx",
+      "entry": 3,
+      "file": "Tonverk/06-3.syx",
+      "sha256": "dfad050e9f22e2a0c7fc613b78df4e36fef6dc816dfd36ac93c09ebbe2862790"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "HS Sine",
+      "frames": 64,
+      "pack": "Tonverk/PACK6.syx",
+      "entry": 4,
+      "file": "Tonverk/06-4.syx",
+      "sha256": "43e47e8edd45702733934d7913cd57fdff36efbbc29f9ea8ff16c6e17085d443"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "HS Square",
+      "frames": 64,
+      "pack": "Tonverk/PACK6.syx",
+      "entry": 5,
+      "file": "Tonverk/06-5.syx",
+      "sha256": "72ff70799cf49797fc6fe4fd8857f3718aa18594128e7ecaa346d67dd2736fe4"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "HS Trapezoid",
+      "frames": 64,
+      "pack": "Tonverk/PACK6.syx",
+      "entry": 6,
+      "file": "Tonverk/06-6.syx",
+      "sha256": "3532c53afad7071ab95d0e99160a91a2f25b9e9aee9dbfe6215e75a227632347"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "HS Tri",
+      "frames": 64,
+      "pack": "Tonverk/PACK6.syx",
+      "entry": 7,
+      "file": "Tonverk/06-7.syx",
+      "sha256": "f893658cc4d9c4b809482d3f2a0ec5f71defb4986f1f62939fa1bea9d557646a"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Intense Icing",
+      "frames": 32,
+      "pack": "Tonverk/PACK7.syx",
+      "entry": 0,
+      "file": "Tonverk/07-0.syx",
+      "sha256": "f1557e7b396095e2db3d4e35b535e6ebc64b29548451a41298e4ecca3fd30840"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Liquid Hand",
+      "frames": 64,
+      "pack": "Tonverk/PACK7.syx",
+      "entry": 1,
+      "file": "Tonverk/07-1.syx",
+      "sha256": "abd7c0771bd11eaa42a49756a50d386057fefafec6fea4a6678575e6e6e6e246"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Loaf I",
+      "frames": 64,
+      "pack": "Tonverk/PACK7.syx",
+      "entry": 2,
+      "file": "Tonverk/07-2.syx",
+      "sha256": "4748972b177bbadb00f78f0c2d6759e3420f318d32bbca3f578ebc09d807b208"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Low Bass",
+      "frames": 64,
+      "pack": "Tonverk/PACK7.syx",
+      "entry": 3,
+      "file": "Tonverk/07-3.syx",
+      "sha256": "c215e42f05e4230042b53782e0a17a6f729fcc8c0bdfc4018d93a1c76b48cdcc"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Lowkey Piano",
+      "frames": 41,
+      "pack": "Tonverk/PACK7.syx",
+      "entry": 4,
+      "file": "Tonverk/07-4.syx",
+      "sha256": "c624f14f80672f0170e05b94f92099f78eff43ebc4556f5ef174fd57d9836fca"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Maskin",
+      "frames": 64,
+      "pack": "Tonverk/PACK7.syx",
+      "entry": 5,
+      "file": "Tonverk/07-5.syx",
+      "sha256": "1716e4dc8800572d852ff3739b2fb4b2be37f2d5100545af6746f4babbe4b92b"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Mayhem",
+      "frames": 64,
+      "pack": "Tonverk/PACK7.syx",
+      "entry": 6,
+      "file": "Tonverk/07-6.syx",
+      "sha256": "6c539cf1c14829336f98f2e255bc62db13e964e1900b72deccc27d608891cbb4"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Mecha Banter",
+      "frames": 15,
+      "pack": "Tonverk/PACK7.syx",
+      "entry": 7,
+      "file": "Tonverk/07-7.syx",
+      "sha256": "e58417795daaf9574a3c6df4ec62a9beaba7b628403fc4b7251faf810413f648"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Mega Metal",
+      "frames": 60,
+      "pack": "Tonverk/PACK8.syx",
+      "entry": 0,
+      "file": "Tonverk/08-0.syx",
+      "sha256": "78c5e6ff45c58977381123392646cf31cbddfb16a8b8957227a5c705b9927c00"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "MM VO",
+      "frames": 64,
+      "pack": "Tonverk/PACK8.syx",
+      "entry": 1,
+      "file": "Tonverk/08-1.syx",
+      "sha256": "b0c040b9733c0b11103efc108005cd2b2c0028216048c93648d94384288d1adb"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "MM Vocalist",
+      "frames": 64,
+      "pack": "Tonverk/PACK8.syx",
+      "entry": 2,
+      "file": "Tonverk/08-2.syx",
+      "sha256": "51f7a3867052f2786e4ad3296e7c534dbb2d120b13f3a0fb84500176d8e0ef13"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Nightmare",
+      "frames": 64,
+      "pack": "Tonverk/PACK8.syx",
+      "entry": 3,
+      "file": "Tonverk/08-3.syx",
+      "sha256": "6485af589714163669f42832e0c9f112b7ec74c84738847a34d5da893dbbccce"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Noise Slurred",
+      "frames": 11,
+      "pack": "Tonverk/PACK8.syx",
+      "entry": 4,
+      "file": "Tonverk/08-4.syx",
+      "sha256": "b07f542bb18b5993b19151959e680af95343195a1cfa8dc929b46e4d06d607c0"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Noisy",
+      "frames": 64,
+      "pack": "Tonverk/PACK8.syx",
+      "entry": 5,
+      "file": "Tonverk/08-5.syx",
+      "sha256": "e09ad026b799e32e0bd285b5c9203bdd2926044a08083745424ef8b3edfd06de"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Pew pew pew",
+      "frames": 64,
+      "pack": "Tonverk/PACK8.syx",
+      "entry": 6,
+      "file": "Tonverk/08-6.syx",
+      "sha256": "7f918e3a4e468cac7c5c182191e42128595d8a8f10daf03a702886f493e7fb13"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Phono",
+      "frames": 64,
+      "pack": "Tonverk/PACK8.syx",
+      "entry": 7,
+      "file": "Tonverk/08-7.syx",
+      "sha256": "4cb4dfba5639d16923de3772a3ee023e8cad15433d1b593f6eb37efb3295f887"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Pinanino",
+      "frames": 8,
+      "pack": "Tonverk/PACK9.syx",
+      "entry": 0,
+      "file": "Tonverk/09-0.syx",
+      "sha256": "0228bfb70e680a9769174bcb203f6dfee83cce130591a92e88f947c4b1611c93"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Pinaoko",
+      "frames": 9,
+      "pack": "Tonverk/PACK9.syx",
+      "entry": 1,
+      "file": "Tonverk/09-1.syx",
+      "sha256": "2f105e89e8e114b79f4a90ec3f542d53e38d190218993ee0b884447f8e6fe2c1"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "PWM Support",
+      "frames": 64,
+      "pack": "Tonverk/PACK9.syx",
+      "entry": 2,
+      "file": "Tonverk/09-2.syx",
+      "sha256": "67a5829a77528e0cffb09073e2724189ac71c97c84878ba2444aef8a84e75c82"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Quant Noise",
+      "frames": 11,
+      "pack": "Tonverk/PACK9.syx",
+      "entry": 3,
+      "file": "Tonverk/09-3.syx",
+      "sha256": "c84f7e33ada5cd2545e3cac662f91cb181731f36098df7d02cbe345226f1135c"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Scar",
+      "frames": 64,
+      "pack": "Tonverk/PACK9.syx",
+      "entry": 4,
+      "file": "Tonverk/09-4.syx",
+      "sha256": "3f22e8730fb04974dd0cb9e85c8377f7e7b2319415ab3dfad956bfb692c91ed5"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Scrapyard",
+      "frames": 29,
+      "pack": "Tonverk/PACK9.syx",
+      "entry": 5,
+      "file": "Tonverk/09-5.syx",
+      "sha256": "dba9aec642b11c39205d808dafd00b4b62189011a15e4029ef284aca466b034f"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Siberia",
+      "frames": 64,
+      "pack": "Tonverk/PACK9.syx",
+      "entry": 6,
+      "file": "Tonverk/09-6.syx",
+      "sha256": "959e339db6653ad52d35192b0f0f9f97d9962db2342b3b3dc885da5da5aca97b"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Sign To The Saw",
+      "frames": 32,
+      "pack": "Tonverk/PACK9.syx",
+      "entry": 7,
+      "file": "Tonverk/09-7.syx",
+      "sha256": "8fb5609e7de087d261ccf146b14363bc7e9fec998cb03b75ef89d9ba06793113"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Soft Loft",
+      "frames": 7,
+      "pack": "Tonverk/PACK10.syx",
+      "entry": 0,
+      "file": "Tonverk/10-0.syx",
+      "sha256": "290b3a507ce053479aeb2c78647690e95c8390be925ab10686c76f5d3767e24e"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Spacecraft",
+      "frames": 64,
+      "pack": "Tonverk/PACK10.syx",
+      "entry": 1,
+      "file": "Tonverk/10-1.syx",
+      "sha256": "0b79520624bef07f53a2d4f956e4945c0f4212a66fbba136a57016a999cc09b6"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Squats",
+      "frames": 20,
+      "pack": "Tonverk/PACK10.syx",
+      "entry": 2,
+      "file": "Tonverk/10-2.syx",
+      "sha256": "48b62369ce98f8a8ab945f28378a7d4808a299cbcfe3c0b4b01408f1c1d556b6"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Swarm",
+      "frames": 64,
+      "pack": "Tonverk/PACK10.syx",
+      "entry": 3,
+      "file": "Tonverk/10-3.syx",
+      "sha256": "dfb75e87aa2fd31b3497c6c506ebf601bda70c7aee6190c69fc085041d114bf1"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Taro Finder",
+      "frames": 12,
+      "pack": "Tonverk/PACK10.syx",
+      "entry": 4,
+      "file": "Tonverk/10-4.syx",
+      "sha256": "92428a6219c50dc354fbbd2af259bf9a2cb9cc3ccf90c257ed780fbb151579ac"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Terriblvan",
+      "frames": 32,
+      "pack": "Tonverk/PACK10.syx",
+      "entry": 5,
+      "file": "Tonverk/10-5.syx",
+      "sha256": "2694c229de98b6f532afbd7debc3f22c5ce77d6f26b2c75f32633ebffa46cb63"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "That Piano",
+      "frames": 53,
+      "pack": "Tonverk/PACK10.syx",
+      "entry": 6,
+      "file": "Tonverk/10-6.syx",
+      "sha256": "27c88c0a373793f77ec3d3e38a34f7004d7160d4aba21119538171784314aaa2"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Thinner",
+      "frames": 64,
+      "pack": "Tonverk/PACK10.syx",
+      "entry": 7,
+      "file": "Tonverk/10-7.syx",
+      "sha256": "262b60fb0208a5d2b16f363ea4e90b72db5841f803babadfd95ac032b3652828"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Three Folding",
+      "frames": 64,
+      "pack": "Tonverk/PACK11.syx",
+      "entry": 0,
+      "file": "Tonverk/11-0.syx",
+      "sha256": "cd3b5ff694f98cf37629372175a7de8425aba711d31338e20806c67b28096623"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Toneh",
+      "frames": 64,
+      "pack": "Tonverk/PACK11.syx",
+      "entry": 1,
+      "file": "Tonverk/11-1.syx",
+      "sha256": "82f253e84772ce09096edfd6b874e596a75496db2176cc5a11be6651e7d6ebc2"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Tradjazz",
+      "frames": 2,
+      "pack": "Tonverk/PACK11.syx",
+      "entry": 2,
+      "file": "Tonverk/11-2.syx",
+      "sha256": "39e0ede8d6935b88f4f2380a71d5777965f17bac16b0a65c05a4e71be54425b8"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Tri Fold",
+      "frames": 64,
+      "pack": "Tonverk/PACK11.syx",
+      "entry": 3,
+      "file": "Tonverk/11-3.syx",
+      "sha256": "b0d040bac0734bb30f58beb8668b6bd8151147837d71538a23cfbb13a610d88f"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Trydent",
+      "frames": 64,
+      "pack": "Tonverk/PACK11.syx",
+      "entry": 4,
+      "file": "Tonverk/11-4.syx",
+      "sha256": "2d683426c2b7168f56409e90085ec1aa601c57a7e6e627335c37b7a19455f205"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Twixter",
+      "frames": 58,
+      "pack": "Tonverk/PACK11.syx",
+      "entry": 5,
+      "file": "Tonverk/11-5.syx",
+      "sha256": "9c19b842dc847d03e20611a5b501aec9b8a86b5947b6f3f49dbafffa55859882"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Utter Space",
+      "frames": 64,
+      "pack": "Tonverk/PACK11.syx",
+      "entry": 6,
+      "file": "Tonverk/11-6.syx",
+      "sha256": "0ed53a608f5dcacf6e45970164d2f90ee7c30447b4d24d51234e6b11b0950a7a"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Vild",
+      "frames": 32,
+      "pack": "Tonverk/PACK11.syx",
+      "entry": 7,
+      "file": "Tonverk/11-7.syx",
+      "sha256": "8b5e8fecb276181387216ed6a2579e85bae4e521330b84ab7973698251447318"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Wasteland",
+      "frames": 64,
+      "pack": "Tonverk/PACK12.syx",
+      "entry": 0,
+      "file": "Tonverk/12-0.syx",
+      "sha256": "7fbe9b7d357d53d8e6d1d978af494c1e8197f248b4b2bd7656e080aa755441f6"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Watery",
+      "frames": 64,
+      "pack": "Tonverk/PACK12.syx",
+      "entry": 1,
+      "file": "Tonverk/12-1.syx",
+      "sha256": "f1b0767e72f6eb4a2a1022a4837db06bff58c19ba8cbe53b561a3dc2ea55a58e"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Wavey Weaver",
+      "frames": 64,
+      "pack": "Tonverk/PACK12.syx",
+      "entry": 2,
+      "file": "Tonverk/12-2.syx",
+      "sha256": "d82f40793cfddfeccc9957fac057fbc17c3c2c7d1c93500b16f7f0cf44439ec9"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Which Bass",
+      "frames": 64,
+      "pack": "Tonverk/PACK12.syx",
+      "entry": 3,
+      "file": "Tonverk/12-3.syx",
+      "sha256": "703c075f36c1faacb7f63988b21ac72907901d702415ecf77ac1740ff1652915"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Wild",
+      "frames": 32,
+      "pack": "Tonverk/PACK12.syx",
+      "entry": 4,
+      "file": "Tonverk/12-4.syx",
+      "sha256": "545fc4f4e1feee85621eb3d393efc50b03fcd9901cc2a865284dd807c5abb734"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Wild Cymbal",
+      "frames": 64,
+      "pack": "Tonverk/PACK12.syx",
+      "entry": 5,
+      "file": "Tonverk/12-5.syx",
+      "sha256": "49e9d079f7fe734faa2e043e377c4368f0b0158e923077e0f78feb1eb33c81b9"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Wilder",
+      "frames": 32,
+      "pack": "Tonverk/PACK12.syx",
+      "entry": 6,
+      "file": "Tonverk/12-6.syx",
+      "sha256": "855b907dbaaac6d31b921e6525b6d8de917eac956c13d248f0b76f882d7ebca1"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Winter Street",
+      "frames": 64,
+      "pack": "Tonverk/PACK12.syx",
+      "entry": 7,
+      "file": "Tonverk/12-7.syx",
+      "sha256": "3426864df3def4672296dc712cd520002c9c6e67ad8c37ec3bb9e62dc6c1ad03"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Witch Bass",
+      "frames": 64,
+      "pack": "Tonverk/PACK13.syx",
+      "entry": 0,
+      "file": "Tonverk/13-0.syx",
+      "sha256": "2453c3d22a0fe088d2b3c2d9f0cf6f52a240048e364e8aad6cddcf012b78f1b5"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Xtra Tersty",
+      "frames": 29,
+      "pack": "Tonverk/PACK13.syx",
+      "entry": 1,
+      "file": "Tonverk/13-1.syx",
+      "sha256": "fc9dc5e2d7bf45eb7a90f6d55303c44a8f148feb9dc68aa639a547fdb539e2a1"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "Xymbal",
+      "frames": 64,
+      "pack": "Tonverk/PACK13.syx",
+      "entry": 2,
+      "file": "Tonverk/13-2.syx",
+      "sha256": "97b530c559098dc728fce152a2cf7097be4b5491f94520181818ec1ccc68bd4f"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "abs2",
+      "frames": 64,
+      "pack": "Tonverk/PACK13.syx",
+      "entry": 3,
+      "file": "Tonverk/13-3.syx",
+      "sha256": "13b30a2f14a29257af9d9c210c7c4543cc19e94cba8af6d8e5576db346bc6ab3"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "abs3",
+      "frames": 64,
+      "pack": "Tonverk/PACK13.syx",
+      "entry": 4,
+      "file": "Tonverk/13-4.syx",
+      "sha256": "8065432a7c5a2c96f2a2f8de774f05df1a6c338cd3246879b86f2958f380c608"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "AWG Comb2",
+      "frames": 64,
+      "pack": "Tonverk/PACK13.syx",
+      "entry": 5,
+      "file": "Tonverk/13-5.syx",
+      "sha256": "e5ff3c36b77e56b1657437ed860defc31387944b94467828431bf7a1bc67915c"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "AWG Comb5",
+      "frames": 64,
+      "pack": "Tonverk/PACK13.syx",
+      "entry": 6,
+      "file": "Tonverk/13-6.syx",
+      "sha256": "9937c91d100da8666d392cc09e8b56053031eb2742431e45018e0dc30c930003"
+    },
+    {
+      "collection": "Tonverk",
+      "name": "AWG Comb9",
+      "frames": 64,
+      "pack": "Tonverk/PACK13.syx",
+      "entry": 7,
+      "file": "Tonverk/13-7.syx",
+      "sha256": "c606a5e56408ce784a514ca5d388b680ece6c3b61cbe383da6da1b7822e3bdec"
+    }
+  ]
+}

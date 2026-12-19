@@ -1,0 +1,4 @@
+{
+  "DBX-DR": {"title": "Dark Feedback Drone", "type": "Synth", "keywords": ["drone", "sub oscillator", "saw", "ladder filter"]},
+  "DBX-K2": {"title": "Resonator Kick", "type": "Kick", "keywords": ["bass drum", "bassdrum", "korg volca kick"]}
+}

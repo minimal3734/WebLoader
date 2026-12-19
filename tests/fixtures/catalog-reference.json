@@ -284,6 +284,201 @@
     "contentId": "447163ee1497e83435ad0062abd29afd6dea0a0ac3525138d2469b769e061cec",
     "words": 1020
   },
+  "minimal/DCR-01.syx": {
+    "hash": "f86cec3db9abdb808a39e7c37e968cc85bbaa84d61428119a5834e558c280f4d",
+    "contentId": "1cbc95b238c43520052e8c807bb6d1c24387fd35b2de3f3822e48ddb71414749",
+    "words": 123
+  },
+  "minimal/DCR-02.syx": {
+    "hash": "e4629aed4cf2ed5b2fa471f156d764e243a0578150508a2d6abc2b40dbc6a1bb",
+    "contentId": "b0c36b1638976458ae14d2f57a104babfdf6e8909c77d9b86a6405438657c884",
+    "words": 140
+  },
+  "minimal/DCR-07.syx": {
+    "hash": "9bc9ffdc6af7a54d209b9b8496fb0794a1fd2b4b1763253df89001e87ae8ad0a",
+    "contentId": "dcf831eebad849f20e1fc8b5c030ba44c2213ad90e26860671967e8680565942",
+    "words": 168
+  },
+  "minimal/LPG-01.syx": {
+    "hash": "be1f972ade41c2f57d370746a50245c3ba016105ed9c5611cac7d0b26d9eb7a2",
+    "contentId": "d7d5bcf23bf4e35e8ec2b9244d410dd7a8817bcd9dc873bfb97580169fd7d7ff",
+    "words": 289
+  },
+  "minimal/MIX-01.syx": {
+    "hash": "3415025e6168dbcaa7a228ab150a92bb21184d8fd22ddce976d39b595da29e63",
+    "contentId": "a2f1b7269813fdfaa31041c7f6535e3d1d309562c0e4ab93a042d2da86af06fa",
+    "words": 39
+  },
+  "minimal/MIX-02.syx": {
+    "hash": "34fe576f967925e26117d3ead744ce8e082103814cf343537a6912bbd9577cc2",
+    "contentId": "2639375dbb8e73e85350a726e4fed5c7ccba5eff539668d46fe46ec91dce8ade",
+    "words": 244
+  },
+  "minimal/NOI-03.syx": {
+    "hash": "84360741530fe02988919df9be1157ca21b7fa64c2b551135998f2cff52249e9",
+    "contentId": "bf01f70bd2dec6e5aafc45dba3143d78650ff6dcfecc76eda139fe2375a2c8f9",
+    "words": 349
+  },
+  "minimal/NOI-04.syx": {
+    "hash": "490e309e5482732e0821684a66321b03dc757e183844054299ec1a01f7cb51c8",
+    "contentId": "14791f6f384189c4966092b37e97ffa62f727b9a14a8dfb095ee5726c76db382",
+    "words": 665
+  },
+  "minimal/NOI-H1.syx": {
+    "hash": "696f7eb3d11a45665aecceceab59895e56fa3927010429d6c0c8257f95859e0f",
+    "contentId": "a22476f8df32197faefdc4bd8fd18d8f28d9d1c7984609f20d5316d065e08894",
+    "words": 597
+  },
+  "minimal/NOI-H2.syx": {
+    "hash": "ed69a8943199960fdaf3b425ff81cd654c79f83565143dbaa8726a5765c0f652",
+    "contentId": "5e513e60fd552180be4018f0cff01dd5272c6290b3285d49709ef980814d5b8e",
+    "words": 60
+  },
+  "minimal/NOI-T1.syx": {
+    "hash": "6ba70b038a8a66cd27f0c280fd3ebd69377efe9c4075dbddd0ca640aa1bfa66a",
+    "contentId": "491c032f9fffeed88ca91f6b8008d22088ce303dccb63e949417199793e7c1e0",
+    "words": 4688
+  },
+  "minimal/NOI-T2.syx": {
+    "hash": "02560832a0826d27cf999160e1d754cb91a8a23872278f9407b6a4e9ecd9a0a2",
+    "contentId": "25894bc14e7067a35f8ce1b8955eada81d48e578e81dbff735e74e79f2c3b69d",
+    "words": 64
+  },
+  "minimal/OTT-01.syx": {
+    "hash": "51a62a68e4ae86e0d9412c12b5946cd42b961026954fd39bf71b888ed71deb00",
+    "contentId": "549784df647666f3e78773f793b661e176123716bb03080e8405db1263756c6e",
+    "words": 1504
+  },
+  "minimal/PSH-01.syx": {
+    "hash": "552c0fa4d0515a7a6954a227005a1e04f544c1cfc1d9953aabee3afc28ae2683",
+    "contentId": "e04a92c77eaeccd2b61d7c38c03e834de21583876b233dd0c2d49dd1cdaa53fc",
+    "words": 1148
+  },
+  "minimal/PSH-02.syx": {
+    "hash": "d841099165fe5bb53874b9c9977fe52a9ded03a0a33acb25bf75a0113c32b494",
+    "contentId": "5b543793d6c32bcb87f8675f6f21737f3536f07ecb3d02a4b9410b40934f487e",
+    "words": 371
+  },
+  "minimal/RES-OA.syx": {
+    "hash": "add98191adadbbc543851fb14f29df650273f204d418c170a2ebfa975bfe5a35",
+    "contentId": "0eb9dc98630ea1d6e7b34cdd259b500c3b8b924d0a0b9fdef657f328e6e0af47",
+    "words": 244
+  },
+  "minimal/RVB-01.syx": {
+    "hash": "e4d75a16a75493c6f096b14ff3f3f04f76ca6c1d35889fda0d092f37a78b0472",
+    "contentId": "b68fa7ffff139951d088baa8ce13e18e0defb231332f25e394efc87064307265",
+    "words": 1100
+  },
+  "minimal/RVB-02.syx": {
+    "hash": "23ae973127557fe05652148b13f7aa4af28d1e2b92eaabba589d54522b9652f0",
+    "contentId": "6c060b1d05aba994f0f173c0ceb07fa0dcc58424f9c7918164b498aaf4a85d19",
+    "words": 412
+  },
+  "minimal/RVB-03.syx": {
+    "hash": "0025d510235a002d79ef8502e47e21aa3f53af73bdea9277618977fd6bb160e2",
+    "contentId": "2f6c2856878fd8b813a87341202c6af462ac30acb2ca35927e86e7309b60e64a",
+    "words": 796
+  },
+  "minimal/RVB-04.syx": {
+    "hash": "e25d0361d2725044beb4bde9532351db9dcf369b467de833696859fcdbd8ac67",
+    "contentId": "9f124388b65fd01c6a44970e05d751210ea30332c5f99f0e7d12965d59f3d474",
+    "words": 1156
+  },
+  "minimal/RVB-05.syx": {
+    "hash": "653c390ea3674e883162278c76a820c8d1ff1126ce1e593fa41ea5df4629c40e",
+    "contentId": "de77e96376b92855d8247597a3aa90b2a813c482e823e3c3b1dbd434d448a09e",
+    "words": 1938
+  },
+  "minimal/RVB-06.syx": {
+    "hash": "81385ddf5cb00085863a3edcb60b9fd669dcc9ef2c13493a0760f46170ba4356",
+    "contentId": "dcc578e575ad505be07c6c9b1fe94d80722155b7e99bc0c9cd216d7b5e2d0c29",
+    "words": 509
+  },
+  "minimal/RVB-07.syx": {
+    "hash": "a24a6b791b0cab818b47b723c2883aee08c68c3068f5f88dd90e459438de34bd",
+    "contentId": "a7fad219ed4b1240bf652a95d76013e3fc5ada54bd8e1264f06fc4a28e74cd42",
+    "words": 3934
+  },
+  "minimal/RVB-08.syx": {
+    "hash": "8b5dc0a91fd79f1f64c135cd5a6fd356d3031a192cbfac45b4ff294947e5622a",
+    "contentId": "247c246f2596b07f9738515491ba21811e0cffa15177e352c3d4cf650343be81",
+    "words": 1465
+  },
+  "minimal/RVB-M1.syx": {
+    "hash": "f5f7ab8b74a7d1ca4c2d09f5ef47b21d5f4ed87be547eb24c503f62ffd44a30e",
+    "contentId": "95bd5496e10676e3022eed105011fbb5fc43fef3f08db0c0cab7e24462fa328b",
+    "words": 9029
+  },
+  "minimal/RVB-M2.syx": {
+    "hash": "68de1d7b151a45fbcd181c1a8e1ddeaad9ae945e895ef6a6f16d2244eaa0c790",
+    "contentId": "0f2d25a17452e53054f6df26a83c1c907420048c748d3391fedd1d6369d3ca19",
+    "words": 131
+  },
+  "minimal/RVB-X1.syx": {
+    "hash": "e1812b10daf22d1ad6b97bb1b7e01dc05e00c467b9880a08addf186c74ece9ae",
+    "contentId": "8994586d36eb9fd311ef521afcae5d8e859d2ac0ce2d172601186b4cada08275",
+    "words": 6139
+  },
+  "minimal/RVB-X2.syx": {
+    "hash": "30e4578b169b1593634edfee4d6b2ecf0460cc3fe9790aa79664fac4e9ee6302",
+    "contentId": "7f3b4b794ce62e0cb465f1c4326cd09f69a12ccddfc025924088b44acd75111e",
+    "words": 97
+  },
+  "minimal/RVB-X3.syx": {
+    "hash": "39458938d890ab23791618c0aa743a5ae0d6224c8495e1a54d3f3269b1f8490c",
+    "contentId": "c0eba22c82b4b32e55aa4502689ec57e5f94e1f5072e0cc50713a7fbb7eeb4c8",
+    "words": 97
+  },
+  "minimal/RVB-X4.syx": {
+    "hash": "9e0bdad95e32b03532dc7b3d12428128cc73c84832b69a431ae845df87a0a5fe",
+    "contentId": "947f0fc6893a7a6605b4578caf67c82bf7fee5c6d330d1d70c3f46d54513c7e6",
+    "words": 97
+  },
+  "minimal/RVB-X5.syx": {
+    "hash": "036c50e3e2628249a484aca9576100efb39e0253001f99883565ec6128438602",
+    "contentId": "96c079e7c8aa15cbf363f293eecf9edcd98caf1f3ba06066e93cf04e00b59931",
+    "words": 97
+  },
+  "minimal/RVB-X6.syx": {
+    "hash": "d3e7ed25d4edbfbe427296288386b9b9b144c4a29d79806945e69fb73c1ea640",
+    "contentId": "bfd6d6b3e8116bed14616ac3b462dd4fce60507d21983624c7ded7577a07b7bb",
+    "words": 97
+  },
+  "minimal/RVB-Y1.syx": {
+    "hash": "588ab97e575b9194a1526d0db5887801dc2dd3f0d8828b014be52ac318b71966",
+    "contentId": "395902535763ea26424658942da731ce9aed023a4ce6286297bf31940ec1d201",
+    "words": 3692
+  },
+  "minimal/RVB-Y2.syx": {
+    "hash": "a62e5dd8342ccb4d04cdb899887127ada6c5a974dbbe985bbf8aba536164b701",
+    "contentId": "36d28bedee3706d2da463e1ed6405f1e085a7fd265744ffe98b6fa1dfb8e723d",
+    "words": 97
+  },
+  "minimal/RVB-Y3.syx": {
+    "hash": "a7d646cf58f819fe5e6c18fcd7f2446811cadcfccd8b6a2374f9c92f989f9024",
+    "contentId": "0dbc046e3ed91cb2a3c793c320bb53ae528725a3e37819887c35ea1c0e1c179d",
+    "words": 97
+  },
+  "minimal/SYN-FM.syx": {
+    "hash": "ba6d82536d27fc7a91ee5014a5b8408a35324b662b573046eee71e3027e2d9b3",
+    "contentId": "b55a01e1cb732b889b54f89050bcb3f532905524f482f4f074760b736ff3b2d2",
+    "words": 323
+  },
+  "minimal/SYN-OD.syx": {
+    "hash": "2aeb106916e52d5e70d46df5297dcb68eaff0ec0899dc88dd2c15aa20d85ab5e",
+    "contentId": "cdfc26855d3ee48386f0d7472f49a44a4ad29895397f561d2d718582a295047e",
+    "words": 1779
+  },
+  "minimal/WTB-03.syx": {
+    "hash": "fa60a7d07b606ea882cdb0279f48eeb579e9a0844ac79f66729d43b5509d2425",
+    "contentId": "3d61dee842c8d694b729418002c495b09d3ebc7053468be6029ecbe75d481dad",
+    "words": 3011
+  },
+  "minimal/WTB-04.syx": {
+    "hash": "5fd67901790cee49ed99d3a7e3604c4849462ece9157156576a86770b3c506ab",
+    "contentId": "ec9bb9679e4304ef808fb5ac28b7a4a705c383d32d1e838e119e3827bccfb277",
+    "words": 3502
+  },
   "murdenihcam/RAM-GR_U11.syx": {
     "hash": "3c5c12304d661a662109053f91c7ae5d9a04df2309a6a7f785b590714056b738",
     "contentId": "6343d1e95a78598cd93ab5f729430eaf2e199c2d2915b26b529dd57c5a2948a1",
@@ -628,30 +823,5 @@
     "hash": "b64c9f10ed81d9d660c9cc12dcedfa765231bf05fd67f9c857cfea155a5e6f82",
     "contentId": "0bc5a9b29265da54072c3689f98f3d025ee22a992344e96b3ceb8f136b57e4e1",
     "words": 2437
-  },
-  "minimal/RVB-XA.syx": {
-    "hash": "348c83fefafb3b5c194695969be528cf716b2f1f26b1b41feac58fbd1e8861d8",
-    "contentId": "a43eb1e9e6672fc797d789a8fa3e47ddc306809010abaababa7b1dc0be434e80",
-    "words": 1846
-  },
-  "minimal/RVB-XB.syx": {
-    "hash": "1a97474ef275c038a0691312c8b8329aab65cb8e0e12b25064a0ed25c150faec",
-    "contentId": "a0da641a409394136dece70a86db1724d2a2506c059543e48fba0780c477c77f",
-    "words": 577
-  },
-  "minimal/NFX-OT.syx": {
-    "hash": "65ffd7d0180efbd69a76db2b65833fe82cf5f769d98d195bca38367b27679938",
-    "contentId": "e96275e86b851295023ca7a5d566eb18f8acaeaa34879f7bded2f2cfafa6f947",
-    "words": 2176
-  },
-  "minimal/NFX-DC.syx": {
-    "hash": "cd0773fc85617a5bb5f06f888e7d9407a0c7ef72e245b013e65565f054e1913a",
-    "contentId": "a5380faae4fea030d0b03e438a726d9c8e3c1862b0d8e0baacd19a28c7caf7e7",
-    "words": 132
-  },
-  "minimal/RVB-MR.syx": {
-    "hash": "427e0f43446ec3e3e285f4daa4f09cefd7d4590cb409c5f62c42a593d3f590ba",
-    "contentId": "eb58f121bbadee16c092dda676ba08880bf0dcd8ce9b5652e0a0a80baef72ec7",
-    "words": 1465
   }
 }

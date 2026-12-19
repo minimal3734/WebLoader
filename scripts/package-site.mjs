@@ -2,7 +2,10 @@ import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 const root = new URL('../', import.meta.url);
 const catalog = JSON.parse(await readFile(new URL('catalog.json', root), 'utf8'));
-const names = new Set(['catalog.json', 'icon.svg', 'machines/minimal/RVB-MR.LICENSE.txt',
+const waveIndex = JSON.parse(await readFile(new URL('wavetables/index.json', root), 'utf8'));
+const waveFiles = [...waveIndex.tables, ...waveIndex.packs].map(t => 'wavetables/' + t.file);
+const names = new Set(['wavetables/index.json', ...waveFiles,
+  'catalog.json', 'icon.svg', 'machines/minimal/RVB-05.LICENSE.txt',
   ...catalog.machines.flatMap(m => [m.file, m.image])]);
 for (const name of names) {
   const destination = new URL(`artifacts/site/${name}`, root);

@@ -1,4 +1,4 @@
-import { CMD, PREFIX, packet, encodePacket, decodePacket, decodeDump, encodeDump, capabilities, inspectPackage, check, equal, concat, kitModels, hex, view } from './protocol.ts';
+import { CMD, PREFIX, packet, encodePacket, decodePacket, splitSysex, decodeDump, encodeDump, capabilities, inspectPackage, check, equal, concat, kitModels, hex, view } from './protocol.ts';
 import type { Packet, MachineInfo, Capabilities } from './protocol.ts';
 
 export interface Link { send(bytes: Uint8Array): void; subscribe(receive: (bytes: Uint8Array) => void, failed: (error: Error) => void): () => void }
@@ -6,6 +6,9 @@ export interface SlotState { slot: number; status: 'unknown' | 'empty' | 'occupi
 export interface DeviceState { revision: string; enhancedGui: boolean; caps: Capabilities; kit?: number; pattern?: number; bpm?: number }
 export interface Progress { stage: string; fraction: number }
 export interface Commit { generation: number; contentPrefix: string; slot: number; receivedAt: string }
+// A receiver armed in MACHINE MGR can redirect a dump. The ACK identifies
+// the file's wire address only, so never expose it as an installed slot.
+export type ManualCommit = Omit<Commit, 'slot'> & { wireSlot: number };
 export class TimeoutError extends Error { constructor() { super('Timed out waiting for a matching MIDI reply.'); } }
 export class Rejected extends Error {
   reply: Packet; reason: number; detail: number; reference: number;
@@ -17,7 +20,7 @@ export class Rejected extends Error {
 }
 const aborted = (signal?: AbortSignal) => { if (signal?.aborted) throw new DOMException('Operation canceled.', 'AbortError'); };
 const sleep = (ms: number) => new Promise<void>(r => setTimeout(r, ms));
-class Inbox {
+export class Inbox {
   queue: Uint8Array[] = []; error?: Error; wake?: () => void; unsubscribe: () => void;
   constructor(link: Link) {
     this.unsubscribe = link.subscribe(data => {
@@ -161,8 +164,28 @@ export class Session {
     const info = await inspectPackage(data), cap = await this.probeCaps(signal);
     check(slot >= 1 && slot <= Math.min(16, cap.slots) && (cap.codec & 1), 'Unsupported target slot or codec.');
     check(info.bytes <= cap.maxBytes && info.programWords <= cap.maxWords, 'Machine exceeds device limits.');
-    const id = this.nextId(), frames = await encodeDump(data, slot, id), box = new Inbox(this.link), end = Date.now() + this.timing.total;
+    const frames = await encodeDump(data, slot, this.nextId());
     check(frames.every(p => encodePacket(p).length <= cap.maxPacket), 'MIDI packet exceeds the device limit.');
+    return this.transfer(data, frames, onProgress, signal);
+  }
+  // Manual RECV is already armed by the user. No identity, capabilities,
+  // slot query, kit request or remote key presses may precede the dump.
+  sendSysex(raw: Uint8Array, onProgress: (p: Progress) => void, signal?: AbortSignal): Promise<ManualCommit> {
+    return this.exclusive(async () => {
+      aborted(signal);
+      const { data } = await decodeDump(raw);
+      const frames = splitSysex(raw).map(decodePacket);
+      check(equal(concat(...frames.map(encodePacket)), raw), 'Unexpected bytes in the machine file.');
+      aborted(signal);
+      onProgress({ stage: 'Sending SysEx', fraction: 0 });
+      if (this.state) this.state.caps = { ...this.state.caps, freeWords: undefined, freeBytes: undefined };
+      const { slot, ...commit } = await this.transfer(data, frames, onProgress, signal);
+      return { ...commit, wireSlot: slot };
+    });
+  }
+  private async transfer(data: Uint8Array, frames: Packet[], onProgress: (p: Progress) => void, signal?: AbortSignal): Promise<Commit> {
+    const id = frames[0].transaction, slot = frames[0].slot + 1;
+    const box = new Inbox(this.link), end = Date.now() + this.timing.total;
     let index = 0, endSent = false; const attempts = new Map<number, number>();
     try {
       while (index < frames.length) {
@@ -196,7 +219,7 @@ export class Session {
       }
       throw new Error('Missing final commit ACK.');
     } catch (error) {
-      if (endSent) throw new Error('Commit unconfirmed. Refresh the target slot before retrying. ' + (error instanceof Error ? error.message : String(error)));
+      if (endSent) throw new Error('Commit unconfirmed. Check the target on the device before retrying. ' + (error instanceof Error ? error.message : String(error)));
       throw error;
     } finally { box.close(); }
   }

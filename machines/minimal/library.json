@@ -1,0 +1,454 @@
+{
+  "DCR-01": {
+    "title": "Haas Stereo Delay",
+    "type": "Stereo",
+    "keywords": [
+      "mono to stereo",
+      "haas effect",
+      "stereo widening",
+      "decorrelator",
+      "stereobreite",
+      "verzögerung"
+    ]
+  },
+  "DCR-02": {
+    "title": "Lauridsen Stereo Widener",
+    "type": "Stereo",
+    "keywords": [
+      "mono to stereo",
+      "half lauridsen",
+      "comb filter",
+      "kammfilter",
+      "decorrelator",
+      "stereobreite"
+    ]
+  },
+  "DCR-07": {
+    "title": "Modulated Stereo Delay",
+    "type": "Stereo",
+    "keywords": [
+      "mono to stereo",
+      "decorrelator",
+      "modulation",
+      "stereobreite",
+      "modulierte verzögerung"
+    ]
+  },
+  "LPG-01": {
+    "title": "Steady State Fate SSG Mono Low Pass Gate",
+    "type": "Filter",
+    "keywords": [
+      "lpg",
+      "lowpass gate",
+      "lowpass-gate",
+      "tiefpass",
+      "saturation",
+      "sättigung",
+      "nfx-s2"
+    ]
+  },
+  "MIX-01": {
+    "title": "Four-Track Mixer",
+    "type": "Mixer",
+    "keywords": [
+      "4 track",
+      "submix",
+      "mischer",
+      "vierkanal"
+    ]
+  },
+  "MIX-02": {
+    "title": "Three-Track Ducking Mixer",
+    "type": "Mixer",
+    "keywords": [
+      "3 track",
+      "sidechain",
+      "ducker",
+      "submix",
+      "mischer"
+    ]
+  },
+  "NOI-03": {
+    "title": "Schlappi Interstellar Radio",
+    "type": "Synth",
+    "keywords": [
+      "houston radio synth",
+      "interstellar radio",
+      "schlappi engineering",
+      "noise",
+      "funk",
+      "rauschen",
+      "modulation"
+    ]
+  },
+  "NOI-04": {
+    "title": "Apollo Radio Channel",
+    "type": "Radio effect",
+    "keywords": [
+      "space radio",
+      "funkkanal",
+      "weltraum",
+      "speech",
+      "stimme"
+    ]
+  },
+  "NOI-H1": {
+    "title": "Hikari Monos CV – Voice",
+    "type": "Noise synth",
+    "keywords": [
+      "hikari instruments",
+      "monos cv",
+      "noise",
+      "rauschen",
+      "stimme",
+      "divider",
+      "noi-06"
+    ]
+  },
+  "NOI-H2": {
+    "title": "Hikari Monos CV – Filter Controls",
+    "type": "Noise synth",
+    "keywords": [
+      "hikari instruments",
+      "monos cv",
+      "noise",
+      "rauschen",
+      "parameterbank",
+      "controls",
+      "noi-6p"
+    ]
+  },
+  "NOI-T1": {
+    "title": "Noise Texture Synth – Voice",
+    "type": "Noise synth",
+    "keywords": [
+      "textursynthesizer",
+      "partikel",
+      "particles",
+      "vinyl",
+      "rauschen",
+      "noi-01"
+    ]
+  },
+  "NOI-T2": {
+    "title": "Noise Texture Synth – Controls",
+    "type": "Noise synth",
+    "keywords": [
+      "textursynthesizer",
+      "partikel",
+      "particles",
+      "vinyl",
+      "parameterbank",
+      "noi-02"
+    ]
+  },
+  "OTT-01": {
+    "title": "Xfer SHRUB Over the Top Compressor",
+    "type": "Compressor",
+    "keywords": [
+      "ott",
+      "over-the-top",
+      "over the top kompressor",
+      "ott-kompressor",
+      "shrub",
+      "multiband",
+      "three band",
+      "dreiband",
+      "upward",
+      "downward",
+      "nfx-o1"
+    ]
+  },
+  "PSH-01": {
+    "title": "Sampling Pitch Shifter",
+    "type": "Pitch shifter",
+    "keywords": [
+      "pitch shift",
+      "sampler",
+      "unison",
+      "transposition",
+      "tonhöhe",
+      "nfx-p2"
+    ]
+  },
+  "PSH-02": {
+    "title": "Adaptive Pitch Shifter",
+    "type": "Pitch shifter",
+    "keywords": [
+      "pitch shift",
+      "adaptive window",
+      "adaptives fenster",
+      "transposition",
+      "tonhöhe",
+      "nfx-ps"
+    ]
+  },
+  "RES-OA": {
+    "title": "XAOC Oradea Quad Resonator",
+    "type": "Resonator",
+    "keywords": [
+      "xaoc devices",
+      "oradea",
+      "four bands",
+      "vierfachresonator",
+      "ping"
+    ]
+  },
+  "RVB-01": {
+    "title": "Xfer SHRUB Hall",
+    "type": "Reverb",
+    "keywords": [
+      "hall reverb",
+      "nachhall",
+      "rvb-h0"
+    ]
+  },
+  "RVB-02": {
+    "title": "Golden Ratio Dual Delay Reverb",
+    "type": "Reverb",
+    "keywords": [
+      "cross feedback",
+      "dual delay",
+      "hall",
+      "goldener schnitt",
+      "rvb-h1"
+    ]
+  },
+  "RVB-03": {
+    "title": "Xfer SHRUB Plate Reverb",
+    "type": "Reverb",
+    "keywords": [
+      "plate",
+      "plattenhall",
+      "rvb-h2"
+    ]
+  },
+  "RVB-04": {
+    "title": "Xfer SHRUB Hall with Predelay",
+    "type": "Reverb",
+    "keywords": [
+      "pre delay",
+      "vorverzögerung",
+      "hall",
+      "rvb-h3"
+    ]
+  },
+  "RVB-05": {
+    "title": "Mutable Instruments Rings Reverb",
+    "type": "Reverb",
+    "keywords": [
+      "mutable instruments",
+      "rings",
+      "hall",
+      "rvb-h4"
+    ]
+  },
+  "RVB-06": {
+    "title": "Jezar Freeverb",
+    "type": "Reverb",
+    "keywords": [
+      "freeverb",
+      "hall",
+      "freeze",
+      "rvb-h5"
+    ]
+  },
+  "RVB-07": {
+    "title": "Four-Line FDN Reverb",
+    "type": "Reverb",
+    "keywords": [
+      "feedback delay network",
+      "mono fdn",
+      "hall",
+      "delaynetz",
+      "rvb-h6"
+    ]
+  },
+  "RVB-08": {
+    "title": "Endorphin.es PACIFIC Dream Reverb",
+    "type": "Reverb",
+    "keywords": [
+      "endorphin.es",
+      "dream",
+      "hall",
+      "rvb-h7"
+    ]
+  },
+  "RVB-M1": {
+    "title": "Alesis MIDIVerb I P41 Large Dark – Left",
+    "type": "Reverb",
+    "keywords": [
+      "alesis",
+      "midiverb 1",
+      "program 41",
+      "stereo",
+      "hall",
+      "links",
+      "freeze"
+    ]
+  },
+  "RVB-M2": {
+    "title": "Alesis MIDIVerb I P41 Large Dark – Right",
+    "type": "Reverb",
+    "keywords": [
+      "alesis",
+      "midiverb 1",
+      "program 41",
+      "stereo",
+      "hall",
+      "rechts",
+      "parameterbank",
+      "freeze"
+    ]
+  },
+  "RVB-X1": {
+    "title": "Modular Reverb – Master",
+    "type": "Reverb",
+    "keywords": [
+      "modulhall",
+      "hall",
+      "modul-reverb",
+      "routing",
+      "granular",
+      "tape delay"
+    ]
+  },
+  "RVB-X2": {
+    "title": "Modular Reverb – Core Controls",
+    "type": "Reverb",
+    "keywords": [
+      "modulhall",
+      "hall",
+      "modul-reverb",
+      "algorithm",
+      "kern",
+      "parameterbank"
+    ]
+  },
+  "RVB-X3": {
+    "title": "Modular Reverb – Space Controls",
+    "type": "Reverb",
+    "keywords": [
+      "modulhall",
+      "hall",
+      "modul-reverb",
+      "raum",
+      "predelay",
+      "parameterbank"
+    ]
+  },
+  "RVB-X4": {
+    "title": "Modular Reverb – Filter Controls",
+    "type": "Reverb",
+    "keywords": [
+      "modulhall",
+      "hall",
+      "modul-reverb",
+      "filter",
+      "parameterbank"
+    ]
+  },
+  "RVB-X5": {
+    "title": "Modular Reverb – Tape Delay Controls",
+    "type": "Reverb",
+    "keywords": [
+      "modulhall",
+      "hall",
+      "modul-reverb",
+      "echo",
+      "banddelay",
+      "parameterbank"
+    ]
+  },
+  "RVB-X6": {
+    "title": "Modular Reverb – Granular Controls",
+    "type": "Reverb",
+    "keywords": [
+      "modulhall",
+      "hall",
+      "modul-reverb",
+      "grains",
+      "parameterbank"
+    ]
+  },
+  "RVB-Y1": {
+    "title": "Resonant Loop Reverb – Master",
+    "type": "Reverb",
+    "keywords": [
+      "feedback filter",
+      "resonanz",
+      "hall",
+      "loop limiter",
+      "jomox alphabase"
+    ]
+  },
+  "RVB-Y2": {
+    "title": "Resonant Loop Reverb – Filter Controls",
+    "type": "Reverb",
+    "keywords": [
+      "feedback filter",
+      "resonanz",
+      "hall",
+      "tiefpass",
+      "hochpass",
+      "parameterbank"
+    ]
+  },
+  "RVB-Y3": {
+    "title": "Resonant Loop Reverb – Space Controls",
+    "type": "Reverb",
+    "keywords": [
+      "feedback filter",
+      "resonanz",
+      "hall",
+      "raum",
+      "predelay",
+      "parameterbank"
+    ]
+  },
+  "SYN-FM": {
+    "title": "Two-Operator FM Donk Bass",
+    "type": "Bass",
+    "keywords": [
+      "2 operator",
+      "frequency modulation",
+      "fm synth",
+      "frequenzmodulation",
+      "bass"
+    ]
+  },
+  "SYN-OD": {
+    "title": "XAOC Odessa Additive Oscillator",
+    "type": "Oscillator",
+    "keywords": [
+      "xaoc devices",
+      "additive synthesis",
+      "additiver oszillator",
+      "teilton",
+      "synth"
+    ]
+  },
+  "WTB-03": {
+    "title": "Wavetable Warp Synth",
+    "type": "Wavetable",
+    "keywords": [
+      "wavetable oscillator",
+      "wellentabelle",
+      "warp",
+      "unison",
+      "wtb pack"
+    ]
+  },
+  "WTB-04": {
+    "title": "Scale-Quantized Wavetable Synth",
+    "type": "Wavetable",
+    "keywords": [
+      "wavetable oscillator",
+      "wellentabelle",
+      "scale quantizer",
+      "skalenquantisierung",
+      "unison",
+      "wtb pack"
+    ]
+  }
+}

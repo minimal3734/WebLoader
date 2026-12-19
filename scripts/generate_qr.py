@@ -2,7 +2,7 @@
 
 Optional tools: python -m pip install --no-deps --target runtime/qr-deps
     qrcode==8.2 Pillow==12.0.0 zxing-cpp==2.3.0
-Run from WebLoader: python scripts/generate_qr.py https://gerdtanck.github.io/WebLoader/
+Run from WebLoader: python scripts/generate_qr.py https://minimal3734.github.io/WebLoader/
 """
 from pathlib import Path
 import json
@@ -15,7 +15,7 @@ import qrcode
 import zxingcpp
 from PIL import Image
 
-url = sys.argv[1] if len(sys.argv) > 1 else 'https://gerdtanck.github.io/WebLoader/'
+url = sys.argv[1] if len(sys.argv) > 1 else 'https://minimal3734.github.io/WebLoader/'
 if urlparse(url).scheme != 'https' or not urlparse(url).netloc:
     raise SystemExit('An HTTPS website URL is required.')
 target = ROOT / 'artifacts' / 'publication'

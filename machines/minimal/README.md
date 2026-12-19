@@ -1,90 +1,59 @@
-# minimal — User Machines
+# minimal · MDLab
 
-- **[RVB-MR](RVB-MR.md)**: fully wet Rings-based mono/stereo UW reverb,
-  r0001 / v0.1. Quick-checked development build with open acceptance criteria.
-- **[NFX-DC](NFX-DC.md)**: mono-to-stereo decorrelator, r0001 / v0.1,
-  especially useful for mono reverbs. Quick-checked development build.
-- **[NFX-OT](NFX-OT.md)**: mono three-band OTT compressor, r0003 / v0.3,
-  with seven controls and internal dry/wet mixing. Quick-checked development build.
-- **CROSSFIELD RVB-XA + RVB-XB**: experimental stereo reverb pair, described below.
+This set contains 39 MDS 1.1 User Machines for MDX X.20-C. Choose
+**minimal** under **Author** or search by title, original module, keyword
+or MD code. Open a description for the track order, setup and raw knob
+defaults. The title is for browsing. The MD still shows the short code.
 
-## CROSSFIELD
+## Using the machines
 
-**RVB-XA + RVB-XB** form one eight-line, cross-coupled stereo reverb for
-**MDX X.20-C / UW**. Use both machines together.
+The order below refers to adjacent kit tracks. The destination U slots are
+independent. Select a different free slot for each machine you intend to use.
 
-**The pair uses almost all of the MD's DSP capacity. It is designed primarily
-as an effect for an external input.** Allow for the input/source machine as
-well; this is not intended as an addition to a busy drum kit.
+| Family | Track order |
+| --- | --- |
+| Hikari Monos CV | NOI-H1 voice → NOI-H2 filter controls |
+| Noise Texture Synth | NOI-T1 voice → NOI-T2 controls |
+| Alesis MIDIVerb I P41 Large Dark | Source → RVB-M1 left → RVB-M2 right |
+| Modular Reverb | Source → RVB-X1 through RVB-X6 in order |
+| Resonant Loop Reverb | Source → RVB-Y1 through RVB-Y3 in order |
 
-## Setup
-
-1. Load both machines. The supplied files target U01 (XA) and U02 (XB);
-   WebLoader can retarget them to the slots you choose.
-2. Use consecutive tracks: input/source on **T**, **RVB-XA on T+1**,
-   **RVB-XB on T+2**. These are two different programs, not two instances
-   of the same machine or the firmware's STEREO PAIR feature.
-3. Pan XA fully left and XB fully right. Trigger the source and both returns.
-4. Keep **UW RAM slots R1 and R2 empty**. Each half uses 96 KiB. Use one
-   CROSSFIELD pair per kit.
-5. Adjust all eight reverb controls on **XA**; **XB follows automatically**.
-   Track effects, PAN, and LEVEL remain separate for each track.
-
-Both returns are fully wet. Source LEVEL controls the dry signal; the two
-return LEVELs control the wet signal. XA reads the source before its track
-filter/EQ. SEND 0 stops new input without cutting the tail. Missing RAM or a
-missing partner silences the returns. Retriggering preserves the tail.
-
-## Controls on XA
-
-All controls range from 0 to 127. XB has no local reverb parameters.
-
-| Control | Default | Function |
-| --- | ---: | --- |
-| SEND | 110 | Input send level; zero lets the existing tail decay. |
-| TIME | 84 | Feedback 0.35–0.98; higher values decay longer. No freeze. |
-| DAMP | 45 | High-frequency damping in all eight feedback paths. |
-| LINK | 72 | Cross-coupling of the two networks. Zero separates their feedback, not their stereo output. |
-| WDTH | 96 | 0 mono, 64 normal side level, 127 double; mono sum is preserved. |
-| DIFF | 100 | Input allpass diffusion. Internal network diffusion remains active at zero. |
-| MOD | 64 | Delay modulation: 0 off, 64 about ±3 samples, 127 ±12 samples. |
-| RATE | 48 | Base modulation rate 0.02–2 Hz, with different rates and phases on each side. |
-
-LINK is not a simple width or diffusion control. The two networks retain
-different delay lengths and shared mid/side output mixing even at LINK 0.
+RVB-01 through RVB-08 are independent reverbs. Check each description for
+UW RAM requirements. Keep the requested RAM slots free of recordings and
+other users of the same memory. WTB-03 and WTB-04 read WTB-03 PACK v1
+samples in UW ROM slots. Open [Wavetables](../../README.md#wavetables-for-wtb-03-and-wtb-04)
+to audition and load a single table or all eight members of a pack.
+Loading the machine itself leaves the samples unchanged.
 
 ## Development status
 
-These are unchanged **r0001 / v0.1** development packages. Their names on the
-device are **DEV RVB-XA** and **DEV RVB-XB**. They use cross-track memory reads
-outside the MDS specification. The official Quick certifier rejects this
-access: these packages are neither Quick-certified nor release-certified.
+These are development builds. The current NOI-03 is the r0007
+noise gate test. NOI-04 r0005 passed MDLab DSP certification. The other
+38 entries are Quick builds. DSP checks do not establish firmware or
+hardware compatibility. For 37 machines, MDLab reports the measured
+MKI mean in all three cycle fields. Peak load can be higher, especially
+with additional voices and effects. NOI-03 and NOI-04 retain their separate
+cycle fields. Back up affected slots before testing on hardware.
 
-The archived evidence contains 39 DSP-fixture checks and 21 checks in the
-full X.20-C UW MKII firmware emulator. This is not physical-hardware validation.
-No new DSP build, certification or hardware installation was performed for
-this library import. Provisional cycle declarations are not certified limits.
+## Reproducing this snapshot
 
-## Sources and card generation
+The [revision manifest](../../scripts/data/minimal-revisions.json) records
+the MDLab revisions, original file slots, DSP status and dump SHA-256 values.
+The importer reads the active MDLab catalog and checks each latest revision.
+It copies the SysEx bytes unchanged and keeps the frozen stereo pair together.
+It refuses a changed set of machine codes or conflicting destination dumps.
+Review the [guides](../../scripts/data/minimal-guides.json) before updating.
 
-Source files are preserved under the original project's
-`artifacts/machines/rvb-xa/revisions/r0001/` and
-`artifacts/machines/rvb-xb/revisions/r0001/`. The SYX files here are byte-identical
-copies of their `build/machine.syx` files. Matching English PNG cards describe
-the pair, controls, setup, DSP demand and development status.
-
-Source documentation and package hashes are pinned in
-`scripts/data/minimal-rvb-x-sources.json`. The performance/use-case wording
-also follows the project owner's instructions of 20 November 2026.
-
-Requires Node.js 22.18 or newer, Python with `Pillow==12.0.0`, and the pinned
-Windows Arial/Consolas fonts. From the WebLoader directory:
+With the matching MDLab checkout, Python, the WebLoader dependencies,
+Chrome and Playwright 1.62.1 available to Node, run from the WebLoader root
 
 ```powershell
-python scripts/import_minimal.py "PATH/Machinedrum Development"
+python -B scripts/import_mdlab.py ..\..\MDLab
+node scripts/render_minimal.mjs
 npm run build
+npm test
 ```
 
-Use `--font-dir` to select a font directory. The importer checks all source
-and font hashes before copying, refuses to replace different SYX files,
-and writes its report to `artifacts/minimal-import/manifest.json`.
+The standard site build uses the existing PNGs and SysEx files. It does
+not need MDLab, Python, Playwright or Chrome. The RVB-05 package includes
+the [Mutable Instruments MIT notice](RVB-05.LICENSE.txt).

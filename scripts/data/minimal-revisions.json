@@ -1,0 +1,236 @@
+{
+  "DCR-01": {
+    "revision": "r0007",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "b7f10242b1865595a4d06041aaa0d87e666e3b877c6c6eaf6cfa2b250b7b4d23"
+  },
+  "DCR-02": {
+    "revision": "r0008",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "944543c10bd1ee81defbd15f0e1d11f796b1b16cb7c050e01a9711df9186cd9e"
+  },
+  "DCR-07": {
+    "revision": "r0005",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "e17a0b45c586c21547b215e3e39b11f4a4ebb22d141cfa3c2ff2978cae8139b5"
+  },
+  "LPG-01": {
+    "revision": "r0005",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "8e7721eb75c6700cf843b43d042a15c090002fa7ede1ae45bd8b9f4a914997ea"
+  },
+  "MIX-01": {
+    "revision": "r0002",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "801937781209e6cf41923dec54d80358b14cee078d0b8ad4e6e474818d5c2587"
+  },
+  "MIX-02": {
+    "revision": "r0001",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "cad9a6e75e3c3afbfd41bc7414d26d5d2abde93cfba6dbced11a9405abc14cfb"
+  },
+  "NOI-03": {
+    "revision": "r0007",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "d9560fcb285d2d24565d328a33fb436ec2982de3da242f4ee5f1f8b1077b8d75"
+  },
+  "NOI-04": {
+    "revision": "r0005",
+    "slot": 2,
+    "certified": true,
+    "sysex_sha256": "6f43fbd2981ceaf12ef07154a3959d01bc9bf0d7f99a16b5325216a5260f70aa"
+  },
+  "NOI-H1": {
+    "revision": "r0003",
+    "slot": 6,
+    "certified": false,
+    "sysex_sha256": "1d06b9b15c35600a2fa0bf92a3440cc7a82125387d42764b1183a56834b05b37"
+  },
+  "NOI-H2": {
+    "revision": "r0002",
+    "slot": 7,
+    "certified": false,
+    "sysex_sha256": "17b6cb8c852136057a937d08e491567d6a2bf1caf452aff444194247d15c2a03"
+  },
+  "NOI-T1": {
+    "revision": "r0006",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "1a26e39221212599cb6d5d42e5a46680b611f3746e08f8a91309a8615d1d5fd7"
+  },
+  "NOI-T2": {
+    "revision": "r0002",
+    "slot": 5,
+    "certified": false,
+    "sysex_sha256": "0d61117d9414ffefa358aa6d8574bf139529250a6e7163fb0a07cfbe9fc1d4e1"
+  },
+  "OTT-01": {
+    "revision": "r0003",
+    "slot": 2,
+    "certified": false,
+    "sysex_sha256": "8e5c35062466ac1386c8cf8025fd357b601dfea0140b91ae0f783894f3b3cf9a"
+  },
+  "PSH-01": {
+    "revision": "r0003",
+    "slot": 5,
+    "certified": false,
+    "sysex_sha256": "00bc49160190e37045aa1f40ed8c1759592e4b38c89b26e17aa2b6ded719bb26"
+  },
+  "PSH-02": {
+    "revision": "r0002",
+    "slot": 6,
+    "certified": false,
+    "sysex_sha256": "7a16748b62d143fb39349a1999d709b7f11cfe35dd8d4d35e50c4143b650a06e"
+  },
+  "RES-OA": {
+    "revision": "r0008",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "bcafd6178d894c78a08fb53be3720b8d93eae91c6a41b509a27acdb8138bcfb6"
+  },
+  "RVB-01": {
+    "revision": "r0012",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "c32a4bfb24f888cb37527310fdcc91740d58eba5a11025ba6a415606ed1da1f2"
+  },
+  "RVB-02": {
+    "revision": "r0006",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "b125ebb491bc1034ed87b6b0a0eb45b638c76f6663ae2996c2e1529ca3c393dd"
+  },
+  "RVB-03": {
+    "revision": "r0004",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "37bee354e105905c6f40769fb2bce92381bf2483016f9e6d31fab0ec6d1782f2"
+  },
+  "RVB-04": {
+    "revision": "r0004",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "86c5914668af8f05e7bc14b8c5bc63d6524a224131a6c51f49356a3f9bdbe5d5"
+  },
+  "RVB-05": {
+    "revision": "r0007",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "7f00982fa9060c0fca421ebeeaa5c9f2fadf7da39537e86e8c9416287d25ec6a"
+  },
+  "RVB-06": {
+    "revision": "r0005",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "19d042d093da8d8efc230f13c9b6aeb3413c1012109909de8328e600bb1efbe9"
+  },
+  "RVB-07": {
+    "revision": "r0004",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "e56c8291ab47c026e00bf38f0e1dbf5a2e9fb863a803e99671dad560eb5abb30"
+  },
+  "RVB-08": {
+    "revision": "r0003",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "5e7a39861abfcb7f6df667fb0410f87082bab1ed947a0c7e23aa4b472387a05a"
+  },
+  "RVB-M1": {
+    "revision": "r0011",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "8fec87b9f331172cb142ed75e54773757681b7cda3c4d6036fc95e7892b9453f"
+  },
+  "RVB-M2": {
+    "revision": "r0007",
+    "slot": 2,
+    "certified": false,
+    "sysex_sha256": "d45fab7c38760dc9391197fb9689f33b70dde92e2dee0fd2f648fc70d992076c"
+  },
+  "RVB-X1": {
+    "revision": "r0006",
+    "slot": 10,
+    "certified": false,
+    "sysex_sha256": "be2010016a7d70d1a35923df5779eefffe0c79b78509710eaabcf302fa786403"
+  },
+  "RVB-X2": {
+    "revision": "r0001",
+    "slot": 8,
+    "certified": false,
+    "sysex_sha256": "7ece2ee4dff3a6e7d75b8c5c79371c35bdf5af03c8f08d82460bdc6867345de5"
+  },
+  "RVB-X3": {
+    "revision": "r0002",
+    "slot": 9,
+    "certified": false,
+    "sysex_sha256": "7f414bb4c1c2199ccf3ba2378e586cd5dc5db76a9b3d28cb5d7a36ac6c964346"
+  },
+  "RVB-X4": {
+    "revision": "r0001",
+    "slot": 7,
+    "certified": false,
+    "sysex_sha256": "d4ba8c06a2a1671bae09f77a7e44749c56f8e40f2c0ad2e43fd149415b823009"
+  },
+  "RVB-X5": {
+    "revision": "r0001",
+    "slot": 6,
+    "certified": false,
+    "sysex_sha256": "9079a9a9171298043102c0ef1cae579babf0a3e62557a09c78a1a4daddf9b8a9"
+  },
+  "RVB-X6": {
+    "revision": "r0001",
+    "slot": 5,
+    "certified": false,
+    "sysex_sha256": "377b9d9e4526b295e8899144934eead4c40b2c5c615693f857c50be22d467aca"
+  },
+  "RVB-Y1": {
+    "revision": "r0008",
+    "slot": 2,
+    "certified": false,
+    "sysex_sha256": "8c773a90d69a3df8b79a3b339c8188f447c7fe7a3d389ae97b7de9ad5425603a"
+  },
+  "RVB-Y2": {
+    "revision": "r0003",
+    "slot": 3,
+    "certified": false,
+    "sysex_sha256": "9fc74d1ab9c57fbf1f7065e085e6c903a7e687143701d97ac51518d06a75db6a"
+  },
+  "RVB-Y3": {
+    "revision": "r0002",
+    "slot": 4,
+    "certified": false,
+    "sysex_sha256": "fd94e3ff78538f32de93d2bbfa718c88333f954bb46efce1e8f1164ce213e8d0"
+  },
+  "SYN-FM": {
+    "revision": "r0005",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "3c5f3737355c9cbd042b87c119b19be915e7aa5788901c66eca89de0b76dd57d"
+  },
+  "SYN-OD": {
+    "revision": "r0011",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "675ffd3b699f8ea4289b7d4a5eb943df9d9b11f408ba90b19c310f0367376813"
+  },
+  "WTB-03": {
+    "revision": "r0012",
+    "slot": 3,
+    "certified": false,
+    "sysex_sha256": "d575b3ef4e5f08a136a3af105dff6a14b7d9365cbdaac557679d07014f111e95"
+  },
+  "WTB-04": {
+    "revision": "r0002",
+    "slot": 4,
+    "certified": false,
+    "sysex_sha256": "f6f5678b5a2d6c70dfb39965c0abb41c25ee622af5f41caf570af04a96e14969"
+  }
+}

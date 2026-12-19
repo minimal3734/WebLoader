@@ -104,6 +104,15 @@
           "max": 127
         }
       ],
+      "title": "Dark Feedback Drone",
+      "type": "Synth",
+      "keywords": [
+        "drone",
+        "sub oscillator",
+        "saw",
+        "ladder filter"
+      ],
+      "code": "DBX-DR",
       "key": "dbx/drone-0.5.syx",
       "manufacturer": "dbx",
       "fileVersion": "0.5",
@@ -215,6 +224,14 @@
           "max": 127
         }
       ],
+      "title": "Resonator Kick",
+      "type": "Kick",
+      "keywords": [
+        "bass drum",
+        "bassdrum",
+        "korg volca kick"
+      ],
+      "code": "DBX-K2",
       "key": "dbx/kick2-0.9.slot1.syx",
       "manufacturer": "dbx",
       "fileVersion": "0.9",
@@ -326,6 +343,14 @@
           "max": 127
         }
       ],
+      "title": "Console Bus Compressor",
+      "type": "Compressor",
+      "keywords": [
+        "bus comp",
+        "kompressor",
+        "dynamics"
+      ],
+      "code": "NFX-BC",
       "key": "jmamma/NFX-BC.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -437,6 +462,13 @@
           "max": 127
         }
       ],
+      "title": "BBD Synth Chorus",
+      "type": "Chorus",
+      "keywords": [
+        "bucket brigade",
+        "modulation"
+      ],
+      "code": "NFX-CH",
       "key": "jmamma/NFX-CH.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -536,6 +568,13 @@
           "max": 127
         }
       ],
+      "title": "Classic Distortion Pedal",
+      "type": "Distortion",
+      "keywords": [
+        "drive",
+        "verzerrung"
+      ],
+      "code": "NFX-D1",
       "key": "jmamma/NFX-D1.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -635,6 +674,13 @@
           "max": 127
         }
       ],
+      "title": "Classic Overdrive Pedal",
+      "type": "Distortion",
+      "keywords": [
+        "drive",
+        "verzerrung"
+      ],
+      "code": "NFX-D2",
       "key": "jmamma/NFX-D2.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -734,6 +780,13 @@
           "max": 127
         }
       ],
+      "title": "Fuzz Pedal",
+      "type": "Distortion",
+      "keywords": [
+        "drive",
+        "verzerrung"
+      ],
+      "code": "NFX-D3",
       "key": "jmamma/NFX-D3.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -833,6 +886,13 @@
           "max": 127
         }
       ],
+      "title": "Sweeping Filter Distortion",
+      "type": "Distortion",
+      "keywords": [
+        "pedal",
+        "verzerrung"
+      ],
+      "code": "NFX-D4",
       "key": "jmamma/NFX-D4.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -944,6 +1004,14 @@
           "max": 127
         }
       ],
+      "title": "SY-VP String Ensemble",
+      "type": "Chorus",
+      "keywords": [
+        "strings",
+        "modulation",
+        "keyboard"
+      ],
+      "code": "NFX-EN",
       "key": "jmamma/NFX-EN.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -1055,6 +1123,15 @@
           "max": 127
         }
       ],
+      "title": "FET Compressor",
+      "type": "Compressor",
+      "keywords": [
+        "limiting amplifier",
+        "limiter",
+        "kompressor",
+        "dynamics"
+      ],
+      "code": "NFX-FC",
       "key": "jmamma/NFX-FC.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -1142,6 +1219,14 @@
           "max": 127
         }
       ],
+      "title": "Four-Track Mixer",
+      "type": "Mixer",
+      "keywords": [
+        "4 track",
+        "submix",
+        "mischer"
+      ],
+      "code": "NFX-MX",
       "key": "jmamma/NFX-MX.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -1253,6 +1338,13 @@
           "max": 127
         }
       ],
+      "title": "Bowed String",
+      "type": "Strings",
+      "keywords": [
+        "bow",
+        "streichinstrument"
+      ],
+      "code": "P-I-BW",
       "key": "jmamma/P-I-BW.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -1364,6 +1456,13 @@
           "max": 127
         }
       ],
+      "title": "Tine Electric Piano",
+      "type": "Keys",
+      "keywords": [
+        "e piano",
+        "klavier"
+      ],
+      "code": "P-I-EP",
       "key": "jmamma/P-I-EP.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -1469,6 +1568,13 @@
           "max": 127
         }
       ],
+      "title": "Steel Handpan",
+      "type": "Percussion",
+      "keywords": [
+        "tuned steel",
+        "drum"
+      ],
+      "code": "P-I-HP",
       "key": "jmamma/P-I-HP.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -1580,6 +1686,13 @@
           "max": 127
         }
       ],
+      "title": "Acoustic Piano",
+      "type": "Keys",
+      "keywords": [
+        "strings",
+        "klavier"
+      ],
+      "code": "P-I-PN",
       "key": "jmamma/P-I-PN.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -1691,6 +1804,13 @@
           "max": 127
         }
       ],
+      "title": "Plucked & Struck Strings",
+      "type": "Strings",
+      "keywords": [
+        "pluck",
+        "saiten"
+      ],
+      "code": "P-I-ST",
       "key": "jmamma/P-I-ST.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -1802,6 +1922,14 @@
           "max": 127
         }
       ],
+      "title": "SX-1 Filter & Envelope",
+      "type": "Filter",
+      "keywords": [
+        "vcf",
+        "vca",
+        "monosynth"
+      ],
+      "code": "SYN-F1",
       "key": "jmamma/SYN-F1.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -1913,6 +2041,13 @@
           "max": 127
         }
       ],
+      "title": "TX-3 Resonant Bass Filter",
+      "type": "Filter",
+      "keywords": [
+        "vcf",
+        "accent"
+      ],
+      "code": "SYN-F3",
       "key": "jmamma/SYN-F3.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -2024,6 +2159,14 @@
           "max": 127
         }
       ],
+      "title": "CS-8 Dual Filter",
+      "type": "Filter",
+      "keywords": [
+        "vcf",
+        "low pass",
+        "high pass"
+      ],
+      "code": "SYN-F8",
       "key": "jmamma/SYN-F8.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -2135,6 +2278,15 @@
           "max": 127
         }
       ],
+      "title": "SY-FJ Dual Filter",
+      "type": "Filter",
+      "keywords": [
+        "vcf",
+        "low pass",
+        "high pass",
+        "sy-oj"
+      ],
+      "code": "SYN-FJ",
       "key": "jmamma/SYN-FJ.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -2246,6 +2398,14 @@
           "max": 127
         }
       ],
+      "title": "SX-1 Mono Oscillator",
+      "type": "Oscillator",
+      "keywords": [
+        "vco",
+        "monosynth",
+        "oszillator"
+      ],
+      "code": "SYN-O1",
       "key": "jmamma/SYN-O1.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -2339,6 +2499,14 @@
           "max": 127
         }
       ],
+      "title": "TX-3 Bass Oscillator",
+      "type": "Oscillator",
+      "keywords": [
+        "vco",
+        "bass synth",
+        "oszillator"
+      ],
+      "code": "SYN-O3",
       "key": "jmamma/SYN-O3.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -2450,6 +2618,14 @@
           "max": 127
         }
       ],
+      "title": "CS-8 Poly Oscillator",
+      "type": "Oscillator",
+      "keywords": [
+        "vco",
+        "polyphonic",
+        "oszillator"
+      ],
+      "code": "SYN-O8",
       "key": "jmamma/SYN-O8.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -2561,6 +2737,15 @@
           "max": 127
         }
       ],
+      "title": "SY-OJ Dual Poly Oscillator",
+      "type": "Oscillator",
+      "keywords": [
+        "vco",
+        "polysynth",
+        "oszillator",
+        "sy-fj"
+      ],
+      "code": "SYN-OJ",
       "key": "jmamma/SYN-OJ.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -2672,6 +2857,14 @@
           "max": 127
         }
       ],
+      "title": "SY-VP Strings & Voices",
+      "type": "Strings",
+      "keywords": [
+        "vox",
+        "vocal",
+        "synth"
+      ],
+      "code": "SYN-VP",
       "key": "jmamma/SYN-VP.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -2759,6 +2952,13 @@
           "max": 127
         }
       ],
+      "title": "TX-6 Bass Drum",
+      "type": "Kick",
+      "keywords": [
+        "analog",
+        "bassdrum"
+      ],
+      "code": "TX6-BD",
       "key": "jmamma/TX6-BD.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -2840,6 +3040,14 @@
           "max": 127
         }
       ],
+      "title": "TX-6 Closed Hi-Hat",
+      "type": "Hi-hat",
+      "keywords": [
+        "analog",
+        "closed hat",
+        "hihat"
+      ],
+      "code": "TX6-CH",
       "key": "jmamma/TX6-CH.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -2921,6 +3129,13 @@
           "max": 127
         }
       ],
+      "title": "TX-6 Cymbal",
+      "type": "Cymbal",
+      "keywords": [
+        "analog",
+        "becken"
+      ],
+      "code": "TX6-CY",
       "key": "jmamma/TX6-CY.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -3002,6 +3217,14 @@
           "max": 127
         }
       ],
+      "title": "TX-6 Open Hi-Hat",
+      "type": "Hi-hat",
+      "keywords": [
+        "analog",
+        "open hat",
+        "hihat"
+      ],
+      "code": "TX6-OH",
       "key": "jmamma/TX6-OH.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -3089,6 +3312,12 @@
           "max": 127
         }
       ],
+      "title": "TX-6 Snare Drum",
+      "type": "Snare",
+      "keywords": [
+        "analog"
+      ],
+      "code": "TX6-SD",
       "key": "jmamma/TX6-SD.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -3188,6 +3417,13 @@
           "max": 127
         }
       ],
+      "title": "TX-6 Tom",
+      "type": "Tom",
+      "keywords": [
+        "analog",
+        "drum"
+      ],
+      "code": "TX6-XT",
       "key": "jmamma/TX6-XT.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -3287,6 +3523,13 @@
           "max": 127
         }
       ],
+      "title": "TX-8 Bass Drum",
+      "type": "Kick",
+      "keywords": [
+        "analog",
+        "bassdrum"
+      ],
+      "code": "TX8-BD",
       "key": "jmamma/TX8-BD.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -3380,6 +3623,13 @@
           "max": 127
         }
       ],
+      "title": "TX-8 Cowbell",
+      "type": "Percussion",
+      "keywords": [
+        "analog",
+        "kuhglocke"
+      ],
+      "code": "TX8-CB",
       "key": "jmamma/TX8-CB.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -3467,6 +3717,13 @@
           "max": 127
         }
       ],
+      "title": "TX-8 Claves",
+      "type": "Percussion",
+      "keywords": [
+        "analog",
+        "sticks"
+      ],
+      "code": "TX8-CL",
       "key": "jmamma/TX8-CL.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -3572,6 +3829,13 @@
           "max": 127
         }
       ],
+      "title": "TX-8 Hand Clap",
+      "type": "Clap",
+      "keywords": [
+        "analog",
+        "handclap"
+      ],
+      "code": "TX8-CP",
       "key": "jmamma/TX8-CP.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -3659,6 +3923,13 @@
           "max": 127
         }
       ],
+      "title": "TX-8 Cymbal",
+      "type": "Cymbal",
+      "keywords": [
+        "analog",
+        "becken"
+      ],
+      "code": "TX8-CY",
       "key": "jmamma/TX8-CY.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -3746,6 +4017,13 @@
           "max": 1
         }
       ],
+      "title": "TX-8 Open & Closed Hi-Hats",
+      "type": "Hi-hat",
+      "keywords": [
+        "analog",
+        "hihat"
+      ],
+      "code": "TX8-HH",
       "key": "jmamma/TX8-HH.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -3833,6 +4111,13 @@
           "max": 127
         }
       ],
+      "title": "TX-8 Maracas",
+      "type": "Percussion",
+      "keywords": [
+        "analog",
+        "shaker"
+      ],
+      "code": "TX8-MA",
       "key": "jmamma/TX8-MA.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -3920,6 +4205,13 @@
           "max": 127
         }
       ],
+      "title": "TX-8 Rim Shot",
+      "type": "Percussion",
+      "keywords": [
+        "analog",
+        "rimshot"
+      ],
+      "code": "TX8-RS",
       "key": "jmamma/TX8-RS.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -4013,6 +4305,12 @@
           "max": 127
         }
       ],
+      "title": "TX-8 Snare Drum",
+      "type": "Snare",
+      "keywords": [
+        "analog"
+      ],
+      "code": "TX8-SD",
       "key": "jmamma/TX8-SD.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -4118,6 +4416,13 @@
           "max": 127
         }
       ],
+      "title": "TX-8 Tom & Conga",
+      "type": "Tom",
+      "keywords": [
+        "analog",
+        "percussion"
+      ],
+      "code": "TX8-XT",
       "key": "jmamma/TX8-XT.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -4223,6 +4528,13 @@
           "max": 127
         }
       ],
+      "title": "TX-9 Bass Drum",
+      "type": "Kick",
+      "keywords": [
+        "analog",
+        "bassdrum"
+      ],
+      "code": "TX9-BD",
       "key": "jmamma/TX9-BD.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -4328,6 +4640,13 @@
           "max": 127
         }
       ],
+      "title": "TX-9 Hand Clap",
+      "type": "Clap",
+      "keywords": [
+        "analog",
+        "handclap"
+      ],
+      "code": "TX9-CP",
       "key": "jmamma/TX9-CP.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -4415,6 +4734,13 @@
           "max": 127
         }
       ],
+      "title": "TX-9 Rim Shot",
+      "type": "Percussion",
+      "keywords": [
+        "analog",
+        "rimshot"
+      ],
+      "code": "TX9-RS",
       "key": "jmamma/TX9-RS.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -4520,6 +4846,12 @@
           "max": 127
         }
       ],
+      "title": "TX-9 Snare Drum",
+      "type": "Snare",
+      "keywords": [
+        "analog"
+      ],
+      "code": "TX9-SD",
       "key": "jmamma/TX9-SD.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -4619,6 +4951,13 @@
           "max": 127
         }
       ],
+      "title": "TX-9 Tom",
+      "type": "Tom",
+      "keywords": [
+        "analog",
+        "drum"
+      ],
+      "code": "TX9-XT",
       "key": "jmamma/TX9-XT.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -4730,6 +5069,14 @@
           "max": 63
         }
       ],
+      "title": "TXZ Breath Brass",
+      "type": "Synth",
+      "keywords": [
+        "fm",
+        "4 operator",
+        "bläser"
+      ],
+      "code": "TXZ-BB",
       "key": "jmamma/TXZ-BB.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -4841,6 +5188,14 @@
           "max": 63
         }
       ],
+      "title": "TXZ Celeste",
+      "type": "Keys",
+      "keywords": [
+        "fm",
+        "4 operator",
+        "celesta"
+      ],
+      "code": "TXZ-CE",
       "key": "jmamma/TXZ-CE.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -4952,6 +5307,14 @@
           "max": 127
         }
       ],
+      "title": "TXZ Electric Organ",
+      "type": "Keys",
+      "keywords": [
+        "fm",
+        "4 operator",
+        "orgel"
+      ],
+      "code": "TXZ-EO",
       "key": "jmamma/TXZ-EO.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -5063,6 +5426,15 @@
           "max": 127
         }
       ],
+      "title": "TXZ Electric Piano",
+      "type": "Keys",
+      "keywords": [
+        "fm",
+        "4 operator",
+        "e piano",
+        "klavier"
+      ],
+      "code": "TXZ-EP",
       "key": "jmamma/TXZ-EP.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -5174,6 +5546,14 @@
           "max": 127
         }
       ],
+      "title": "TXZ Flute",
+      "type": "Synth",
+      "keywords": [
+        "fm",
+        "4 operator",
+        "flöte"
+      ],
+      "code": "TXZ-FL",
       "key": "jmamma/TXZ-FL.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -5285,6 +5665,14 @@
           "max": 127
         }
       ],
+      "title": "TXZ Late Bass",
+      "type": "Bass",
+      "keywords": [
+        "fm",
+        "4 operator",
+        "synth"
+      ],
+      "code": "TXZ-LB",
       "key": "jmamma/TXZ-LB.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -5396,6 +5784,13 @@
           "max": 127
         }
       ],
+      "title": "TXZ Heavy Lead",
+      "type": "Synth",
+      "keywords": [
+        "fm",
+        "4 operator"
+      ],
+      "code": "TXZ-LD",
       "key": "jmamma/TXZ-LD.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -5507,6 +5902,15 @@
           "max": 127
         }
       ],
+      "title": "TXZ Harmo Pad",
+      "type": "Pad",
+      "keywords": [
+        "fm",
+        "4 operator",
+        "synth",
+        "fläche"
+      ],
+      "code": "TXZ-PD",
       "key": "jmamma/TXZ-PD.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -5618,6 +6022,15 @@
           "max": 127
         }
       ],
+      "title": "TXZ Soft Cloud Pad",
+      "type": "Pad",
+      "keywords": [
+        "fm",
+        "4 operator",
+        "synth",
+        "fläche"
+      ],
+      "code": "TXZ-SC",
       "key": "jmamma/TXZ-SC.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -5729,6 +6142,14 @@
           "max": 127
         }
       ],
+      "title": "TXZ Soft Strings",
+      "type": "Strings",
+      "keywords": [
+        "fm",
+        "4 operator",
+        "streicher"
+      ],
+      "code": "TXZ-SS",
       "key": "jmamma/TXZ-SS.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -5840,6 +6261,14 @@
           "max": 127
         }
       ],
+      "title": "TXZ Synth Strings",
+      "type": "Strings",
+      "keywords": [
+        "fm",
+        "4 operator",
+        "streicher"
+      ],
+      "code": "TXZ-ST",
       "key": "jmamma/TXZ-ST.syx",
       "manufacturer": "jmamma",
       "fileVersion": "",
@@ -5849,86 +6278,24 @@
       "originalSlot": 5
     },
     {
-      "name": "DEV NFX-DC",
-      "id": "dev.2049a1ed00ab06d97cf375d476a",
-      "category": "NFX",
-      "label": "DC",
-      "version": "0.1",
+      "name": "DEV DCR-01 HAAS",
+      "id": "dev.495a884e673f6ec084a8c97fa2b",
+      "category": "DCR",
+      "label": "01",
+      "version": "",
       "mdsVersion": "1.1",
-      "bytes": 804,
-      "programWords": 132,
+      "bytes": 776,
+      "programWords": 123,
       "imports": 1,
-      "xWords": 0,
-      "yWords": 19,
+      "xWords": 4,
+      "yWords": 3,
       "cycles": {
-        "mkii": 5990,
-        "mkiDram": 8440,
-        "mkiSram": 8160
+        "mkii": 863,
+        "mkiDram": 863,
+        "mkiSram": 863
       },
-      "contentId": "a5380faae4fea030d0b03e438a726d9c8e3c1862b0d8e0baacd19a28c7caf7e7",
-      "sha256": "cd0773fc85617a5bb5f06f888e7d9407a0c7ef72e245b013e65565f054e1913a",
-      "sprite": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "parameters": [],
-      "key": "minimal/NFX-DC.syx",
-      "manufacturer": "minimal",
-      "fileVersion": "",
-      "file": "machines/minimal/NFX-DC.syx",
-      "image": "machines/minimal/NFX-DC.png",
-      "fileHash": "cd3d06d28f7cedfbc85ef5bf24ba63c60356f5ea0e418be6957697a7e132c043",
-      "originalSlot": 3
-    },
-    {
-      "name": "DEV NFX-OT",
-      "id": "dev.fdfa00c478e2a6fc2327876a062",
-      "category": "NFX",
-      "label": "OT",
-      "version": "0.3",
-      "mdsVersion": "1.1",
-      "bytes": 7224,
-      "programWords": 2176,
-      "imports": 0,
-      "xWords": 54,
-      "yWords": 59,
-      "cycles": {
-        "mkii": 44241,
-        "mkiDram": 45441,
-        "mkiSram": 44254
-      },
-      "contentId": "e96275e86b851295023ca7a5d566eb18f8acaeaa34879f7bded2f2cfafa6f947",
-      "sha256": "65ffd7d0180efbd69a76db2b65833fe82cf5f769d98d195bca38367b27679938",
+      "contentId": "1cbc95b238c43520052e8c807bb6d1c24387fd35b2de3f3822e48ddb71414749",
+      "sha256": "f86cec3db9abdb808a39e7c37e968cc85bbaa84d61428119a5834e558c280f4d",
       "sprite": [
         0,
         0,
@@ -5965,8 +6332,1345 @@
       ],
       "parameters": [
         {
-          "name": "DEPT",
+          "name": "XOVR",
+          "default": 48,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TIME",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Haas Stereo Delay",
+      "type": "Stereo",
+      "keywords": [
+        "mono to stereo",
+        "haas effect",
+        "stereo widening",
+        "decorrelator",
+        "stereobreite",
+        "verzögerung"
+      ],
+      "code": "DCR-01",
+      "key": "minimal/DCR-01.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/DCR-01.syx",
+      "image": "machines/minimal/DCR-01.png",
+      "fileHash": "b7f10242b1865595a4d06041aaa0d87e666e3b877c6c6eaf6cfa2b250b7b4d23",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV DCR-02 LRDS",
+      "id": "dev.faec7b178e8318b481c968dbc13",
+      "category": "DCR",
+      "label": "02",
+      "version": "",
+      "mdsVersion": "1.1",
+      "bytes": 828,
+      "programWords": 140,
+      "imports": 1,
+      "xWords": 5,
+      "yWords": 4,
+      "cycles": {
+        "mkii": 1115,
+        "mkiDram": 1115,
+        "mkiSram": 1115
+      },
+      "contentId": "b0c36b1638976458ae14d2f57a104babfdf6e8909c77d9b86a6405438657c884",
+      "sha256": "e4629aed4cf2ed5b2fa471f156d764e243a0578150508a2d6abc2b40dbc6a1bb",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "XOVR",
+          "default": 48,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TIME",
+          "default": 24,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DPTH",
+          "default": 90,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Lauridsen Stereo Widener",
+      "type": "Stereo",
+      "keywords": [
+        "mono to stereo",
+        "half lauridsen",
+        "comb filter",
+        "kammfilter",
+        "decorrelator",
+        "stereobreite"
+      ],
+      "code": "DCR-02",
+      "key": "minimal/DCR-02.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/DCR-02.syx",
+      "image": "machines/minimal/DCR-02.png",
+      "fileHash": "944543c10bd1ee81defbd15f0e1d11f796b1b16cb7c050e01a9711df9186cd9e",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV DCR-07 MODD",
+      "id": "dev.ee18d0f74d1f12c0972c05f07a9",
+      "category": "DCR",
+      "label": "07",
+      "version": "",
+      "mdsVersion": "1.1",
+      "bytes": 920,
+      "programWords": 168,
+      "imports": 2,
+      "xWords": 6,
+      "yWords": 5,
+      "cycles": {
+        "mkii": 1987,
+        "mkiDram": 1987,
+        "mkiSram": 1987
+      },
+      "contentId": "dcf831eebad849f20e1fc8b5c030ba44c2213ad90e26860671967e8680565942",
+      "sha256": "9bc9ffdc6af7a54d209b9b8496fb0794a1fd2b4b1763253df89001e87ae8ad0a",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "XOVR",
+          "default": 48,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TIME",
+          "default": 40,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DPTH",
+          "default": 48,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RATE",
+          "default": 40,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Modulated Stereo Delay",
+      "type": "Stereo",
+      "keywords": [
+        "mono to stereo",
+        "decorrelator",
+        "modulation",
+        "stereobreite",
+        "modulierte verzögerung"
+      ],
+      "code": "DCR-07",
+      "key": "minimal/DCR-07.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/DCR-07.syx",
+      "image": "machines/minimal/DCR-07.png",
+      "fileHash": "e17a0b45c586c21547b215e3e39b11f4a4ebb22d141cfa3c2ff2978cae8139b5",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV LPG-01",
+      "id": "dev.f228787b1378ee6b40806b95080",
+      "category": "LPG",
+      "label": "01",
+      "version": "1.0",
+      "mdsVersion": "1.1",
+      "bytes": 1352,
+      "programWords": 289,
+      "imports": 1,
+      "xWords": 11,
+      "yWords": 21,
+      "cycles": {
+        "mkii": 6218,
+        "mkiDram": 6218,
+        "mkiSram": 6218
+      },
+      "contentId": "d7d5bcf23bf4e35e8ec2b9244d410dd7a8817bcd9dc873bfb97580169fd7d7ff",
+      "sha256": "be1f972ade41c2f57d370746a50245c3ba016105ed9c5611cac7d0b26d9eb7a2",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "CUT",
+          "default": 100,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RES",
+          "default": 32,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DEC",
+          "default": 84,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "STRK",
+          "default": 112,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TIMB",
           "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SHPE",
+          "default": 0,
+          "min": 0,
+          "max": 1
+        },
+        {
+          "name": "FILT",
+          "default": 1,
+          "min": 0,
+          "max": 2
+        },
+        {
+          "name": "QAOS",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Steady State Fate SSG Mono Low Pass Gate",
+      "type": "Filter",
+      "keywords": [
+        "lpg",
+        "lowpass gate",
+        "lowpass-gate",
+        "tiefpass",
+        "saturation",
+        "sättigung",
+        "nfx-s2"
+      ],
+      "code": "LPG-01",
+      "key": "minimal/LPG-01.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/LPG-01.syx",
+      "image": "machines/minimal/LPG-01.png",
+      "fileHash": "8e7721eb75c6700cf843b43d042a15c090002fa7ede1ae45bd8b9f4a914997ea",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV MIX-01 MIXER",
+      "id": "dev.149acb490512d00ae832994a8b6",
+      "category": "MIX",
+      "label": "01",
+      "version": "",
+      "mdsVersion": "1.1",
+      "bytes": 512,
+      "programWords": 39,
+      "imports": 0,
+      "xWords": 4,
+      "yWords": 5,
+      "cycles": {
+        "mkii": 375,
+        "mkiDram": 375,
+        "mkiSram": 375
+      },
+      "contentId": "a2f1b7269813fdfaa31041c7f6535e3d1d309562c0e4ab93a042d2da86af06fa",
+      "sha256": "3415025e6168dbcaa7a228ab150a92bb21184d8fd22ddce976d39b595da29e63",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "MIX1",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MIX2",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MIX3",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MIX4",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Four-Track Mixer",
+      "type": "Mixer",
+      "keywords": [
+        "4 track",
+        "submix",
+        "mischer",
+        "vierkanal"
+      ],
+      "code": "MIX-01",
+      "key": "minimal/MIX-01.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/MIX-01.syx",
+      "image": "machines/minimal/MIX-01.png",
+      "fileHash": "801937781209e6cf41923dec54d80358b14cee078d0b8ad4e6e474818d5c2587",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV MIX-02 DUCKE",
+      "id": "dev.b5c53cfca8e444b720f820af4b8",
+      "category": "MIX",
+      "label": "02",
+      "version": "",
+      "mdsVersion": "1.1",
+      "bytes": 1148,
+      "programWords": 244,
+      "imports": 0,
+      "xWords": 11,
+      "yWords": 19,
+      "cycles": {
+        "mkii": 956,
+        "mkiDram": 956,
+        "mkiSram": 956
+      },
+      "contentId": "2639375dbb8e73e85350a726e4fed5c7ccba5eff539668d46fe46ec91dce8ade",
+      "sha256": "34fe576f967925e26117d3ead744ce8e082103814cf343537a6912bbd9577cc2",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "MIX1",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MIX2",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MIX3",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LEN",
+          "default": 79,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DEP1",
+          "default": 96,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DEP2",
+          "default": 96,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DEP3",
+          "default": 96,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FORM",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Three-Track Ducking Mixer",
+      "type": "Mixer",
+      "keywords": [
+        "3 track",
+        "sidechain",
+        "ducker",
+        "submix",
+        "mischer"
+      ],
+      "code": "MIX-02",
+      "key": "minimal/MIX-02.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/MIX-02.syx",
+      "image": "machines/minimal/MIX-02.png",
+      "fileHash": "cad9a6e75e3c3afbfd41bc7414d26d5d2abde93cfba6dbced11a9405abc14cfb",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV NOI-03 HOUST",
+      "id": "dev.5ed2e76c2d737120a90c10f30e2",
+      "category": "NOI",
+      "label": "03",
+      "version": "0.7",
+      "mdsVersion": "1.1",
+      "bytes": 1716,
+      "programWords": 349,
+      "imports": 0,
+      "xWords": 26,
+      "yWords": 9,
+      "cycles": {
+        "mkii": 5018,
+        "mkiDram": 5305,
+        "mkiSram": 5023
+      },
+      "contentId": "bf01f70bd2dec6e5aafc45dba3143d78650ff6dcfecc76eda139fe2375a2c8f9",
+      "sha256": "84360741530fe02988919df9be1157ca21b7fa64c2b551135998f2cff52249e9",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "CARR",
+          "default": 96,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "CCV",
+          "default": 96,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DEMO",
+          "default": 32,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DCV",
+          "default": 32,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MODE",
+          "default": 1,
+          "min": 1,
+          "max": 6
+        },
+        {
+          "name": "BIAS",
+          "default": 32,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TONE",
+          "default": 96,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PTCH",
+          "default": 18,
+          "min": 0,
+          "max": 26
+        }
+      ],
+      "title": "Schlappi Interstellar Radio",
+      "type": "Synth",
+      "keywords": [
+        "houston radio synth",
+        "interstellar radio",
+        "schlappi engineering",
+        "noise",
+        "funk",
+        "rauschen",
+        "modulation"
+      ],
+      "code": "NOI-03",
+      "key": "minimal/NOI-03.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/NOI-03.syx",
+      "image": "machines/minimal/NOI-03.png",
+      "fileHash": "d9560fcb285d2d24565d328a33fb436ec2982de3da242f4ee5f1f8b1077b8d75",
+      "originalSlot": 1
+    },
+    {
+      "name": "NOI-04 APOLLO",
+      "id": "local.mdlab.7b847ccf75e6239c42b",
+      "category": "NOI",
+      "label": "04",
+      "version": "0.5",
+      "mdsVersion": "1.1",
+      "bytes": 2524,
+      "programWords": 665,
+      "imports": 1,
+      "xWords": 38,
+      "yWords": 9,
+      "cycles": {
+        "mkii": 7680,
+        "mkiDram": 8174,
+        "mkiSram": 7685
+      },
+      "contentId": "14791f6f384189c4966092b37e97ffa62f727b9a14a8dfb095ee5726c76db382",
+      "sha256": "490e309e5482732e0821684a66321b03dc757e183844054299ec1a01f7cb51c8",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "CHAN",
+          "default": 0,
+          "min": 0,
+          "max": 6
+        },
+        {
+          "name": "DRIV",
+          "default": 83,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TUNE",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "BAND",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "NOIS",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FADE",
+          "default": 29,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SQL",
+          "default": 17,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "BEEP",
+          "default": 19,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Apollo Radio Channel",
+      "type": "Radio effect",
+      "keywords": [
+        "space radio",
+        "funkkanal",
+        "weltraum",
+        "speech",
+        "stimme"
+      ],
+      "code": "NOI-04",
+      "key": "minimal/NOI-04.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/NOI-04.syx",
+      "image": "machines/minimal/NOI-04.png",
+      "fileHash": "6f43fbd2981ceaf12ef07154a3959d01bc9bf0d7f99a16b5325216a5260f70aa",
+      "originalSlot": 2
+    },
+    {
+      "name": "DEV NOI-H1",
+      "id": "dev.136ac14c59824ddcc06a90404ab",
+      "category": "NOI",
+      "label": "H1",
+      "version": "",
+      "mdsVersion": "1.1",
+      "bytes": 2264,
+      "programWords": 597,
+      "imports": 3,
+      "xWords": 32,
+      "yWords": 42,
+      "cycles": {
+        "mkii": 6260,
+        "mkiDram": 6260,
+        "mkiSram": 6260
+      },
+      "contentId": "a22476f8df32197faefdc4bd8fd18d8f28d9d1c7984609f20d5316d065e08894",
+      "sha256": "696f7eb3d11a45665aecceceab59895e56fa3927010429d6c0c8257f95859e0f",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "PTCH",
+          "default": 72,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "NMOD",
+          "default": 92,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "D1",
+          "default": 58,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "D2",
+          "default": 76,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "D4",
+          "default": 110,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "D8",
+          "default": 90,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "D16",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "D32",
+          "default": 44,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Hikari Monos CV – Voice",
+      "type": "Noise synth",
+      "keywords": [
+        "hikari instruments",
+        "monos cv",
+        "noise",
+        "rauschen",
+        "stimme",
+        "divider",
+        "noi-06"
+      ],
+      "code": "NOI-H1",
+      "key": "minimal/NOI-H1.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/NOI-H1.syx",
+      "image": "machines/minimal/NOI-H1.png",
+      "fileHash": "1d06b9b15c35600a2fa0bf92a3440cc7a82125387d42764b1183a56834b05b37",
+      "originalSlot": 6
+    },
+    {
+      "name": "DEV NOI-H2",
+      "id": "dev.09bd270972ddb7cb18bfb810304",
+      "category": "NOI",
+      "label": "H2",
+      "version": "",
+      "mdsVersion": "1.1",
+      "bytes": 608,
+      "programWords": 60,
+      "imports": 1,
+      "xWords": 0,
+      "yWords": 12,
+      "cycles": {
+        "mkii": 358,
+        "mkiDram": 358,
+        "mkiSram": 358
+      },
+      "contentId": "5e513e60fd552180be4018f0cff01dd5272c6290b3285d49709ef980814d5b8e",
+      "sha256": "ed69a8943199960fdaf3b425ff81cd654c79f83565143dbaa8726a5765c0f652",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "FREQ",
+          "default": 70,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FMOD",
+          "default": 97,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "AMNT",
+          "default": 88,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SHAP",
+          "default": 53,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "NOIS",
+          "default": 1,
+          "min": 0,
+          "max": 1
+        },
+        {
+          "name": "RES",
+          "default": 0,
+          "min": 0,
+          "max": 1
+        }
+      ],
+      "title": "Hikari Monos CV – Filter Controls",
+      "type": "Noise synth",
+      "keywords": [
+        "hikari instruments",
+        "monos cv",
+        "noise",
+        "rauschen",
+        "parameterbank",
+        "controls",
+        "noi-6p"
+      ],
+      "code": "NOI-H2",
+      "key": "minimal/NOI-H2.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/NOI-H2.syx",
+      "image": "machines/minimal/NOI-H2.png",
+      "fileHash": "17b6cb8c852136057a937d08e491567d6a2bf1caf452aff444194247d15c2a03",
+      "originalSlot": 7
+    },
+    {
+      "name": "DEV NOI-T1",
+      "id": "dev.7c7de9aa25e415a4d03e7e6ddd7",
+      "category": "NOI",
+      "label": "T1",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 15044,
+      "programWords": 4688,
+      "imports": 2,
+      "xWords": 64,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 11520,
+        "mkiDram": 11520,
+        "mkiSram": 11520
+      },
+      "contentId": "491c032f9fffeed88ca91f6b8008d22088ce303dccb63e949417199793e7c1e0",
+      "sha256": "6ba70b038a8a66cd27f0c280fd3ebd69377efe9c4075dbddd0ca640aa1bfa66a",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "COLR",
+          "default": 34,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FREQ",
+          "default": 47,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FOCS",
+          "default": 24,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MIX",
+          "default": 126,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DENS",
+          "default": 102,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SIZE",
+          "default": 9,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SHAP",
+          "default": 9,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MOVE",
+          "default": 23,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Noise Texture Synth – Voice",
+      "type": "Noise synth",
+      "keywords": [
+        "textursynthesizer",
+        "partikel",
+        "particles",
+        "vinyl",
+        "rauschen",
+        "noi-01"
+      ],
+      "code": "NOI-T1",
+      "key": "minimal/NOI-T1.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/NOI-T1.syx",
+      "image": "machines/minimal/NOI-T1.png",
+      "fileHash": "1a26e39221212599cb6d5d42e5a46680b611f3746e08f8a91309a8615d1d5fd7",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV NOI-T2",
+      "id": "dev.79a0bdd8670b50f659c5154e51a",
+      "category": "NOI",
+      "label": "T2",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 592,
+      "programWords": 64,
+      "imports": 2,
+      "xWords": 0,
+      "yWords": 11,
+      "cycles": {
+        "mkii": 329,
+        "mkiDram": 329,
+        "mkiSram": 329
+      },
+      "contentId": "25894bc14e7067a35f8ce1b8955eada81d48e578e81dbff735e74e79f2c3b69d",
+      "sha256": "02560832a0826d27cf999160e1d754cb91a8a23872278f9407b6a4e9ecd9a0a2",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "TINT",
+          "default": 39,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RING",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RARE",
+          "default": 126,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "CLST",
+          "default": 23,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RATE",
+          "default": 43,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "WAND",
+          "default": 9,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SWEL",
+          "default": 20,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LINK",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Noise Texture Synth – Controls",
+      "type": "Noise synth",
+      "keywords": [
+        "textursynthesizer",
+        "partikel",
+        "particles",
+        "vinyl",
+        "parameterbank",
+        "noi-02"
+      ],
+      "code": "NOI-T2",
+      "key": "minimal/NOI-T2.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/NOI-T2.syx",
+      "image": "machines/minimal/NOI-T2.png",
+      "fileHash": "0d61117d9414ffefa358aa6d8574bf139529250a6e7163fb0a07cfbe9fc1d4e1",
+      "originalSlot": 5
+    },
+    {
+      "name": "DEV OTT-01",
+      "id": "dev.43046401d40b532a47f173ac1b5",
+      "category": "OTT",
+      "label": "01",
+      "version": "0.2",
+      "mdsVersion": "1.1",
+      "bytes": 5084,
+      "programWords": 1504,
+      "imports": 0,
+      "xWords": 53,
+      "yWords": 53,
+      "cycles": {
+        "mkii": 20898,
+        "mkiDram": 20898,
+        "mkiSram": 20898
+      },
+      "contentId": "549784df647666f3e78773f793b661e176123716bb03080e8405db1263756c6e",
+      "sha256": "51a62a68e4ae86e0d9412c12b5946cd42b961026954fd39bf71b888ed71deb00",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "DPTH",
+          "default": 127,
           "min": 0,
           "max": 127
         },
@@ -5978,7 +7682,7 @@
         },
         {
           "name": "UP",
-          "default": 0,
+          "default": 96,
           "min": 0,
           "max": 127
         },
@@ -5990,50 +7694,60 @@
         },
         {
           "name": "GAIN",
-          "default": 58,
-          "min": 0,
-          "max": 127
-        },
-        {
-          "name": "RESP",
           "default": 64,
           "min": 0,
           "max": 127
         },
         {
           "name": "MIX",
-          "default": 127,
+          "default": 0,
           "min": 0,
           "max": 127
         }
       ],
-      "key": "minimal/NFX-OT.syx",
+      "title": "Xfer SHRUB Over the Top Compressor",
+      "type": "Compressor",
+      "keywords": [
+        "ott",
+        "over-the-top",
+        "over the top kompressor",
+        "ott-kompressor",
+        "shrub",
+        "multiband",
+        "three band",
+        "dreiband",
+        "upward",
+        "downward",
+        "nfx-o1"
+      ],
+      "code": "OTT-01",
+      "key": "minimal/OTT-01.syx",
       "manufacturer": "minimal",
       "fileVersion": "",
-      "file": "machines/minimal/NFX-OT.syx",
-      "image": "machines/minimal/NFX-OT.png",
-      "fileHash": "613c01c170e857162e1bbecffb3b4f15240d5f404c47edbb1cbb6418f08913f2",
-      "originalSlot": 1
+      "file": "machines/minimal/OTT-01.syx",
+      "image": "machines/minimal/OTT-01.png",
+      "fileHash": "8e5c35062466ac1386c8cf8025fd357b601dfea0140b91ae0f783894f3b3cf9a",
+      "originalSlot": 2
     },
     {
-      "name": "DEV RVB-MR",
-      "id": "dev.52a3c198cfd14809dfc8d88a11f",
-      "category": "RVB",
-      "label": "MR",
+      "name": "DEV PSH-01",
+      "id": "dev.290c6824308bc353c0f0f262393",
+      "category": "PSH",
+      "label": "01",
       "version": "0.1",
       "mdsVersion": "1.1",
-      "bytes": 5008,
-      "programWords": 1465,
-      "imports": 5,
-      "xWords": 58,
-      "yWords": 63,
+      "bytes": 4004,
+      "programWords": 1148,
+      "imports": 2,
+      "xWords": 6,
+      "yWords": 27,
       "cycles": {
-        "mkii": 20245,
-        "mkiDram": 21689,
-        "mkiSram": 19826
+        "mkii": 6319,
+        "mkiDram": 6319,
+        "mkiSram": 6319
       },
-      "contentId": "eb58f121bbadee16c092dda676ba08880bf0dcd8ce9b5652e0a0a80baef72ec7",
-      "sha256": "427e0f43446ec3e3e285f4daa4f09cefd7d4590cb409c5f62c42a593d3f590ba",
+      "contentId": "e04a92c77eaeccd2b61d7c38c03e834de21583876b233dd0c2d49dd1cdaa53fc",
+      "sha256": "552c0fa4d0515a7a6954a227005a1e04f544c1cfc1d9953aabee3afc28ae2683",
       "sprite": [
         0,
         0,
@@ -6070,26 +7784,565 @@
       ],
       "parameters": [
         {
-          "name": "SEND",
-          "default": 127,
+          "name": "PTC1",
+          "default": 76,
+          "min": 39,
+          "max": 88
+        },
+        {
+          "name": "PTC2",
+          "default": 39,
+          "min": 39,
+          "max": 88
+        },
+        {
+          "name": "PTC3",
+          "default": 39,
+          "min": 39,
+          "max": 88
+        },
+        {
+          "name": "LEN",
+          "default": 8,
           "min": 0,
           "max": 127
         },
         {
-          "name": "SIZE",
-          "default": 127,
+          "name": "UNIS",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Sampling Pitch Shifter",
+      "type": "Pitch shifter",
+      "keywords": [
+        "pitch shift",
+        "sampler",
+        "unison",
+        "transposition",
+        "tonhöhe",
+        "nfx-p2"
+      ],
+      "code": "PSH-01",
+      "key": "minimal/PSH-01.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/PSH-01.syx",
+      "image": "machines/minimal/PSH-01.png",
+      "fileHash": "00bc49160190e37045aa1f40ed8c1759592e4b38c89b26e17aa2b6ded719bb26",
+      "originalSlot": 5
+    },
+    {
+      "name": "DEV PSH-02",
+      "id": "dev.8fffe063010aa5f0946e32d524c",
+      "category": "PSH",
+      "label": "02",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 1552,
+      "programWords": 371,
+      "imports": 1,
+      "xWords": 1,
+      "yWords": 21,
+      "cycles": {
+        "mkii": 7601,
+        "mkiDram": 7601,
+        "mkiSram": 7601
+      },
+      "contentId": "5b543793d6c32bcb87f8675f6f21737f3536f07ecb3d02a4b9410b40934f487e",
+      "sha256": "d841099165fe5bb53874b9c9977fe52a9ded03a0a33acb25bf75a0113c32b494",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "PTC1",
+          "default": 64,
+          "min": 40,
+          "max": 88
+        },
+        {
+          "name": "PTC2",
+          "default": 64,
+          "min": 40,
+          "max": 88
+        },
+        {
+          "name": "PTC3",
+          "default": 64,
+          "min": 40,
+          "max": 88
+        }
+      ],
+      "title": "Adaptive Pitch Shifter",
+      "type": "Pitch shifter",
+      "keywords": [
+        "pitch shift",
+        "adaptive window",
+        "adaptives fenster",
+        "transposition",
+        "tonhöhe",
+        "nfx-ps"
+      ],
+      "code": "PSH-02",
+      "key": "minimal/PSH-02.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/PSH-02.syx",
+      "image": "machines/minimal/PSH-02.png",
+      "fileHash": "7a16748b62d143fb39349a1999d709b7f11cfe35dd8d4d35e50c4143b650a06e",
+      "originalSlot": 6
+    },
+    {
+      "name": "DEV RES-OA",
+      "id": "dev.2587ee6c0667d921432e6b024c3",
+      "category": "RES",
+      "label": "OA",
+      "version": "0.6",
+      "mdsVersion": "1.1",
+      "bytes": 1148,
+      "programWords": 244,
+      "imports": 0,
+      "xWords": 19,
+      "yWords": 31,
+      "cycles": {
+        "mkii": 11055,
+        "mkiDram": 11055,
+        "mkiSram": 11055
+      },
+      "contentId": "0eb9dc98630ea1d6e7b34cdd259b500c3b8b924d0a0b9fdef657f328e6e0af47",
+      "sha256": "add98191adadbbc543851fb14f29df650273f204d418c170a2ebfa975bfe5a35",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "FRQ1",
+          "default": 45,
           "min": 0,
           "max": 127
         },
         {
-          "name": "TIME",
+          "name": "FRQ2",
+          "default": 52,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FRQ3",
+          "default": 57,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FRQ4",
           "default": 64,
           "min": 0,
           "max": 127
         },
         {
-          "name": "DIFF",
-          "default": 99,
+          "name": "RES1",
+          "default": 90,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RES2",
+          "default": 90,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RES3",
+          "default": 90,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "ALL",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "XAOC Oradea Quad Resonator",
+      "type": "Resonator",
+      "keywords": [
+        "xaoc devices",
+        "oradea",
+        "four bands",
+        "vierfachresonator",
+        "ping"
+      ],
+      "code": "RES-OA",
+      "key": "minimal/RES-OA.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RES-OA.syx",
+      "image": "machines/minimal/RES-OA.png",
+      "fileHash": "bcafd6178d894c78a08fb53be3720b8d93eae91c6a41b509a27acdb8138bcfb6",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV RVB-01",
+      "id": "dev.d6ff7208ce04e05373bfafae61d",
+      "category": "RVB",
+      "label": "01",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 3840,
+      "programWords": 1100,
+      "imports": 4,
+      "xWords": 64,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 14467,
+        "mkiDram": 14467,
+        "mkiSram": 14467
+      },
+      "contentId": "b68fa7ffff139951d088baa8ce13e18e0defb231332f25e394efc87064307265",
+      "sha256": "e4d75a16a75493c6f096b14ff3f3f04f76ca6c1d35889fda0d092f37a78b0472",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "SIZE",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DECY",
+          "default": 48,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LOW",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "HIGH",
+          "default": 45,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SPIN",
+          "default": 32,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DPTH",
+          "default": 25,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PRE",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MIX",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Xfer SHRUB Hall",
+      "type": "Reverb",
+      "keywords": [
+        "hall reverb",
+        "nachhall",
+        "rvb-h0"
+      ],
+      "code": "RVB-01",
+      "key": "minimal/RVB-01.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-01.syx",
+      "image": "machines/minimal/RVB-01.png",
+      "fileHash": "c32a4bfb24f888cb37527310fdcc91740d58eba5a11025ba6a415606ed1da1f2",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV RVB-02",
+      "id": "dev.e7bac9b0c57f07d610976734b91",
+      "category": "RVB",
+      "label": "02",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 1680,
+      "programWords": 412,
+      "imports": 2,
+      "xWords": 64,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 3449,
+        "mkiDram": 3449,
+        "mkiSram": 3449
+      },
+      "contentId": "6c060b1d05aba994f0f173c0ceb07fa0dcc58424f9c7918164b498aaf4a85d19",
+      "sha256": "23ae973127557fe05652148b13f7aa4af28d1e2b92eaabba589d54522b9652f0",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "SIZE",
+          "default": 100,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DECY",
+          "default": 80,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TONE",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MIX",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RATE",
+          "default": 24,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DPTH",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Golden Ratio Dual Delay Reverb",
+      "type": "Reverb",
+      "keywords": [
+        "cross feedback",
+        "dual delay",
+        "hall",
+        "goldener schnitt",
+        "rvb-h1"
+      ],
+      "code": "RVB-02",
+      "key": "minimal/RVB-02.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-02.syx",
+      "image": "machines/minimal/RVB-02.png",
+      "fileHash": "b125ebb491bc1034ed87b6b0a0eb45b638c76f6663ae2996c2e1529ca3c393dd",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV RVB-03",
+      "id": "dev.06b2034924a12eb1b914beee52c",
+      "category": "RVB",
+      "label": "03",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 2920,
+      "programWords": 796,
+      "imports": 4,
+      "xWords": 64,
+      "yWords": 29,
+      "cycles": {
+        "mkii": 13561,
+        "mkiDram": 13561,
+        "mkiSram": 13561
+      },
+      "contentId": "2f6c2856878fd8b813a87341202c6af462ac30acb2ca35927e86e7309b60e64a",
+      "sha256": "0025d510235a002d79ef8502e47e21aa3f53af73bdea9277618977fd6bb160e2",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "SIZE",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PDLY",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DAMP",
+          "default": 64,
           "min": 0,
           "max": 127
         },
@@ -6101,50 +8354,184 @@
         },
         {
           "name": "HCUT",
-          "default": 54,
-          "min": 0,
-          "max": 127
-        },
-        {
-          "name": "WARP",
           "default": 32,
           "min": 0,
           "max": 127
         },
         {
-          "name": "WDTH",
+          "name": "MIX",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "GAIN",
           "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RAM",
+          "default": 0,
+          "min": 0,
+          "max": 3
+        }
+      ],
+      "title": "Xfer SHRUB Plate Reverb",
+      "type": "Reverb",
+      "keywords": [
+        "plate",
+        "plattenhall",
+        "rvb-h2"
+      ],
+      "code": "RVB-03",
+      "key": "minimal/RVB-03.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-03.syx",
+      "image": "machines/minimal/RVB-03.png",
+      "fileHash": "37bee354e105905c6f40769fb2bce92381bf2483016f9e6d31fab0ec6d1782f2",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV RVB-04",
+      "id": "dev.cd9526a13363011c55f77ad335b",
+      "category": "RVB",
+      "label": "04",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 4016,
+      "programWords": 1156,
+      "imports": 4,
+      "xWords": 64,
+      "yWords": 62,
+      "cycles": {
+        "mkii": 21747,
+        "mkiDram": 21747,
+        "mkiSram": 21747
+      },
+      "contentId": "9f124388b65fd01c6a44970e05d751210ea30332c5f99f0e7d12965d59f3d474",
+      "sha256": "e25d0361d2725044beb4bde9532351db9dcf369b467de833696859fcdbd8ac67",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "SIZE",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DCAY",
+          "default": 40,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LCUT",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "HCUT",
+          "default": 32,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SPIN",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MOD",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MIX",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PDLY",
+          "default": 0,
           "min": 0,
           "max": 127
         }
       ],
-      "key": "minimal/RVB-MR.syx",
+      "title": "Xfer SHRUB Hall with Predelay",
+      "type": "Reverb",
+      "keywords": [
+        "pre delay",
+        "vorverzögerung",
+        "hall",
+        "rvb-h3"
+      ],
+      "code": "RVB-04",
+      "key": "minimal/RVB-04.syx",
       "manufacturer": "minimal",
       "fileVersion": "",
-      "file": "machines/minimal/RVB-MR.syx",
-      "image": "machines/minimal/RVB-MR.png",
-      "fileHash": "a26da0cad308dcbb35b7f055afbbeff40d5a2e8b09e827286df5c8786de291ba",
+      "file": "machines/minimal/RVB-04.syx",
+      "image": "machines/minimal/RVB-04.png",
+      "fileHash": "86c5914668af8f05e7bc14b8c5bc63d6524a224131a6c51f49356a3f9bdbe5d5",
       "originalSlot": 1
     },
     {
-      "name": "DEV RVB-XA",
-      "id": "dev.e47645870c27261e881ed2af164",
+      "name": "DEV RVB-05",
+      "id": "dev.dae9ba3a4a027477c9882f4886c",
       "category": "RVB",
-      "label": "XA",
-      "version": "0.1",
+      "label": "05",
+      "version": "0.5",
       "mdsVersion": "1.1",
-      "bytes": 6168,
-      "programWords": 1846,
-      "imports": 3,
-      "xWords": 40,
-      "yWords": 48,
+      "bytes": 6452,
+      "programWords": 1938,
+      "imports": 2,
+      "xWords": 55,
+      "yWords": 35,
       "cycles": {
-        "mkii": 21135,
-        "mkiDram": 25463,
-        "mkiSram": 24069
+        "mkii": 30033,
+        "mkiDram": 30033,
+        "mkiSram": 30033
       },
-      "contentId": "a43eb1e9e6672fc797d789a8fa3e47ddc306809010abaababa7b1dc0be434e80",
-      "sha256": "348c83fefafb3b5c194695969be528cf716b2f1f26b1b41feac58fbd1e8861d8",
+      "contentId": "de77e96376b92855d8247597a3aa90b2a813c482e823e3c3b1dbd434d448a09e",
+      "sha256": "653c390ea3674e883162278c76a820c8d1ff1126ce1e593fa41ea5df4629c40e",
       "sprite": [
         0,
         0,
@@ -6182,31 +8569,19 @@
       "parameters": [
         {
           "name": "SEND",
-          "default": 110,
+          "default": 127,
           "min": 0,
           "max": 127
         },
         {
           "name": "TIME",
-          "default": 84,
+          "default": 80,
           "min": 0,
           "max": 127
         },
         {
           "name": "DAMP",
-          "default": 45,
-          "min": 0,
-          "max": 127
-        },
-        {
-          "name": "LINK",
-          "default": 72,
-          "min": 0,
-          "max": 127
-        },
-        {
-          "name": "WDTH",
-          "default": 96,
+          "default": 39,
           "min": 0,
           "max": 127
         },
@@ -6217,45 +8592,66 @@
           "max": 127
         },
         {
-          "name": "MOD",
+          "name": "FILT",
           "default": 64,
           "min": 0,
           "max": 127
         },
         {
-          "name": "RATE",
-          "default": 48,
+          "name": "RES",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PDLY",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LCUT",
+          "default": 0,
           "min": 0,
           "max": 127
         }
       ],
-      "key": "minimal/RVB-XA.syx",
+      "title": "Mutable Instruments Rings Reverb",
+      "type": "Reverb",
+      "keywords": [
+        "mutable instruments",
+        "rings",
+        "hall",
+        "rvb-h4"
+      ],
+      "code": "RVB-05",
+      "key": "minimal/RVB-05.syx",
       "manufacturer": "minimal",
       "fileVersion": "",
-      "file": "machines/minimal/RVB-XA.syx",
-      "image": "machines/minimal/RVB-XA.png",
-      "fileHash": "c8bde095bf25001fff3ff4b26f29deee352f0b00396497176e3808eaf8ab2d2a",
+      "file": "machines/minimal/RVB-05.syx",
+      "image": "machines/minimal/RVB-05.png",
+      "fileHash": "7f00982fa9060c0fca421ebeeaa5c9f2fadf7da39537e86e8c9416287d25ec6a",
       "originalSlot": 1
     },
     {
-      "name": "DEV RVB-XB",
-      "id": "dev.f7cf7975faeb59a66656d64323a",
+      "name": "RVB-06",
+      "id": "dev.rvb06.b3a01097a63170c90f410",
       "category": "RVB",
-      "label": "XB",
-      "version": "0.1",
+      "label": "06",
+      "version": "0.2",
       "mdsVersion": "1.1",
-      "bytes": 2204,
-      "programWords": 577,
-      "imports": 3,
-      "xWords": 40,
-      "yWords": 48,
+      "bytes": 1992,
+      "programWords": 509,
+      "imports": 4,
+      "xWords": 36,
+      "yWords": 20,
       "cycles": {
-        "mkii": 19596,
-        "mkiDram": 23813,
-        "mkiSram": 22646
+        "mkii": 6210,
+        "mkiDram": 6210,
+        "mkiSram": 6210
       },
-      "contentId": "a0da641a409394136dece70a86db1724d2a2506c059543e48fba0780c477c77f",
-      "sha256": "1a97474ef275c038a0691312c8b8329aab65cb8e0e12b25064a0ed25c150faec",
+      "contentId": "dcc578e575ad505be07c6c9b1fe94d80722155b7e99bc0c9cd216d7b5e2d0c29",
+      "sha256": "81385ddf5cb00085863a3edcb60b9fd669dcc9ef2c13493a0760f46170ba4356",
       "sprite": [
         0,
         0,
@@ -6290,14 +8686,2128 @@
         0,
         0
       ],
-      "parameters": [],
-      "key": "minimal/RVB-XB.syx",
+      "parameters": [
+        {
+          "name": "SEND",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "ROOM",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DAMP",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FRZE",
+          "default": 0,
+          "min": 0,
+          "max": 1
+        },
+        {
+          "name": "PDLY",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LCUT",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DIFF",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MIX",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Jezar Freeverb",
+      "type": "Reverb",
+      "keywords": [
+        "freeverb",
+        "hall",
+        "freeze",
+        "rvb-h5"
+      ],
+      "code": "RVB-06",
+      "key": "minimal/RVB-06.syx",
       "manufacturer": "minimal",
       "fileVersion": "",
-      "file": "machines/minimal/RVB-XB.syx",
-      "image": "machines/minimal/RVB-XB.png",
-      "fileHash": "bd95b181719e2a452066c03b8293aefeb39ba7944c95c70c5c07935262a98967",
+      "file": "machines/minimal/RVB-06.syx",
+      "image": "machines/minimal/RVB-06.png",
+      "fileHash": "19d042d093da8d8efc230f13c9b6aeb3413c1012109909de8328e600bb1efbe9",
+      "originalSlot": 1
+    },
+    {
+      "name": "RVB-07",
+      "id": "dev.8031336e0442d8ad133158a30db",
+      "category": "RVB",
+      "label": "07",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 12692,
+      "programWords": 3934,
+      "imports": 3,
+      "xWords": 48,
+      "yWords": 58,
+      "cycles": {
+        "mkii": 30290,
+        "mkiDram": 30290,
+        "mkiSram": 30290
+      },
+      "contentId": "a7fad219ed4b1240bf652a95d76013e3fc5ada54bd8e1264f06fc4a28e74cd42",
+      "sha256": "a24a6b791b0cab818b47b723c2883aee08c68c3068f5f88dd90e459438de34bd",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "PDLY",
+          "default": 36,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SIZE",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TIME",
+          "default": 60,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DENS",
+          "default": 96,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LOW",
+          "default": 58,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "HIGH",
+          "default": 45,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MOD",
+          "default": 24,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DIFF",
+          "default": 80,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Four-Line FDN Reverb",
+      "type": "Reverb",
+      "keywords": [
+        "feedback delay network",
+        "mono fdn",
+        "hall",
+        "delaynetz",
+        "rvb-h6"
+      ],
+      "code": "RVB-07",
+      "key": "minimal/RVB-07.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-07.syx",
+      "image": "machines/minimal/RVB-07.png",
+      "fileHash": "e56c8291ab47c026e00bf38f0e1dbf5a2e9fb863a803e99671dad560eb5abb30",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV RVB-08",
+      "id": "dev.d3325613736f9ac96d188543ac7",
+      "category": "RVB",
+      "label": "08",
+      "version": "0.2",
+      "mdsVersion": "1.1",
+      "bytes": 5096,
+      "programWords": 1465,
+      "imports": 3,
+      "xWords": 56,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 16962,
+        "mkiDram": 16962,
+        "mkiSram": 16962
+      },
+      "contentId": "247c246f2596b07f9738515491ba21811e0cffa15177e352c3d4cf650343be81",
+      "sha256": "8b5dc0a91fd79f1f64c135cd5a6fd356d3031a192cbfac45b4ff294947e5622a",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "PRE",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DECY",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TONE",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DRFT",
+          "default": 16,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "CHAR",
+          "default": 0,
+          "min": 0,
+          "max": 3
+        },
+        {
+          "name": "HAZE",
+          "default": 0,
+          "min": 0,
+          "max": 4
+        },
+        {
+          "name": "HOLD",
+          "default": 0,
+          "min": 0,
+          "max": 5
+        },
+        {
+          "name": "MIX",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Endorphin.es PACIFIC Dream Reverb",
+      "type": "Reverb",
+      "keywords": [
+        "endorphin.es",
+        "dream",
+        "hall",
+        "rvb-h7"
+      ],
+      "code": "RVB-08",
+      "key": "minimal/RVB-08.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-08.syx",
+      "image": "machines/minimal/RVB-08.png",
+      "fileHash": "5e7a39861abfcb7f6df667fb0410f87082bab1ed947a0c7e23aa4b472387a05a",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV RVB-M1",
+      "id": "dev.5e1a5f373327724056e96bbf1f3",
+      "category": "RVB",
+      "label": "M1",
+      "version": "0.10",
+      "mdsVersion": "1.1",
+      "bytes": 28612,
+      "programWords": 9029,
+      "imports": 2,
+      "xWords": 64,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 19572,
+        "mkiDram": 19572,
+        "mkiSram": 19572
+      },
+      "contentId": "95bd5496e10676e3022eed105011fbb5fc43fef3f08db0c0cab7e24462fa328b",
+      "sha256": "f5f7ab8b74a7d1ca4c2d09f5ef47b21d5f4ed87be547eb24c503f62ffd44a30e",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "MIX",
+          "default": 70,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TONE",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PRED",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "HPF",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DEC",
+          "default": 96,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DAMP",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DIFF",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SIZE",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Alesis MIDIVerb I P41 Large Dark – Left",
+      "type": "Reverb",
+      "keywords": [
+        "alesis",
+        "midiverb 1",
+        "program 41",
+        "stereo",
+        "hall",
+        "links",
+        "freeze"
+      ],
+      "code": "RVB-M1",
+      "key": "minimal/RVB-M1.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-M1.syx",
+      "image": "machines/minimal/RVB-M1.png",
+      "fileHash": "8fec87b9f331172cb142ed75e54773757681b7cda3c4d6036fc95e7892b9453f",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV RVB-M2",
+      "id": "dev.fa4837a1c18236a36c341097d19",
+      "category": "RVB",
+      "label": "M2",
+      "version": "0.7",
+      "mdsVersion": "1.1",
+      "bytes": 804,
+      "programWords": 131,
+      "imports": 1,
+      "xWords": 32,
+      "yWords": 12,
+      "cycles": {
+        "mkii": 1082,
+        "mkiDram": 1082,
+        "mkiSram": 1082
+      },
+      "contentId": "0f2d25a17452e53054f6df26a83c1c907420048c748d3391fedd1d6369d3ca19",
+      "sha256": "68de1d7b151a45fbcd181c1a8e1ddeaad9ae945e895ef6a6f16d2244eaa0c790",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "WDTH",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "BITS",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RATE",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DPTH",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SR",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FRZ",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Alesis MIDIVerb I P41 Large Dark – Right",
+      "type": "Reverb",
+      "keywords": [
+        "alesis",
+        "midiverb 1",
+        "program 41",
+        "stereo",
+        "hall",
+        "rechts",
+        "parameterbank",
+        "freeze"
+      ],
+      "code": "RVB-M2",
+      "key": "minimal/RVB-M2.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-M2.syx",
+      "image": "machines/minimal/RVB-M2.png",
+      "fileHash": "d45fab7c38760dc9391197fb9689f33b70dde92e2dee0fd2f648fc70d992076c",
       "originalSlot": 2
+    },
+    {
+      "name": "DEV RVB-X1",
+      "id": "dev.8659b0c242c327d189ee9317d14",
+      "category": "RVB",
+      "label": "X1",
+      "version": "0.3",
+      "mdsVersion": "1.1",
+      "bytes": 19688,
+      "programWords": 6139,
+      "imports": 5,
+      "xWords": 64,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 20754,
+        "mkiDram": 20754,
+        "mkiSram": 20754
+      },
+      "contentId": "8994586d36eb9fd311ef521afcae5d8e859d2ac0ce2d172601186b4cada08275",
+      "sha256": "e1812b10daf22d1ad6b97bb1b7e01dc05e00c467b9880a08addf186c74ece9ae",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "INPT",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DRIV",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "ROUT",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FBLV",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FBIN",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SAT",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DRY",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "WET",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Modular Reverb – Master",
+      "type": "Reverb",
+      "keywords": [
+        "modulhall",
+        "hall",
+        "modul-reverb",
+        "routing",
+        "granular",
+        "tape delay"
+      ],
+      "code": "RVB-X1",
+      "key": "minimal/RVB-X1.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-X1.syx",
+      "image": "machines/minimal/RVB-X1.png",
+      "fileHash": "be2010016a7d70d1a35923df5779eefffe0c79b78509710eaabcf302fa786403",
+      "originalSlot": 10
+    },
+    {
+      "name": "DEV RVB-X2",
+      "id": "dev.d0665d7efb85cc3e23e13065439",
+      "category": "RVB",
+      "label": "X2",
+      "version": "0.2",
+      "mdsVersion": "1.1",
+      "bytes": 772,
+      "programWords": 97,
+      "imports": 2,
+      "xWords": 0,
+      "yWords": 11,
+      "cycles": {
+        "mkii": 453,
+        "mkiDram": 453,
+        "mkiSram": 453
+      },
+      "contentId": "7f3b4b794ce62e0cb465f1c4326cd09f69a12ccddfc025924088b44acd75111e",
+      "sha256": "30e4578b169b1593634edfee4d6b2ecf0460cc3fe9790aa79664fac4e9ee6302",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "ALGO",
+          "default": 16,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SIZE",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DECY",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TONE",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DIFF",
+          "default": 90,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MDEP",
+          "default": 30,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MRAT",
+          "default": 40,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RSND",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Modular Reverb – Core Controls",
+      "type": "Reverb",
+      "keywords": [
+        "modulhall",
+        "hall",
+        "modul-reverb",
+        "algorithm",
+        "kern",
+        "parameterbank"
+      ],
+      "code": "RVB-X2",
+      "key": "minimal/RVB-X2.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-X2.syx",
+      "image": "machines/minimal/RVB-X2.png",
+      "fileHash": "7ece2ee4dff3a6e7d75b8c5c79371c35bdf5af03c8f08d82460bdc6867345de5",
+      "originalSlot": 8
+    },
+    {
+      "name": "DEV RVB-X3",
+      "id": "dev.418b71ea4a8d66b5a5df7728b0e",
+      "category": "RVB",
+      "label": "X3",
+      "version": "0.2",
+      "mdsVersion": "1.1",
+      "bytes": 828,
+      "programWords": 97,
+      "imports": 2,
+      "xWords": 0,
+      "yWords": 11,
+      "cycles": {
+        "mkii": 453,
+        "mkiDram": 453,
+        "mkiSram": 453
+      },
+      "contentId": "c0eba22c82b4b32e55aa4502689ec57e5f94e1f5072e0cc50713a7fbb7eeb4c8",
+      "sha256": "39458938d890ab23791618c0aa743a5ae0d6224c8495e1a54d3f3269b1f8490c",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "PRE",
+          "default": 12,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PRFB",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "ERLY",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TUNE",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SWEL",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RINS",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RINL",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "HOLD",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Modular Reverb – Space Controls",
+      "type": "Reverb",
+      "keywords": [
+        "modulhall",
+        "hall",
+        "modul-reverb",
+        "raum",
+        "predelay",
+        "parameterbank"
+      ],
+      "code": "RVB-X3",
+      "key": "minimal/RVB-X3.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-X3.syx",
+      "image": "machines/minimal/RVB-X3.png",
+      "fileHash": "7f414bb4c1c2199ccf3ba2378e586cd5dc5db76a9b3d28cb5d7a36ac6c964346",
+      "originalSlot": 9
+    },
+    {
+      "name": "DEV RVB-X4",
+      "id": "dev.bdba893f94f71c4eabe82a44975",
+      "category": "RVB",
+      "label": "X4",
+      "version": "0.2",
+      "mdsVersion": "1.1",
+      "bytes": 780,
+      "programWords": 97,
+      "imports": 2,
+      "xWords": 0,
+      "yWords": 11,
+      "cycles": {
+        "mkii": 453,
+        "mkiDram": 453,
+        "mkiSram": 453
+      },
+      "contentId": "947f0fc6893a7a6605b4578caf67c82bf7fee5c6d330d1d70c3f46d54513c7e6",
+      "sha256": "9e0bdad95e32b03532dc7b3d12428128cc73c84832b69a431ae845df87a0a5fe",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "FCUT",
+          "default": 100,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FRES",
+          "default": 20,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FTYP",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FDRV",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FENV",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FMOD",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FMIX",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FSND",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Modular Reverb – Filter Controls",
+      "type": "Reverb",
+      "keywords": [
+        "modulhall",
+        "hall",
+        "modul-reverb",
+        "filter",
+        "parameterbank"
+      ],
+      "code": "RVB-X4",
+      "key": "minimal/RVB-X4.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-X4.syx",
+      "image": "machines/minimal/RVB-X4.png",
+      "fileHash": "d4ba8c06a2a1671bae09f77a7e44749c56f8e40f2c0ad2e43fd149415b823009",
+      "originalSlot": 7
+    },
+    {
+      "name": "DEV RVB-X5",
+      "id": "dev.451c840bab7867d47133650fa2d",
+      "category": "RVB",
+      "label": "X5",
+      "version": "0.2",
+      "mdsVersion": "1.1",
+      "bytes": 812,
+      "programWords": 97,
+      "imports": 2,
+      "xWords": 0,
+      "yWords": 11,
+      "cycles": {
+        "mkii": 453,
+        "mkiDram": 453,
+        "mkiSram": 453
+      },
+      "contentId": "96c079e7c8aa15cbf363f293eecf9edcd98caf1f3ba06066e93cf04e00b59931",
+      "sha256": "036c50e3e2628249a484aca9576100efb39e0253001f99883565ec6128438602",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "DTIM",
+          "default": 16,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DFB",
+          "default": 50,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DTAP",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DTON",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DMOD",
+          "default": 20,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DMDE",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DMIX",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DSND",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Modular Reverb – Tape Delay Controls",
+      "type": "Reverb",
+      "keywords": [
+        "modulhall",
+        "hall",
+        "modul-reverb",
+        "echo",
+        "banddelay",
+        "parameterbank"
+      ],
+      "code": "RVB-X5",
+      "key": "minimal/RVB-X5.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-X5.syx",
+      "image": "machines/minimal/RVB-X5.png",
+      "fileHash": "9079a9a9171298043102c0ef1cae579babf0a3e62557a09c78a1a4daddf9b8a9",
+      "originalSlot": 6
+    },
+    {
+      "name": "DEV RVB-X6",
+      "id": "dev.997646b7f2ac175d8390deefdfa",
+      "category": "RVB",
+      "label": "X6",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 796,
+      "programWords": 97,
+      "imports": 2,
+      "xWords": 0,
+      "yWords": 11,
+      "cycles": {
+        "mkii": 453,
+        "mkiDram": 453,
+        "mkiSram": 453
+      },
+      "contentId": "bfd6d6b3e8116bed14616ac3b462dd4fce60507d21983624c7ded7577a07b7bb",
+      "sha256": "d3e7ed25d4edbfbe427296288386b9b9b144c4a29d79806945e69fb73c1ea640",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "GSIZ",
+          "default": 40,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "GDNS",
+          "default": 48,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "GPIT",
+          "default": 59,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "GJIT",
+          "default": 20,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "GREV",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "GPOS",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "GMIX",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "GSND",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Modular Reverb – Granular Controls",
+      "type": "Reverb",
+      "keywords": [
+        "modulhall",
+        "hall",
+        "modul-reverb",
+        "grains",
+        "parameterbank"
+      ],
+      "code": "RVB-X6",
+      "key": "minimal/RVB-X6.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-X6.syx",
+      "image": "machines/minimal/RVB-X6.png",
+      "fileHash": "377b9d9e4526b295e8899144934eead4c40b2c5c615693f857c50be22d467aca",
+      "originalSlot": 5
+    },
+    {
+      "name": "DEV RVB-Y1",
+      "id": "dev.8cf60efb209200c5306fc17f369",
+      "category": "RVB",
+      "label": "Y1",
+      "version": "0.8",
+      "mdsVersion": "1.1",
+      "bytes": 12020,
+      "programWords": 3692,
+      "imports": 4,
+      "xWords": 64,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 21680,
+        "mkiDram": 21680,
+        "mkiSram": 21680
+      },
+      "contentId": "395902535763ea26424658942da731ce9aed023a4ce6286297bf31940ec1d201",
+      "sha256": "588ab97e575b9194a1526d0db5887801dc2dd3f0d8828b014be52ac318b71966",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "INPT",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "ALGO",
+          "default": 16,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SIZE",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DECY",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DIFF",
+          "default": 90,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "CRSH",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DRY",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "WET",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Resonant Loop Reverb – Master",
+      "type": "Reverb",
+      "keywords": [
+        "feedback filter",
+        "resonanz",
+        "hall",
+        "loop limiter",
+        "jomox alphabase"
+      ],
+      "code": "RVB-Y1",
+      "key": "minimal/RVB-Y1.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-Y1.syx",
+      "image": "machines/minimal/RVB-Y1.png",
+      "fileHash": "8c773a90d69a3df8b79a3b339c8188f447c7fe7a3d389ae97b7de9ad5425603a",
+      "originalSlot": 2
+    },
+    {
+      "name": "DEV RVB-Y2",
+      "id": "dev.1ec6f13704af534593a94234ecc",
+      "category": "RVB",
+      "label": "Y2",
+      "version": "0.3",
+      "mdsVersion": "1.1",
+      "bytes": 740,
+      "programWords": 97,
+      "imports": 2,
+      "xWords": 0,
+      "yWords": 11,
+      "cycles": {
+        "mkii": 453,
+        "mkiDram": 453,
+        "mkiSram": 453
+      },
+      "contentId": "36d28bedee3706d2da463e1ed6405f1e085a7fd265744ffe98b6fa1dfb8e723d",
+      "sha256": "a62e5dd8342ccb4d04cdb899887127ada6c5a974dbbe985bbf8aba536164b701",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "LPF",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LRES",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "HPF",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "HRES",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LIM",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FSPR",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FAMT",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FMOD",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Resonant Loop Reverb – Filter Controls",
+      "type": "Reverb",
+      "keywords": [
+        "feedback filter",
+        "resonanz",
+        "hall",
+        "tiefpass",
+        "hochpass",
+        "parameterbank"
+      ],
+      "code": "RVB-Y2",
+      "key": "minimal/RVB-Y2.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-Y2.syx",
+      "image": "machines/minimal/RVB-Y2.png",
+      "fileHash": "9fc74d1ab9c57fbf1f7065e085e6c903a7e687143701d97ac51518d06a75db6a",
+      "originalSlot": 3
+    },
+    {
+      "name": "DEV RVB-Y3",
+      "id": "dev.598d4f6c987111e1075efaff1cc",
+      "category": "RVB",
+      "label": "Y3",
+      "version": "0.2",
+      "mdsVersion": "1.1",
+      "bytes": 756,
+      "programWords": 97,
+      "imports": 2,
+      "xWords": 0,
+      "yWords": 11,
+      "cycles": {
+        "mkii": 453,
+        "mkiDram": 453,
+        "mkiSram": 453
+      },
+      "contentId": "0dbc046e3ed91cb2a3c793c320bb53ae528725a3e37819887c35ea1c0e1c179d",
+      "sha256": "a7d646cf58f819fe5e6c18fcd7f2446811cadcfccd8b6a2374f9c92f989f9024",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "PRE",
+          "default": 12,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PRFB",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "ERLY",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TONE",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SWEL",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MDEP",
+          "default": 30,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "MRAT",
+          "default": 40,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "HOLD",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Resonant Loop Reverb – Space Controls",
+      "type": "Reverb",
+      "keywords": [
+        "feedback filter",
+        "resonanz",
+        "hall",
+        "raum",
+        "predelay",
+        "parameterbank"
+      ],
+      "code": "RVB-Y3",
+      "key": "minimal/RVB-Y3.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-Y3.syx",
+      "image": "machines/minimal/RVB-Y3.png",
+      "fileHash": "fd94e3ff78538f32de93d2bbfa718c88333f954bb46efce1e8f1164ce213e8d0",
+      "originalSlot": 4
+    },
+    {
+      "name": "DEV SYN-FM",
+      "id": "dev.9dcd5e0cf7762e8f50c60dd4af9",
+      "category": "SYN",
+      "label": "FM",
+      "version": "0.3",
+      "mdsVersion": "1.1",
+      "bytes": 1512,
+      "programWords": 323,
+      "imports": 2,
+      "xWords": 1,
+      "yWords": 16,
+      "cycles": {
+        "mkii": 1670,
+        "mkiDram": 1670,
+        "mkiSram": 1670
+      },
+      "contentId": "b55a01e1cb732b889b54f89050bcb3f532905524f482f4f074760b736ff3b2d2",
+      "sha256": "ba6d82536d27fc7a91ee5014a5b8408a35324b662b573046eee71e3027e2d9b3",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "PTCH",
+          "default": 32,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RATI",
+          "default": 38,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FM",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FDEC",
+          "default": 62,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "BODY",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PENV",
+          "default": 58,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PDEC",
+          "default": 42,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FB",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Two-Operator FM Donk Bass",
+      "type": "Bass",
+      "keywords": [
+        "2 operator",
+        "frequency modulation",
+        "fm synth",
+        "frequenzmodulation",
+        "bass"
+      ],
+      "code": "SYN-FM",
+      "key": "minimal/SYN-FM.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/SYN-FM.syx",
+      "image": "machines/minimal/SYN-FM.png",
+      "fileHash": "3c5f3737355c9cbd042b87c119b19be915e7aa5788901c66eca89de0b76dd57d",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV SYN-OD",
+      "id": "dev.47db15145ff4256dbed84fd150b",
+      "category": "SYN",
+      "label": "OD",
+      "version": "0.9",
+      "mdsVersion": "1.1",
+      "bytes": 6036,
+      "programWords": 1779,
+      "imports": 4,
+      "xWords": 23,
+      "yWords": 63,
+      "cycles": {
+        "mkii": 9307,
+        "mkiDram": 9307,
+        "mkiSram": 9307
+      },
+      "contentId": "cdfc26855d3ee48386f0d7472f49a44a4ad29895397f561d2d718582a295047e",
+      "sha256": "2aeb106916e52d5e70d46df5297dcb68eaff0ec0899dc88dd2c15aa20d85ab5e",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "PTCH",
+          "default": 32,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PART",
+          "default": 63,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FM",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DENS",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "WARP",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PEAK",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TENS",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "VOIC",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "XAOC Odessa Additive Oscillator",
+      "type": "Oscillator",
+      "keywords": [
+        "xaoc devices",
+        "additive synthesis",
+        "additiver oszillator",
+        "teilton",
+        "synth"
+      ],
+      "code": "SYN-OD",
+      "key": "minimal/SYN-OD.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/SYN-OD.syx",
+      "image": "machines/minimal/SYN-OD.png",
+      "fileHash": "675ffd3b699f8ea4289b7d4a5eb943df9d9b11f408ba90b19c310f0367376813",
+      "originalSlot": 1
+    },
+    {
+      "name": "DEV WTB-03",
+      "id": "dev.00f81ff0717bf37d30a536b85ad",
+      "category": "WTB",
+      "label": "03",
+      "version": "0.8",
+      "mdsVersion": "1.1",
+      "bytes": 10112,
+      "programWords": 3011,
+      "imports": 14,
+      "xWords": 64,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 516,
+        "mkiDram": 516,
+        "mkiSram": 516
+      },
+      "contentId": "3d61dee842c8d694b729418002c495b09d3ebc7053468be6029ecbe75d481dad",
+      "sha256": "fa60a7d07b606ea882cdb0279f48eeb579e9a0844ac79f66729d43b5509d2425",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "PTC1",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "WAVE",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "POS",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "UNIS",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PTC2",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PTC3",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "WARP",
+          "default": 0,
+          "min": 0,
+          "max": 31
+        },
+        {
+          "name": "AMT",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Wavetable Warp Synth",
+      "type": "Wavetable",
+      "keywords": [
+        "wavetable oscillator",
+        "wellentabelle",
+        "warp",
+        "unison",
+        "wtb pack"
+      ],
+      "code": "WTB-03",
+      "key": "minimal/WTB-03.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/WTB-03.syx",
+      "image": "machines/minimal/WTB-03.png",
+      "fileHash": "d575b3ef4e5f08a136a3af105dff6a14b7d9365cbdaac557679d07014f111e95",
+      "originalSlot": 3
+    },
+    {
+      "name": "DEV WTB-04",
+      "id": "dev.514a59db1273cef4925e9b0f001",
+      "category": "WTB",
+      "label": "04",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 11412,
+      "programWords": 3502,
+      "imports": 10,
+      "xWords": 25,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 516,
+        "mkiDram": 516,
+        "mkiSram": 516
+      },
+      "contentId": "ec9bb9679e4304ef808fb5ac28b7a4a705c383d32d1e838e119e3827bccfb277",
+      "sha256": "5fd67901790cee49ed99d3a7e3604c4849462ece9157156576a86770b3c506ab",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "PTC1",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "WAVE",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "POS",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "UNIS",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PTC2",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PTC3",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PTC4",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "QNTZ",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Scale-Quantized Wavetable Synth",
+      "type": "Wavetable",
+      "keywords": [
+        "wavetable oscillator",
+        "wellentabelle",
+        "scale quantizer",
+        "skalenquantisierung",
+        "unison",
+        "wtb pack"
+      ],
+      "code": "WTB-04",
+      "key": "minimal/WTB-04.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/WTB-04.syx",
+      "image": "machines/minimal/WTB-04.png",
+      "fileHash": "f6f5678b5a2d6c70dfb39965c0abb41c25ee622af5f41caf570af04a96e14969",
+      "originalSlot": 4
     },
     {
       "name": "RAM GRANULAR",
@@ -6402,6 +10912,13 @@
           "max": 127
         }
       ],
+      "title": "RAM Granular Sampler",
+      "type": "Granular",
+      "keywords": [
+        "grain",
+        "sample"
+      ],
+      "code": "RAM-GR",
       "key": "murdenihcam/RAM-GR_U11.syx",
       "manufacturer": "murdenihcam",
       "fileVersion": "",
@@ -6513,6 +11030,14 @@
           "max": 127
         }
       ],
+      "title": "RAM Pitch Shifter",
+      "type": "Pitch shifter",
+      "keywords": [
+        "pitch shift",
+        "transpose",
+        "tonhöhe"
+      ],
+      "code": "RAM-PS",
       "key": "murdenihcam/RAM-PS_U04.syx",
       "manufacturer": "murdenihcam",
       "fileVersion": "",
@@ -6624,6 +11149,13 @@
           "max": 127
         }
       ],
+      "title": "RAM Time Stretch",
+      "type": "Time stretch",
+      "keywords": [
+        "timestretch",
+        "sample"
+      ],
+      "code": "RAM-ST",
       "key": "murdenihcam/RAM-ST_U10.syx",
       "manufacturer": "murdenihcam",
       "fileVersion": "",
@@ -6735,6 +11267,13 @@
           "max": 127
         }
       ],
+      "title": "E12 Granular Sampler",
+      "type": "Granular",
+      "keywords": [
+        "grain",
+        "sample"
+      ],
+      "code": "SMP-G2",
       "key": "murdenihcam/SMP-G2_e12.syx",
       "manufacturer": "murdenihcam",
       "fileVersion": "",
@@ -6846,6 +11385,13 @@
           "max": 127
         }
       ],
+      "title": "ROM Granular Sampler",
+      "type": "Granular",
+      "keywords": [
+        "grain",
+        "sample"
+      ],
+      "code": "SMP-GM",
       "key": "murdenihcam/SMP-GM_rom.syx",
       "manufacturer": "murdenihcam",
       "fileVersion": "",
@@ -6957,6 +11503,14 @@
           "max": 127
         }
       ],
+      "title": "ROM & E12 Granular Sampler",
+      "type": "Granular",
+      "keywords": [
+        "grain",
+        "sample",
+        "all banks"
+      ],
+      "code": "SMP-GR",
       "key": "murdenihcam/SMP-GR_allbanks.syx",
       "manufacturer": "murdenihcam",
       "fileVersion": "",
@@ -7068,6 +11622,13 @@
           "max": 127
         }
       ],
+      "title": "E12 Time Stretch",
+      "type": "Time stretch",
+      "keywords": [
+        "timestretch",
+        "sample"
+      ],
+      "code": "SMP-S2",
       "key": "murdenihcam/SMP-S2_e12.syx",
       "manufacturer": "murdenihcam",
       "fileVersion": "",
@@ -7179,6 +11740,13 @@
           "max": 32
         }
       ],
+      "title": "ROM & E12 Sample Slicer",
+      "type": "Slicer",
+      "keywords": [
+        "slice",
+        "all banks"
+      ],
+      "code": "SMP-SL",
       "key": "murdenihcam/SMP-SL.syx",
       "manufacturer": "murdenihcam",
       "fileVersion": "",
@@ -7290,6 +11858,12 @@
           "max": 32
         }
       ],
+      "title": "ROM Sample Slicer",
+      "type": "Slicer",
+      "keywords": [
+        "slice"
+      ],
+      "code": "SMP-SM",
       "key": "murdenihcam/SMP-SM.syx",
       "manufacturer": "murdenihcam",
       "fileVersion": "",
@@ -7401,6 +11975,12 @@
           "max": 32
         }
       ],
+      "title": "E12 Sample Slicer",
+      "type": "Slicer",
+      "keywords": [
+        "slice"
+      ],
+      "code": "SMP-SN",
       "key": "murdenihcam/SMP-SN.syx",
       "manufacturer": "murdenihcam",
       "fileVersion": "",
@@ -7512,6 +12092,13 @@
           "max": 127
         }
       ],
+      "title": "ROM Time Stretch",
+      "type": "Time stretch",
+      "keywords": [
+        "timestretch",
+        "sample"
+      ],
+      "code": "SMP-SR",
       "key": "murdenihcam/SMP-SR_rom.syx",
       "manufacturer": "murdenihcam",
       "fileVersion": "",
@@ -7623,6 +12210,14 @@
           "max": 127
         }
       ],
+      "title": "ROM & E12 Time Stretch",
+      "type": "Time stretch",
+      "keywords": [
+        "timestretch",
+        "sample",
+        "all banks"
+      ],
+      "code": "SMP-ST",
       "key": "murdenihcam/SMP-ST_allbanks.syx",
       "manufacturer": "murdenihcam",
       "fileVersion": "",
@@ -7734,6 +12329,17 @@
           "max": 127
         }
       ],
+      "title": "Space Modulator",
+      "type": "Modulation",
+      "keywords": [
+        "flanger",
+        "chorus",
+        "doubler",
+        "pitch shift",
+        "frequency shift",
+        "delay"
+      ],
+      "code": "NFX-MO",
       "key": "murdenihcam/mo.syx",
       "manufacturer": "murdenihcam",
       "fileVersion": "",
@@ -7833,6 +12439,13 @@
           "max": 127
         }
       ],
+      "title": "DR-110 Bass Drum",
+      "type": "Kick",
+      "keywords": [
+        "dr110",
+        "bassdrum"
+      ],
+      "code": "D11-BD",
       "key": "waftlord/D11-BD-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -7944,6 +12557,13 @@
           "max": 127
         }
       ],
+      "title": "DR-110 Hand Clap",
+      "type": "Clap",
+      "keywords": [
+        "dr110",
+        "handclap"
+      ],
+      "code": "D11-CP",
       "key": "waftlord/D11-CP-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -8043,6 +12663,13 @@
           "max": 127
         }
       ],
+      "title": "DR-110 Cymbal",
+      "type": "Cymbal",
+      "keywords": [
+        "dr110",
+        "becken"
+      ],
+      "code": "D11-CY",
       "key": "waftlord/D11-CY-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -8154,6 +12781,13 @@
           "max": 127
         }
       ],
+      "title": "DR-110 Hi-Hat",
+      "type": "Hi-hat",
+      "keywords": [
+        "dr110",
+        "hihat"
+      ],
+      "code": "D11-HH",
       "key": "waftlord/D11-HH-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -8253,6 +12887,12 @@
           "max": 127
         }
       ],
+      "title": "DR-110 Snare Drum",
+      "type": "Snare",
+      "keywords": [
+        "dr110"
+      ],
+      "code": "D11-SD",
       "key": "waftlord/D11-SD-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -8352,6 +12992,13 @@
           "max": 127
         }
       ],
+      "title": "Gamelan Gong Ageng",
+      "type": "Percussion",
+      "keywords": [
+        "digital gamelan",
+        "metal"
+      ],
+      "code": "GM-AG",
       "key": "waftlord/GM-AG-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -8445,6 +13092,13 @@
           "max": 127
         }
       ],
+      "title": "Gamelan Gambang",
+      "type": "Percussion",
+      "keywords": [
+        "digital gamelan",
+        "mallet"
+      ],
+      "code": "GM-GB",
       "key": "waftlord/GM-GB-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -8538,6 +13192,13 @@
           "max": 127
         }
       ],
+      "title": "Gamelan Kendang",
+      "type": "Percussion",
+      "keywords": [
+        "digital gamelan",
+        "drum"
+      ],
+      "code": "GM-KD",
       "key": "waftlord/GM-KD-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -8637,6 +13298,15 @@
           "max": 127
         }
       ],
+      "title": "Gamelan Kettle Gongs",
+      "type": "Percussion",
+      "keywords": [
+        "digital gamelan",
+        "kempul",
+        "kenong",
+        "bonang"
+      ],
+      "code": "GM-KT",
       "key": "waftlord/GM-KT-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -8736,6 +13406,13 @@
           "max": 127
         }
       ],
+      "title": "Gamelan Metal Bars",
+      "type": "Percussion",
+      "keywords": [
+        "digital gamelan",
+        "mallet"
+      ],
+      "code": "GM-MB",
       "key": "waftlord/GM-MB-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -8829,6 +13506,12 @@
           "max": 127
         }
       ],
+      "title": "Rhythm 55 Bass Drum",
+      "type": "Kick",
+      "keywords": [
+        "bassdrum"
+      ],
+      "code": "K55-BD",
       "key": "waftlord/K55-BD-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -8928,6 +13611,12 @@
           "max": 127
         }
       ],
+      "title": "Rhythm 55 Cowbell",
+      "type": "Percussion",
+      "keywords": [
+        "kuhglocke"
+      ],
+      "code": "K55-CB",
       "key": "waftlord/K55-CB-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -9027,6 +13716,12 @@
           "max": 127
         }
       ],
+      "title": "Rhythm 55 Conga",
+      "type": "Percussion",
+      "keywords": [
+        "drum"
+      ],
+      "code": "K55-CG",
       "key": "waftlord/K55-CG-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -9126,6 +13821,12 @@
           "max": 127
         }
       ],
+      "title": "Rhythm 55 Cymbal",
+      "type": "Cymbal",
+      "keywords": [
+        "becken"
+      ],
+      "code": "K55-CY",
       "key": "waftlord/K55-CY-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -9219,6 +13920,12 @@
           "max": 127
         }
       ],
+      "title": "Rhythm 55 Hi-Hat",
+      "type": "Hi-hat",
+      "keywords": [
+        "hihat"
+      ],
+      "code": "K55-HH",
       "key": "waftlord/K55-HH-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -9312,6 +14019,12 @@
           "max": 127
         }
       ],
+      "title": "Rhythm 55 Rim Shot",
+      "type": "Percussion",
+      "keywords": [
+        "rimshot"
+      ],
+      "code": "K55-RS",
       "key": "waftlord/K55-RS-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -9411,6 +14124,12 @@
           "max": 127
         }
       ],
+      "title": "Rhythm 55 Snare Drum",
+      "type": "Snare",
+      "keywords": [
+        "drum"
+      ],
+      "code": "K55-SD",
       "key": "waftlord/K55-SD-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -9510,6 +14229,12 @@
           "max": 127
         }
       ],
+      "title": "Rhythm 55 Tom",
+      "type": "Tom",
+      "keywords": [
+        "drum"
+      ],
+      "code": "K55-TM",
       "key": "waftlord/K55-TM-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -9621,6 +14346,13 @@
           "max": 127
         }
       ],
+      "title": "LXF Core FM Drum",
+      "type": "Percussion",
+      "keywords": [
+        "fm",
+        "pitch sweep"
+      ],
+      "code": "LXF-DR",
       "key": "waftlord/LXF-DR-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -9732,6 +14464,12 @@
           "max": 127
         }
       ],
+      "title": "LXF Core Metal",
+      "type": "Percussion",
+      "keywords": [
+        "metallic"
+      ],
+      "code": "LXF-MT",
       "key": "waftlord/LXF-MT-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -9843,6 +14581,12 @@
           "max": 127
         }
       ],
+      "title": "LXF Core Snare",
+      "type": "Snare",
+      "keywords": [
+        "drum"
+      ],
+      "code": "LXF-SN",
       "key": "waftlord/LXF-SN-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -9954,6 +14698,13 @@
           "max": 127
         }
       ],
+      "title": "Mini Pops 7 Bass Drum",
+      "type": "Kick",
+      "keywords": [
+        "bassdrum",
+        "minipops"
+      ],
+      "code": "MP7-BD",
       "key": "waftlord/MP7-BD-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -10065,6 +14816,13 @@
           "max": 127
         }
       ],
+      "title": "Mini Pops 7 Cowbell",
+      "type": "Percussion",
+      "keywords": [
+        "kuhglocke",
+        "minipops"
+      ],
+      "code": "MP7-CB",
       "key": "waftlord/MP7-CB-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -10176,6 +14934,13 @@
           "max": 127
         }
       ],
+      "title": "Mini Pops 7 Claves",
+      "type": "Percussion",
+      "keywords": [
+        "sticks",
+        "minipops"
+      ],
+      "code": "MP7-CL",
       "key": "waftlord/MP7-CL-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -10287,6 +15052,13 @@
           "max": 127
         }
       ],
+      "title": "Mini Pops 7 Güiro",
+      "type": "Percussion",
+      "keywords": [
+        "scrape",
+        "minipops"
+      ],
+      "code": "MP7-GU",
       "key": "waftlord/MP7-GU-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -10398,6 +15170,15 @@
           "max": 127
         }
       ],
+      "title": "Mini Pops 7 Metals",
+      "type": "Percussion",
+      "keywords": [
+        "hi-hat",
+        "cymbal",
+        "tambourine",
+        "minipops"
+      ],
+      "code": "MP7-NZ",
       "key": "waftlord/MP7-NZ-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -10509,6 +15290,13 @@
           "max": 127
         }
       ],
+      "title": "Mini Pops 7 Percussion",
+      "type": "Percussion",
+      "keywords": [
+        "conga",
+        "minipops"
+      ],
+      "code": "MP7-PC",
       "key": "waftlord/MP7-PC-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -10620,6 +15408,13 @@
           "max": 127
         }
       ],
+      "title": "Mini Pops 7 Quijada",
+      "type": "Percussion",
+      "keywords": [
+        "jawbone",
+        "minipops"
+      ],
+      "code": "MP7-QU",
       "key": "waftlord/MP7-QU-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -10731,6 +15526,13 @@
           "max": 127
         }
       ],
+      "title": "Mini Pops 7 Rim Shot",
+      "type": "Percussion",
+      "keywords": [
+        "rimshot",
+        "minipops"
+      ],
+      "code": "MP7-RS",
       "key": "waftlord/MP7-RS-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -10842,6 +15644,13 @@
           "max": 127
         }
       ],
+      "title": "Mini Pops 7 Snares",
+      "type": "Snare",
+      "keywords": [
+        "drum",
+        "minipops"
+      ],
+      "code": "MP7-SN",
       "key": "waftlord/MP7-SN-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -10953,6 +15762,12 @@
           "max": 127
         }
       ],
+      "title": "Four-Voice Chorus",
+      "type": "Chorus",
+      "keywords": [
+        "modulation"
+      ],
+      "code": "NFX-CM",
       "key": "waftlord/NFX-CM-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -11064,6 +15879,13 @@
           "max": 127
         }
       ],
+      "title": "Frequency Shifter",
+      "type": "Modulation",
+      "keywords": [
+        "frequency shift",
+        "frequenzschieber"
+      ],
+      "code": "NFX-FS",
       "key": "waftlord/NFX-FS-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -11175,6 +15997,16 @@
           "max": 127
         }
       ],
+      "title": "Neighbor Gate & Ducker",
+      "type": "Gate",
+      "keywords": [
+        "neighbour",
+        "ducking",
+        "sidechain",
+        "key",
+        "follow"
+      ],
+      "code": "NFX-GT",
       "key": "waftlord/NFX-GT-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -11286,6 +16118,13 @@
           "max": 127
         }
       ],
+      "title": "Chord Resonator",
+      "type": "Resonator",
+      "keywords": [
+        "harmony",
+        "akkord"
+      ],
+      "code": "NFX-HR",
       "key": "waftlord/NFX-HR-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -11397,6 +16236,13 @@
           "max": 127
         }
       ],
+      "title": "Pitch RAM Delay",
+      "type": "Delay",
+      "keywords": [
+        "freeze",
+        "echo"
+      ],
+      "code": "NFX-PC",
       "key": "waftlord/NFX-PC-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -11508,6 +16354,15 @@
           "max": 127
         }
       ],
+      "title": "Ruin Sidechain Wavefolder",
+      "type": "Distortion",
+      "keywords": [
+        "drive",
+        "wavefolding",
+        "tone shaping",
+        "verzerrung"
+      ],
+      "code": "NFX-RU",
       "key": "waftlord/NFX-RU-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -11613,6 +16468,14 @@
           "max": 127
         }
       ],
+      "title": "Zing Ring Modulator",
+      "type": "Modulation",
+      "keywords": [
+        "amplitude",
+        "ring modulation",
+        "carrier"
+      ],
+      "code": "NFX-ZG",
       "key": "waftlord/NFX-ZG-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -11706,6 +16569,13 @@
           "max": 127
         }
       ],
+      "title": "SNES Percussion Pack",
+      "type": "Percussion",
+      "keywords": [
+        "retro",
+        "game"
+      ],
+      "code": "SNS-PC",
       "key": "waftlord/SNS-PC-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -11793,6 +16663,14 @@
           "max": 127
         }
       ],
+      "title": "World & Kart Instrument Pack",
+      "type": "Synth",
+      "keywords": [
+        "snes",
+        "retro",
+        "game"
+      ],
+      "code": "SNS-PK",
       "key": "waftlord/SNS-PK-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -11892,6 +16770,13 @@
           "max": 127
         }
       ],
+      "title": "Acid Twin Saw Synth",
+      "type": "Synth",
+      "keywords": [
+        "dual saw",
+        "cross modulation"
+      ],
+      "code": "SYN-AT",
       "key": "waftlord/SYN-AT-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -12003,6 +16888,13 @@
           "max": 127
         }
       ],
+      "title": "Bowed Matter Resonator",
+      "type": "Resonator",
+      "keywords": [
+        "bow noise",
+        "resonance"
+      ],
+      "code": "SYN-BM",
       "key": "waftlord/SYN-BM-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -12114,6 +17006,13 @@
           "max": 127
         }
       ],
+      "title": "CS01 Synth Voice",
+      "type": "Synth",
+      "keywords": [
+        "cs-01",
+        "oscillator"
+      ],
+      "code": "SYN-C1",
       "key": "waftlord/SYN-C1-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -12225,6 +17124,14 @@
           "max": 127
         }
       ],
+      "title": "Cell Melody Sequencer",
+      "type": "Sequencer",
+      "keywords": [
+        "melodic",
+        "mutation",
+        "motif"
+      ],
+      "code": "SYN-CL",
       "key": "waftlord/SYN-CL-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -12324,6 +17231,13 @@
           "max": 127
         }
       ],
+      "title": "CZ Phase Distortion Synth",
+      "type": "Synth",
+      "keywords": [
+        "phase distortion",
+        "dcw"
+      ],
+      "code": "SYN-CZ",
       "key": "waftlord/SYN-CZ-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -12435,6 +17349,13 @@
           "max": 127
         }
       ],
+      "title": "Dream Reed Chords",
+      "type": "Synth",
+      "keywords": [
+        "breath",
+        "voicing"
+      ],
+      "code": "SYN-DR",
       "key": "waftlord/SYN-DR-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -12546,6 +17467,13 @@
           "max": 127
         }
       ],
+      "title": "Feral FM Synth",
+      "type": "Synth",
+      "keywords": [
+        "feedback",
+        "sub oscillator"
+      ],
+      "code": "SYN-FR",
       "key": "waftlord/SYN-FR-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -12645,6 +17573,13 @@
           "max": 127
         }
       ],
+      "title": "Hoover PWM Synth",
+      "type": "Synth",
+      "keywords": [
+        "pulse width",
+        "saw"
+      ],
+      "code": "SYN-HV",
       "key": "waftlord/SYN-HV-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -12756,6 +17691,13 @@
           "max": 127
         }
       ],
+      "title": "Knot FM Synth",
+      "type": "Synth",
+      "keywords": [
+        "feedback",
+        "modulation"
+      ],
+      "code": "SYN-KN",
       "key": "waftlord/SYN-KN-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -12867,6 +17809,15 @@
           "max": 127
         }
       ],
+      "title": "Vocal Formant Synth",
+      "type": "Synth",
+      "keywords": [
+        "vowel",
+        "voice",
+        "formants",
+        "stimme"
+      ],
+      "code": "SYN-MO",
       "key": "waftlord/SYN-MO-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -12966,6 +17917,15 @@
           "max": 127
         }
       ],
+      "title": "Monotron Synth",
+      "type": "Synth",
+      "keywords": [
+        "mono",
+        "oscillator",
+        "lfo",
+        "filter"
+      ],
+      "code": "SYN-MT",
       "key": "waftlord/SYN-MT-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -13077,6 +18037,15 @@
           "max": 127
         }
       ],
+      "title": "MonoWave Morph Synth",
+      "type": "Synth",
+      "keywords": [
+        "morph",
+        "waveform",
+        "phase distortion",
+        "sync"
+      ],
+      "code": "SYN-MW",
       "key": "waftlord/SYN-MW-v1.1.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.1",
@@ -13182,6 +18151,13 @@
           "max": 127
         }
       ],
+      "title": "Polivoks Synth",
+      "type": "Synth",
+      "keywords": [
+        "resonant low pass",
+        "filter"
+      ],
+      "code": "SYN-PX",
       "key": "waftlord/SYN-PX-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -13293,6 +18269,14 @@
           "max": 127
         }
       ],
+      "title": "Ruler Loop Percussion",
+      "type": "Percussion",
+      "keywords": [
+        "impact",
+        "rolling",
+        "repeat"
+      ],
+      "code": "SYN-RL",
       "key": "waftlord/SYN-RL-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -13404,6 +18388,14 @@
           "max": 127
         }
       ],
+      "title": "SID Arpeggiator",
+      "type": "Sequencer",
+      "keywords": [
+        "arp",
+        "pulse",
+        "chiptune"
+      ],
+      "code": "SYN-SI",
       "key": "waftlord/SYN-SI-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -13515,6 +18507,14 @@
           "max": 127
         }
       ],
+      "title": "Spore Grain Synth",
+      "type": "Granular",
+      "keywords": [
+        "grain",
+        "formant",
+        "chirp"
+      ],
+      "code": "SYN-SP",
       "key": "waftlord/SYN-SP-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",
@@ -13626,6 +18626,14 @@
           "max": 127
         }
       ],
+      "title": "West Coast FM Synth",
+      "type": "Synth",
+      "keywords": [
+        "wavefolding",
+        "low pass gate",
+        "lpg"
+      ],
+      "code": "SYN-WC",
       "key": "waftlord/SYN-WC-v1.0.syx",
       "manufacturer": "waftlord",
       "fileVersion": "1.0",

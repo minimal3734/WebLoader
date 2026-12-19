@@ -66,8 +66,8 @@
   },
   "browser_reference_fixture": {
     "path": "tests/fixtures/catalog-reference.json",
-    "sha256": "e0d46c2bca584db8dcd41258cb4042c5b8a07c941ffd38ebc494ddf298a57869",
-    "source": "Independent mdlab.protocol Python parser output: previous 130 packages plus unchanged RVB-MR r0001; hashes/content IDs/program words for all 131 packages"
+    "sha256": "843ba0eb5603774dae7da722d9b6c4daa7ce452a55ff417416714a7f7a0116ff",
+    "source": "Python mdlab.protocol reference hashes, content IDs and word counts for 165 machines"
   },
   "github_pages": {
     "node": "26.12.1",
@@ -202,5 +202,53 @@
       "sha256": "dd5bb9df09d4940e15f37b63ffb49a1df6a6a8e5461a4485d2811df1d22085dd"
     },
     "reproduce": "python scripts/import_minimal_rvb_mr.py <Machinedrum-Development-directory>"
+  },
+  "minimal_mdlab": {
+    "scope": "MDLab development snapshot. Earlier minimal entries in this lock are historical.",
+    "source": "MDLab/machines/<code>/revisions/<revision>/build/machine.syx",
+    "machine_count": 39,
+    "source_pins": {
+      "path": "scripts/data/minimal-revisions.json",
+      "sha256": "6e88692063739aa03b659249d20e858d88c1615e1c7ae1d34d674774724dd5b3"
+    },
+    "metadata": {
+      "path": "machines/minimal/library.json",
+      "sha256": "5b32392b172c8db8fb3e10da956900c520663bbe1d64235441facd706f423db0"
+    },
+    "guides": {
+      "path": "scripts/data/minimal-guides.json",
+      "sha256": "45640246bd2474a8f8865cb875a3ecd53ce3d210494b32954172c0f24fe36c02"
+    },
+    "license": {
+      "path": "machines/minimal/RVB-05.LICENSE.txt",
+      "sha256": "b699aa3205e60363ef1826507edea582e428039134dc2ed1311a3dd4b8399b97"
+    },
+    "generators": [
+      "scripts/import_mdlab.py",
+      "scripts/render_minimal.mjs"
+    ],
+    "card_tools": {
+      "playwright": "1.62.1",
+      "chrome": "159.0.8154.113",
+      "fonts": "Windows Arial and Consolas"
+    }
+  },
+  "wtb_wavetables": {
+    "scope": "WTB-03/04 samples, single-table exports and unchanged source packs",
+    "source": "MDLab/machines/wtb-03/Wavetables",
+    "source_pins": {
+      "path": "wavetables/index.json",
+      "sha256": "16665da91b0f963a679786199c436f97ef1ae6a9d9278ccc6f455edbfde49e06"
+    },
+    "importer": "scripts/import_wavetables.py",
+    "reference_code": {
+      "catalog.py": "95d26597a20ac4d20683320ebaccd43c905316edf8c9b62216d598b759ffa88c",
+      "sds_pcm.py": "481c6d9f029cb0de2fdef8d03868f7f87eb10ebb912341d6559efd184d690328",
+      "wtb_pcm.py": "637be3bc4912d0b78aebd3e75180fc939a0404f429bccd9d7e4811665504526c",
+      "wtb3_pack.py": "1a369eec4368a124272000aeb6de993a6e83e2d9eeb1bd58c6e78c3d0d8a2558",
+      "packer/js/sds.js": "c24a43c99c7394dec719a1ee6c3cc19ceb339eddfb6531cdfd53afaecd78e62a",
+      "packer/js/synth.js": "860a47b6cb23d2464fee001df42deaa264a4d72d730ff7bc3b12f1d4ced09ea5",
+      "packer/js/worklet.js": "0eb2f4d868ea063cff11602d756020e03b26273406383db3dfb22826d0925334"
+    }
   }
 }

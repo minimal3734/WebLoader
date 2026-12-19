@@ -1,0 +1,15 @@
+{
+  "RAM-GR": {"title": "RAM Granular Sampler", "type": "Granular", "keywords": ["grain", "sample"]},
+  "RAM-PS": {"title": "RAM Pitch Shifter", "type": "Pitch shifter", "keywords": ["pitch shift", "transpose", "tonhöhe"]},
+  "RAM-ST": {"title": "RAM Time Stretch", "type": "Time stretch", "keywords": ["timestretch", "sample"]},
+  "SMP-G2": {"title": "E12 Granular Sampler", "type": "Granular", "keywords": ["grain", "sample"]},
+  "SMP-GM": {"title": "ROM Granular Sampler", "type": "Granular", "keywords": ["grain", "sample"]},
+  "SMP-GR": {"title": "ROM & E12 Granular Sampler", "type": "Granular", "keywords": ["grain", "sample", "all banks"]},
+  "SMP-S2": {"title": "E12 Time Stretch", "type": "Time stretch", "keywords": ["timestretch", "sample"]},
+  "SMP-SL": {"title": "ROM & E12 Sample Slicer", "type": "Slicer", "keywords": ["slice", "all banks"]},
+  "SMP-SM": {"title": "ROM Sample Slicer", "type": "Slicer", "keywords": ["slice"]},
+  "SMP-SN": {"title": "E12 Sample Slicer", "type": "Slicer", "keywords": ["slice"]},
+  "SMP-SR": {"title": "ROM Time Stretch", "type": "Time stretch", "keywords": ["timestretch", "sample"]},
+  "SMP-ST": {"title": "ROM & E12 Time Stretch", "type": "Time stretch", "keywords": ["timestretch", "sample", "all banks"]},
+  "NFX-MO": {"title": "Space Modulator", "type": "Modulation", "keywords": ["flanger", "chorus", "doubler", "pitch shift", "frequency shift", "delay"]}
+}
