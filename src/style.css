@@ -75,6 +75,10 @@ main { padding: 24px 28px; max-width: 1800px; margin: auto; }
 .eyebrow, .tag { color: var(--muted); font-size: 12px; }
 .description-preview { display: block; width: 100%; padding: 0; overflow: hidden; background: #fff; border-color: var(--line); }
 .description-preview img { display: block; width: 100%; max-height: 320px; object-fit: contain; }
+/* Tall parameter cards open in the scrollable image viewer. Preview the introduction at full width. */
+.description-preview.parameter-guide img {
+  object-fit: cover; object-position: top; mask-image: linear-gradient(black calc(100% - 34px), transparent);
+}
 .description-preview span { display: block; padding: 10px; background: #272727; color: #ededed; font-size: 13px; }
 dl { margin: 16px 0; }
 dl div { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; font-size: 13px; }

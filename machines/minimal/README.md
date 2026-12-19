@@ -2,8 +2,15 @@
 
 This set contains 39 MDS 1.1 User Machines for MDX X.20-C. Choose
 **minimal** under **Author** or search by title, original module, keyword
-or MD code. Open a description for the track order, setup and raw knob
-defaults. The title is for browsing. The MD still shows the short code.
+or MD code. Open a card for setup and a row for each knob. The small
+numbers below the knob name give its raw range. **Start** shows the raw
+default before any display conversion on the Machinedrum.
+
+The bottom of each card lists the cycles declared in that machine’s
+SysEx header per 32 samples for MKII, MKI DRAM and MKI SRAM. When using
+a chain, count the master and each bank separately. Actual processing
+can exceed these declarations, especially with extra voices or effects.
+The library uses descriptive titles. The MD still shows the short code.
 
 ## Using the machines
 

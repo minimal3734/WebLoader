@@ -217,7 +217,7 @@
     },
     "guides": {
       "path": "scripts/data/minimal-guides.json",
-      "sha256": "45640246bd2474a8f8865cb875a3ecd53ce3d210494b32954172c0f24fe36c02"
+      "sha256": "bbd16bf73dcd0a502d2e750863838e33045112d3c602daf9813301aa1efcb4d8"
     },
     "license": {
       "path": "machines/minimal/RVB-05.LICENSE.txt",

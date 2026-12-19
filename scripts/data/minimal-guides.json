@@ -1,158 +1,535 @@
 {
   "DCR-01": {
     "summary": "A short delay on one side widens a mono signal. Sweep TIME from 0 to 22 ms to move from a centered sound to a wide stereo image.",
-    "setup": "Pan the source hard left and the following effect track hard right at equal levels. Trigger the effect once. Use XOVR to keep the bass centered."
+    "setup": "Pan the source hard left and the following effect track hard right at equal levels. Trigger the effect once. Use XOVR to keep the bass centered.",
+    "controls": {
+      "XOVR": "Sets the crossover. Bass below it stays centered. At 0 the effect covers the full spectrum.",
+      "TIME": "Delays one copy by 0–22 ms. A short offset widens the image while keeping attacks close together."
+    }
   },
   "DCR-02": {
     "summary": "A delayed copy is subtracted from the signal on one side. Raise DPTH to deepen the comb filter and widen the sound.",
-    "setup": "Pan the source hard left and the following effect track hard right at equal levels. Trigger the effect once. Use XOVR to keep the bass centered."
+    "setup": "Pan the source hard left and the following effect track hard right at equal levels. Trigger the effect once. Use XOVR to keep the bass centered.",
+    "controls": {
+      "XOVR": "Sets the crossover. Bass below it stays centered. At 0 the effect covers the full spectrum.",
+      "TIME": "Delays one copy by 0–22 ms. A short offset widens the image while keeping attacks close together.",
+      "DPTH": "Sets how much delayed signal is subtracted. Raising it deepens the comb filter’s notches."
+    }
   },
   "DCR-07": {
     "summary": "A sine wave varies the delay time for a moving stereo image. Start with shallow modulation and a slow rate.",
-    "setup": "Pan the source hard left and the following effect track hard right at equal levels. Trigger the effect once. Use XOVR to keep the bass centered."
+    "setup": "Pan the source hard left and the following effect track hard right at equal levels. Trigger the effect once. Use XOVR to keep the bass centered.",
+    "controls": {
+      "XOVR": "Sets the crossover. Bass below it stays centered. At 0 the effect covers the full spectrum.",
+      "TIME": "Sets the center delay from 1 to 19 ms.",
+      "DPTH": "Sets the sweep depth up to 3 ms. At 0 the delay stays fixed.",
+      "RATE": "Sets the speed of the sine sweep from 0.05 to 5 Hz. Turn up DPTH to hear it."
+    }
   },
   "LPG-01": {
     "summary": "Filter cutoff and volume decay together. Use STRK for the attack and TIMB and SHPE to color the sound. DEC at 127 holds the gate open.",
-    "setup": "Place the gate after the source. Set the source LEVEL to 0 and trigger both tracks together."
+    "setup": "Place the gate after the source. Set the source LEVEL to 0 and trigger both tracks together.",
+    "controls": {
+      "CUT": "Sets the filter cutoff at the top of the strike. Higher values let more treble through.",
+      "RES": "Emphasizes frequencies around the cutoff in LP12 and BP6. LP6 ignores this knob.",
+      "DEC": "Sets how long the gate takes to close. At 127 (HOLD) it stays open.",
+      "STRK": "Sets the strength of each trig. A harder strike opens the gate further.",
+      "TIMB": "Drives the input into the shaping circuit. Turn up for a denser, brighter attack.",
+      "SHPE": "Selects soft saturation (0) or wavefolding (1). Use TIMB to hear the difference.",
+      "FILT": "Selects LP6 (0), steeper LP12 (1) or band-pass BP6 (2).",
+      "QAOS": "Feeds resonance back into the cutoff for unstable, ringing textures. 0 turns it off."
+    },
+    "cycleNote": "MKI average with TIMB and QAOS off, used for all three fields. Shaping can increase the load."
   },
   "MIX-01": {
-    "summary": "Mix the four preceding tracks into one signal. MIX1 controls the first track in the group and MIX4 controls the nearest.",
-    "setup": "Put the sources on T1–T4 and the mixer on T5. Adjust the direct track levels to avoid hearing the same signal twice."
+    "summary": "Sums four preceding tracks. Each level runs from silence at 0 to unity at 127. Leave headroom when combining loud sounds.",
+    "setup": "Put the sources on T1–T4 and the mixer on T5. Trigger T5 once. Set the source levels to 0 to hear just the mix.",
+    "controls": {
+      "MIX1": "Level of the track four places back, T1 if the mixer is on T5.",
+      "MIX2": "Level of the track three places back, T2 in this setup.",
+      "MIX3": "Level of the track two places back, T3 in this setup.",
+      "MIX4": "Level of the closest track, T4 in this setup. Lower the inputs if the sum clips."
+    }
   },
   "MIX-02": {
     "summary": "Duck three tracks with one envelope. LEN and FORM shape the dip. Set the amount for each input with DEP1–DEP3.",
-    "setup": "Put the sources on T1–T3 and the mixer on T4. Place trigs on T4 where you want the mix to duck."
+    "setup": "Put sources on T1–T3 with their track levels at 0. Put the mixer on T4 and trig it wherever you want the level to dip.",
+    "controls": {
+      "MIX1": "Input level three tracks back (T1), before the dip set by DEP1.",
+      "MIX2": "Input level two tracks back (T2), before the dip set by DEP2.",
+      "MIX3": "Input level of the closest track (T3), before the dip set by DEP3.",
+      "LEN": "Sets recovery time. 0 disables ducking, 79 gives about 475 ms and 127 about 1.95 s.",
+      "DEP1": "Ducking depth for MIX1. At 0 the signal passes unchanged. At 127 it dips to silence.",
+      "DEP2": "Ducking depth for MIX2. Try 64 for a 6 dB dip or 96 for about 12 dB.",
+      "DEP3": "Ducking depth for MIX3. Lower this to keep the nearest track up front.",
+      "FORM": "Shapes the dip from a sharp snap through a linear recovery at 64 to a long suction effect at 127."
+    }
   },
   "NOI-03": {
     "summary": "Two square oscillators produce radio noise or process an external signal. This test revision adds a noise gate to patches that use the S input.",
-    "setup": "Trigger with PTCH at --F and MODE at 1 for feedback noise. Use --S for the track immediately to the left. Lower the level before switching to ER."
+    "setup": "Trigger with PTCH at --F and MODE at 1 for feedback noise. Use --S for the nearest track to the left. Lower the level before switching to ER.",
+    "controls": {
+      "CARR": "Sets the carrier square wave’s base frequency. The upper end covers a wider frequency span.",
+      "CCV": "Sets carrier modulation depth from C or B. With no CV track, the signal input supplies modulation.",
+      "DEMO": "Tunes the second square wave. Bring it close to CARR to hear slow beating or locking.",
+      "DCV": "Sets how far D or B moves the demodulator frequency. Without a separate CV track it follows the input.",
+      "MODE": "1 compares by XOR, 2 can lock in frequency and 3 uses phase pulses. 4–6 select their louder ER outputs.",
+      "BIAS": "Sets the DC input for –, input gain for S (64 is unity), or the error threshold for F and ER.",
+      "TONE": "Opens the low-pass filter in the control loop. Higher settings let faster changes through.",
+      "PTCH": "Routes the three preceding tracks. 0 is internal, 9 uses the nearest track and 18 feeds back ERROR. C and D select modulation inputs, B feeds both."
+    },
+    "cycleNote": "This gate test retains the cycle declarations from r0006. Actual load depends on the patch."
   },
   "NOI-04": {
     "summary": "Turn a voice or drum phrase into a radio transmission. Use CHAN to choose one of seven radio channels.",
-    "setup": "Place the source on the left and lower its LEVEL. Trigger both tracks. Keep the effect envelope open for about 0.7 seconds after the phrase to hear the closing beep."
+    "setup": "Place the source on the left and lower its LEVEL. Trigger both tracks. Keep the effect envelope open for about 0.7 seconds after the phrase to hear the closing beep.",
+    "controls": {
+      "CHAN": "Chooses a radio profile. Values 0–6 select A13, AST, A16, A17, EVA, A12 and A11.",
+      "DRIV": "Drives the voice into saturation. Higher values flatten peaks and make quiet syllables denser.",
+      "TUNE": "Moves the main speech resonance. At 64 it matches the selected profile.",
+      "BAND": "Narrows the signal for thin radio speech or restores bass and treble above 64.",
+      "NOIS": "Sets the noise level during and after a transmission. 0 also removes noise bursts.",
+      "FADE": "Adds random reception changes. At 0 the link is steady. Dropouts become clearer above 70.",
+      "SQL": "Sets the input level needed to open the squelch. 0 keeps it open, so there is no closing beep.",
+      "BEEP": "Sets the end tone level. At 0 both the tone and the noise that follows it are off."
+    },
+    "cycleNote": "These are the separate cycle counts recorded by the DSP certifier for this revision."
   },
   "NOI-H1": {
     "summary": "A noise clock drives dividers and a filter. Play the voice alone with its default filter settings or add NOI-H2 for six more controls.",
-    "setup": "Place NOI-H2 immediately after NOI-H1. Trigger both once. Set the LEVEL of NOI-H1 to 0 and listen to NOI-H2."
+    "setup": "Place NOI-H2 immediately after NOI-H1. Trigger both once. Set the LEVEL of NOI-H1 to 0 and listen to NOI-H2.",
+    "controls": {
+      "PTCH": "Sets the shared clock speed. Turn up from separate clicks to dense audio-rate noise.",
+      "NMOD": "Lets the mix of D4 through D32 slow the clock. Higher settings hold individual states longer.",
+      "D1": "Level of the direct digital noise before division.",
+      "D2": "Level of the first divider, running at half rate.",
+      "D4": "Level of the quarter-rate signal. It also feeds the clock through NMOD.",
+      "D8": "Adds a slower, eighth-rate pulse to the sound and the clock feedback.",
+      "D16": "Mixes in the divide-by-16 stage. Try it for larger gaps when NMOD is high.",
+      "D32": "Level of the slowest divider. Turn it up for long, irregular groups of clicks."
+    }
   },
   "NOI-H2": {
     "summary": "Adjust the filter of NOI-H1, including frequency, modulation, noise and resonance. This track passes the audio from its left neighbor.",
-    "setup": "Place NOI-H2 immediately after NOI-H1. Trigger both once. Set the LEVEL of NOI-H1 to 0 and listen to NOI-H2."
+    "setup": "Place NOI-H2 immediately after NOI-H1. Trigger both once. Set the LEVEL of NOI-H1 to 0 and listen to NOI-H2.",
+    "controls": {
+      "FREQ": "Tunes the filter and the pitch of its ringing tone.",
+      "FMOD": "Modulates the filter with the square clock. High settings give short upward sweeps.",
+      "AMNT": "Sets the noise level into the filter, independently of clock modulation.",
+      "SHAP": "Moves from rounded waves to flatter, brighter shapes with more harmonics.",
+      "NOIS": "1 feeds noise into the filter. 0 disconnects noise and feedback but keeps the clock running.",
+      "RES": "0 (S) rings briefly. 1 (L) sustains longer and can self-oscillate. Start at low volume."
+    },
+    "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
   },
   "NOI-T1": {
     "summary": "A continuous bed of noise meets three sizes of random particles. Build a vinyl texture without samples. Add NOI-T2 for more control.",
-    "setup": "Put NOI-T2 directly to the right of NOI-T1. Trigger both once and turn up only one of the two outputs."
+    "setup": "Put NOI-T2 directly to the right of NOI-T1. Trigger both once and turn up only one of the two outputs.",
+    "controls": {
+      "COLR": "Colors the continuous noise bed. TINT on NOI-T2 colors the particles separately.",
+      "FREQ": "Tunes the center of the noise band and the resonance heard with RING.",
+      "FOCS": "Narrows the noise from a broad band to a focused tone.",
+      "MIX": "Crossfades from a continuous bed at 0 to individual particles at 127.",
+      "DENS": "Sets how often new particles appear. Turn down for isolated crackles.",
+      "SIZE": "Sets the basic duration of the particles. Increase it to stretch clicks into longer bursts.",
+      "SHAP": "Changes each event from a sharp impulse to a trailing burst of noise.",
+      "MOVE": "Adds slow variation to the texture. Use RATE on NOI-T2 to change the speed."
+    }
   },
   "NOI-T2": {
     "summary": "Shape the color, clustering and movement of the noise generated by NOI-T1. Try CLST for groups of clicks and WAND for slow variation.",
-    "setup": "Put NOI-T2 directly to the right of NOI-T1. Trigger both once and turn up only one of the two outputs."
+    "setup": "Put NOI-T2 directly to the right of NOI-T1. Trigger both once and turn up only one of the two outputs.",
+    "controls": {
+      "TINT": "Colors the individual particles independently of the continuous bed.",
+      "RING": "Blends in ringing at the FREQ set on NOI-T1. 0 leaves the resonance out.",
+      "RARE": "Raises the contrast between particle sizes. Lower settings bring up the smallest clicks and can raise the total level.",
+      "CLST": "Groups events into bursts. Lower it for a more even scatter.",
+      "RATE": "Sets how fast the slow movement evolves. Try it with MOVE raised on NOI-T1.",
+      "WAND": "Adds drift around the center frequency set on NOI-T1.",
+      "SWEL": "Varies the level of the noise bed. Bring MIX below 127 on NOI-T1 to hear it.",
+      "LINK": "Couples the motion of the layers. Below 64 they move in opposition, at 64 independently and above 64 together."
+    },
+    "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
   },
   "OTT-01": {
     "summary": "Three bands of upward and downward compression bring quiet details forward. Set the intensity with DPTH and the upward compression with UP.",
-    "setup": "Place the compressor after the source. Set the source LEVEL to 0 and trigger the compressor once. MIX starts at 0. Turn it to 127 for the full effect."
+    "setup": "Place the compressor after the source. Set the source LEVEL to 0 and trigger the compressor once. MIX starts at 0. Turn it to 127 for the full effect.",
+    "controls": {
+      "DPTH": "Sets how strongly the three bands are compressed. At 0 the level-dependent gain changes stop.",
+      "THR": "Sets the band thresholds. Higher values bring more of the signal into compression.",
+      "UP": "Raises quiet details below each band’s threshold. Turn down to keep background noise in check.",
+      "TIME": "Sets how fast the gain recovers. Higher values give a slower release.",
+      "GAIN": "Sets the final level after the dry and processed signals are mixed. 64 is near unity.",
+      "MIX": "0 gives the direct sound, 127 full compression. A sub-bass filter stays active even at 0."
+    }
   },
   "PSH-01": {
     "summary": "Mix up to three pitched voices with the original signal. The first voice starts an octave up. Turn a pitch control fully left to switch that voice off.",
-    "setup": "Leave UW RAM slot R2 empty for up to four seconds of audio. Put the effect after the source, set the source LEVEL to 0 and trigger the effect once."
+    "setup": "Leave UW RAM slot R2 empty for up to four seconds of audio. Put the effect after the source, set the source LEVEL to 0 and trigger the effect once.",
+    "controls": {
+      "PTC1": "Tunes voice 1 in semitones. 39 is off, 64 gives a delayed unison copy and 76 is one octave up.",
+      "PTC2": "Tunes voice 2 from −24 to +24 semitones. 39 is off. Try 67 for a minor third.",
+      "PTC3": "Tunes voice 3 from −24 to +24 semitones. 39 is off. Try 71 for a fifth.",
+      "LEN": "Sets the shifting window from about 31 ms to 4 s, limited by available memory. Short windows respond faster.",
+      "UNIS": "Detunes voice 1 down and voice 3 up by up to half a semitone. Voice 2 stays centered."
+    },
+    "cycleNote": "MKI average with one shifted voice and UNIS off. Extra voices increase the load."
   },
   "PSH-02": {
     "summary": "Up to three pitch voices follow the input with a variable window length. Only the shifted voices reach this output. No UW RAM is needed.",
-    "setup": "Place the effect after the source and trigger it once. All voices start silent. Set PTC1 to +12 or try +3 and +7 alongside the original."
+    "setup": "Place after the source and trigger once. All voices start silent. Set PTC1 to +12 (raw 76). Keep the source audible for the dry note.",
+    "controls": {
+      "PTC1": "Tunes voice 1 from −24 to +24 semitones. Center (64) is off. Try 76 for an octave up.",
+      "PTC2": "Sets voice 2 from −24 to +24 semitones. 64 is off. Try 67 for a minor third or 68 for a major third.",
+      "PTC3": "Sets voice 3 from −24 to +24 semitones. 64 is off. Set 71 for a fifth above the source."
+    },
+    "cycleNote": "MKI average with one active voice. More voices increase the load."
   },
   "RES-OA": {
     "summary": "Four tuned resonators ring out when struck. Tune the bands separately with FRQ1–FRQ4 or move them together with ALL.",
-    "setup": "Put a sound on the preceding track to excite the resonators. Trigger the resonator track for a short ping."
+    "setup": "Put a sound on the preceding track to excite the resonators. Trigger the resonator track for a short ping.",
+    "controls": {
+      "FRQ1": "Tunes the first resonator in semitones. 0 is C0 and 57 is A4.",
+      "FRQ2": "Tunes the second resonator. Set it seven steps above FRQ1 for a fifth.",
+      "FRQ3": "Tunes the third resonator. Its resonance is shared with band 4.",
+      "FRQ4": "Tunes the fourth resonator independently. Use a one-step offset from FRQ3 for close beating.",
+      "RES1": "Sharpens band 1 and lengthens its ring. Lower it to soften a piercing note.",
+      "RES2": "Sets the resonance of band 2 independently of the first band.",
+      "RES3": "Sets the resonance of bands 3 and 4 together. High values make both ring longer.",
+      "ALL": "Transposes all four bands. 64 is neutral and eight steps equal three semitones. Lock this knob to play chords."
+    }
   },
   "RVB-01": {
     "summary": "A spacious hall for the preceding track. For a parallel return, keep the source audible and turn MIX to 127.",
-    "setup": "Keep UW RAM slot R1 empty. Place the reverb immediately after the source and trigger both tracks."
+    "setup": "Keep UW RAM slot R1 empty. Place the reverb immediately after the source and trigger both tracks.",
+    "controls": {
+      "SIZE": "Scales the internal delay lines. Turn up for a larger space with wider gaps between reflections.",
+      "DECY": "Sets the feedback decay target from about 0.12 to 125 seconds. High settings let successive hits overlap.",
+      "LOW": "Cuts bass on each pass through the reverb. Turn up to clear space for a kick.",
+      "HIGH": "Reduces treble on each pass. Turn up for a darker tail.",
+      "SPIN": "Sets modulation speed from 0 to 2 Hz. Use DPTH to make it audible.",
+      "DPTH": "Moves the delay times by up to ±2 ms. Start low for gentle chorusing.",
+      "PRE": "Delays the start of the hall by up to about 186 ms, leaving the attack clear.",
+      "MIX": "Blends the direct sound at 0 with the reverb alone at 127. Use 127 for a separate return."
+    }
   },
   "RVB-02": {
     "summary": "Two delays feed each other. Their times follow the golden ratio, spreading repeats into an uneven tail.",
-    "setup": "Place the reverb immediately after the source and trigger both tracks. This delay network runs without UW RAM."
+    "setup": "Place the reverb immediately after the source and trigger both tracks. This delay network runs without UW RAM.",
+    "controls": {
+      "SIZE": "Changes both delay times together. The longer line spans 10–50 ms. Larger sizes also lengthen the tail.",
+      "DECY": "Feeds more of each repeat back into the pair. Increase for a more sustained wash.",
+      "TONE": "Tilts the input around 700 Hz. Below 64 is darker, above 64 brighter.",
+      "MIX": "Blends the direct sound at 0 with the reverb alone at 127. Use 127 for a separate return.",
+      "RATE": "Sets the sweep speed from 0.05 to 6 Hz. Raise DPTH first.",
+      "DPTH": "Modulates both delays in the same proportion. At 0 the timing stays fixed."
+    }
   },
   "RVB-03": {
     "summary": "A plate reverb for the preceding track. Set MIX to 127 for a wet return and blend it with the original using the track levels.",
-    "setup": "Leave the UW RAM slot selected by RAM empty. The default is R1. Put the reverb directly after the source and trigger both tracks."
+    "setup": "Leave the UW RAM slot selected by RAM empty. The default is R1. Put the reverb directly after the source and trigger both tracks.",
+    "controls": {
+      "SIZE": "Increases both comb delay lengths and feedback. The strongest change is near the bottom of the range.",
+      "PDLY": "Delays the plate by up to 250 ms. Start low to keep the reflections close to the hit.",
+      "DAMP": "Removes more treble with each repeat, darkening the tail as it fades.",
+      "LCUT": "Removes bass before the plate. At 127 no new signal reaches the plate.",
+      "HCUT": "Removes treble before the plate. At 127 no new signal reaches the plate.",
+      "MIX": "Blends the direct sound at 0 with the reverb alone at 127. Use 127 for a separate return.",
+      "GAIN": "Sets the reverb level independently of the direct sound. 127 gives full return level.",
+      "RAM": "Selects UW recording slot R1, R2, R3 or R4 with values 0–3. Choose an empty slot available on your model."
+    }
   },
   "RVB-04": {
-    "summary": "PDLY separates the first reflections from the dry attack. Increase it to make room for a sharp transient. Too little RAM leaves only the dry signal.",
-    "setup": "Keep UW RAM slot R1 empty. Place the reverb immediately after the source and trigger both tracks."
+    "summary": "A modulated hall. Use a little predelay to keep the attack clear. Insufficient RAM leaves only the dry sound.",
+    "setup": "Keep UW RAM slot R1 empty. Place the reverb immediately after the source and trigger both tracks.",
+    "controls": {
+      "SIZE": "Sets the internal delay lengths. The full change happens in the lower half of the knob.",
+      "DCAY": "Sets how long the hall rings after the input stops.",
+      "LCUT": "Cuts bass in the feedback path. Higher settings clear up low-frequency buildup.",
+      "HCUT": "Cuts treble in the feedback path. Raise it to soften each successive reflection.",
+      "SPIN": "Sets the modulation speed from 0 to 2 Hz.",
+      "MOD": "Sets how far SPIN moves the delays, up to about 2 ms. At 0 the tail stays still.",
+      "MIX": "Blends the direct sound at 0 with the reverb alone at 127. Use 127 for a separate return.",
+      "PDLY": "Separates the hall from the dry attack by up to 250 ms. The low end gives fine timing control."
+    }
   },
   "RVB-05": {
     "summary": "A mono reverb return with filtering in the feedback path. Keep TIME low at first as high settings can cause the tail to grow. Use the source LEVEL for the dry signal.",
-    "setup": "Keep UW RAM slot R1 empty. Place the reverb immediately after the source and trigger both tracks."
+    "setup": "Keep UW RAM slot R1 empty. Place the reverb immediately after the source and trigger both tracks.",
+    "controls": {
+      "SEND": "Sets how much new audio enters the reverb. Lock it to 0 between hits to leave the existing tail ringing.",
+      "TIME": "Feedback reaches unity at 112 and 125% at 127. High RES can make the tail grow even below 112.",
+      "DAMP": "Softens the high frequencies on every pass through the loop.",
+      "DIFF": "Increases the density of reflections. 100 matches the original Rings diffusion setting.",
+      "FILT": "Filters each repeat. Below 64 is low-pass, 64 is bypass and above 64 is high-pass.",
+      "RES": "Emphasizes frequencies near the FILT cutoff. It has no effect with FILT at 64.",
+      "PDLY": "Delays the reverb input by up to 250 ms. Low settings give smaller timing changes.",
+      "LCUT": "Removes bass before the reverb. 0 bypasses the high-pass filter, then 1–127 spans about 20 Hz to 2 kHz."
+    }
   },
   "RVB-06": {
-    "summary": "Shape the room size and high frequency damping of a Freeverb tail. Use FRZE to hold the sound after the input stops.",
-    "setup": "Keep UW RAM slot R1 empty. Place the reverb immediately after the source and trigger both tracks."
+    "summary": "A Freeverb return with adjustable tail length, high-frequency damping and a freeze switch. Try short sends into a long tail.",
+    "setup": "Keep UW RAM slot R1 empty. Place the reverb immediately after the source and trigger both tracks.",
+    "controls": {
+      "SEND": "Sets how much new audio enters the reverb. Lock it to 0 between hits to leave the existing tail ringing.",
+      "ROOM": "Sets feedback and tail length. Higher values let the same room ring for longer.",
+      "DAMP": "Increases treble loss on each pass. Lower values keep the tail bright.",
+      "FRZE": "1 holds the tail, closes the input and suspends damping. Return to 0 to let the sound decay.",
+      "PDLY": "Delays the reverb up to 250 ms if R1 has room. The control stops changing at the available limit.",
+      "LCUT": "Filters bass before the reverb. 0 is off, 64 is about 250 Hz and 127 about 1 kHz.",
+      "DIFF": "Blends the reflections into a denser tail. 127 gives the original Freeverb setting.",
+      "MIX": "Blends the direct sound at 0 with the reverb alone at 127. Use 127 for a separate return."
+    }
   },
   "RVB-07": {
     "summary": "Four delay lines feed back into one another to create a dense mono tail. The output is fully wet. Blend in the original with the source LEVEL.",
-    "setup": "Keep UW RAM slot R1 empty. Place the reverb immediately after the source and trigger both tracks."
+    "setup": "Keep UW RAM slot R1 empty. Place the reverb immediately after the source and trigger both tracks.",
+    "controls": {
+      "PDLY": "Delays the reverb onset by up to 250 ms. The default 36 gives about 20 ms.",
+      "SIZE": "Scales the delay lengths from a quarter to four times their original size. 64 is the original scale.",
+      "TIME": "Sets the target decay time from 0.1 to 30 seconds. At 60 the target is about 1.5 seconds.",
+      "DENS": "Mixes the four feedback lines. At 0 they repeat separately. Turn up for a denser tail.",
+      "LOW": "Sets bass decay relative to TIME. Below 64 the lows die sooner, above 64 they linger.",
+      "HIGH": "Sets treble decay relative to TIME. Turn down from 64 to darken the tail over time.",
+      "MOD": "Makes two delay lines drift at 0.25 Hz. Depth ranges from 0 to ±3 ms.",
+      "DIFF": "Softens the attack before it enters the four lines. 0 bypasses both input diffusers."
+    }
   },
   "RVB-08": {
     "summary": "Choose one of four characters with CHAR. DRFT adds movement, HAZE adds grains and shimmer, and HOLD sustains the tail.",
-    "setup": "Keep UW RAM slot R1 empty. Place the reverb immediately after the source and trigger both tracks."
+    "setup": "Keep UW RAM slot R1 empty. Place the reverb immediately after the source and trigger both tracks.",
+    "controls": {
+      "PRE": "Sets the gap before the reverb, up to about 185 ms.",
+      "DECY": "Sets how long the tail lasts. The selected character also changes the decay range.",
+      "TONE": "At 64 the input is neutral. Turn left for a dynamic low-pass gate or right to remove bass. At 0 the input closes.",
+      "DRFT": "Adds wow and flutter to the direct sound. Reverb modulation reaches full depth at 32.",
+      "CHAR": "Chooses SUNS, NGHT, DSRT or OCEN (0–3). Each changes the space, drift, grain texture and shimmer.",
+      "HAZE": "Blends grains into the direct side of MIX. 0 is off and 4 replaces that side with grains.",
+      "HOLD": "0 releases. 1 freezes the tail, 2 sustains with input, 3 freezes grains. 4 and 5 add grain freeze to 1 and 2.",
+      "MIX": "Moves from the direct or HAZE sound at 0 to reverb alone at 127."
+    },
+    "cycleNote": "MKI average with HAZE and HOLD off. Enabling them can increase the load."
   },
   "RVB-M1": {
     "summary": "Left side of the stereo Large Dark program. Use DEC to set the tail length and SIZE for the room scale. Set MIX to 127 with the dry source audible.",
-    "setup": "Keep UW R1 empty. Place the source, RVB-M1 and RVB-M2 on consecutive tracks. Pan M1 hard left and M2 hard right at equal levels. Trigger both effects once before the source."
+    "setup": "Keep UW R1 empty. Place the source, RVB-M1 and RVB-M2 on consecutive tracks. Pan M1 hard left and M2 hard right at equal levels. Trigger both effects once before the source.",
+    "controls": {
+      "MIX": "Blends dry sound and reverb. Use 127 for a parallel return. The reverb still runs at 0.",
+      "TONE": "Colors the entire tail, even as it rings. Below 64 is darker, above 64 brighter.",
+      "PRED": "Delays the reverb onset. At SR 0 each step is about 1 ms. Lower clock rates stretch this delay.",
+      "HPF": "Removes bass before the reverb. 0 bypasses it. At SR 0 the range is about 20 Hz to 2 kHz.",
+      "DEC": "Sets feedback. 0 plays one pass and 96 recalls P41’s nominal four-second decay.",
+      "DAMP": "Reduces the treble on every trip around the loop. 0 preserves the original response.",
+      "DIFF": "Densifies the early reflections. 0 bypasses the six early diffusers and 127 uses all six.",
+      "SIZE": "Scales the room from 25% to the original size at 127. The PRED time stays independent."
+    },
+    "cycleNote": "M1 only, based on the MKI average at SR 127. At the default SR 0 the pair can use nearly twice its combined declaration."
   },
   "RVB-M2": {
-    "summary": "Right side of the stereo pair. WDTH sets the stereo width. Raise FRZ to 64 or above to freeze the tail. Lower it to let the sound decay again.",
-    "setup": "Keep UW R1 empty. Place the source, RVB-M1 and RVB-M2 on consecutive tracks. Pan M1 hard left and M2 hard right at equal levels. Trigger both effects once before the source."
+    "summary": "Right side of the stereo pair. These controls affect the shared reverb. Adjust width, processing precision, clock rate and freeze here.",
+    "setup": "Keep UW R1 empty. Place the source, RVB-M1 and RVB-M2 on consecutive tracks. Pan M1 hard left and M2 hard right at equal levels. Trigger both effects once before the source.",
+    "controls": {
+      "WDTH": "Sets the width of the wet signal. 0 is mono, 64 is half width and 127 restores the original stereo field.",
+      "BITS": "Sets processing precision in 13 steps. 0 gives 24 bits, 64 gives 16 and 127 gives a grainier 12 bits.",
+      "RATE": "Sets modulation speed from 0.062 to 3.02 Hz. Raise DPTH to hear it.",
+      "DPTH": "Moves two late reflections out of phase. 0 is off. Try 48 with RATE at 32 for gentle drift.",
+      "SR": "Sets the reverb clock. 0–42 is full speed, 43–85 half and 86–127 quarter. Each halving doubles delay times and drops the tail an octave.",
+      "FRZ": "At 64 or above the late tail freezes and the reverb input closes. Below 64 it decays normally."
+    },
+    "cycleNote": "M2 only, based on the MKI average at SR 127. At SR 0 allow extra DSP headroom for M1."
   },
   "RVB-X1": {
     "summary": "Route the source through reverb, filtering, tape delay and granular processing. This master handles the audio. Blend the results with DRY and WET.",
-    "setup": "On an MKI UW, leave R1 and R2 empty. Put the source on T1, RVB-X1 on T2 and RVB-X2 through RVB-X6 in order on T3–T7."
+    "setup": "MKI UW only. Leave R1 and R2 empty. Put the source on T1, RVB-X1 on T2 and RVB-X2 through RVB-X6 in order on T3–T7.",
+    "controls": {
+      "INPT": "Sets the amount of source audio entering the effects. Close it to let existing echoes play out.",
+      "DRIV": "Adds soft saturation before the reverb. At 0 the input stays clean.",
+      "ROUT": "Routes reverb (R), filter (F) and delay (D). Each 16 steps selects R, F>R, R>F, R+F, D>R, DF>R, FD>R or R+D.",
+      "FBLV": "Returns the combined sends to the chain. Start low. Around 100 the feedback can grow on its own.",
+      "FBIN": "Chooses where feedback returns. Each 32 steps selects the input, reverb, filter or output.",
+      "SAT": "Colors and limits the feedback. Turn up for a rougher, more saturated loop.",
+      "DRY": "Sets the direct signal level. Use 0 for a separate effects return.",
+      "WET": "Sets the processed output independently of DRY. Lower it before increasing feedback."
+    },
+    "cycleNote": "Master only. The MKI average uses ROUT R with feedback, delay and grains off. Enabling them costs more."
   },
   "RVB-X2": {
     "summary": "Choose the reverb algorithm and shape its decay and modulation. These controls affect the core of RVB-X1.",
-    "setup": "On an MKI UW, leave R1 and R2 empty. Put the source on T1, RVB-X1 on T2 and RVB-X2 through RVB-X6 in order on T3–T7."
+    "setup": "MKI UW only. Leave R1 and R2 empty. Put the source on T1, RVB-X1 on T2 and RVB-X2 through RVB-X6 in order on T3–T7.",
+    "controls": {
+      "ALGO": "Changes the space every 16 steps. Choose PLAT, HALL, CLOU, SPAC, METL, CHRD, GRAN or DARK.",
+      "SIZE": "Scales the internal delay lengths. Turn slowly for a room change or quickly for a pitch glide.",
+      "DECY": "Sets the decay target from about 0.2 to 60 seconds, depending on ALGO. 127 selects infinite feedback.",
+      "TONE": "Darkens the repeats below 64 or removes bass above 64. At 64 the algorithm keeps its own color.",
+      "DIFF": "Smears separate reflections into a dense wash. Turn down to hear distinct echoes.",
+      "MDEP": "Sets modulation depth inside the reverb. Turn up for a more pronounced pitch shimmer.",
+      "MRAT": "Sets the speed of the motion. At 100 and above it moves in random steps. GRAN always uses random motion.",
+      "RSND": "Sends the reverb output into the feedback path. Raise FBLV on X1 to hear the return."
+    },
+    "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
   },
   "RVB-X3": {
     "summary": "Shape the space around the reverb. Adjust predelay and early reflections or hold the tail.",
-    "setup": "On an MKI UW, leave R1 and R2 empty. Put the source on T1, RVB-X1 on T2 and RVB-X2 through RVB-X6 in order on T3–T7."
+    "setup": "MKI UW only. Leave R1 and R2 empty. Put the source on T1, RVB-X1 on T2 and RVB-X2 through RVB-X6 in order on T3–T7.",
+    "controls": {
+      "PRE": "Delays the first wash of reverb. Up to about 740 ms is available with a full-size R1 buffer.",
+      "PRFB": "Feeds the predelay back into itself. Each repeat starts another tail at intervals set by PRE.",
+      "ERLY": "Adds early reflections. Below 64 they lead the main onset, above 64 they follow it. 64 is off.",
+      "TUNE": "At 0 the delay lengths are free. Values 1–127 tune them to a MIDI note. In CHRD this sets the root.",
+      "SWEL": "Below 64 the tail plays in reverse windows. Above 64 it swells behind the input. 64 is off.",
+      "RINS": "Inserts a module in the reverb loop. At 0, 16, 32, 48 and 64 select OFF, FILT, GRAN, DLY and BUS.",
+      "RINL": "Blends the insert return into the loop. 0 bypasses the selected insert.",
+      "HOLD": "0 releases. 16 freezes, 32 sustains with input and 48 adds gain. 64 freezes grains. 80 and 96 add grain freeze to 16 and 32."
+    },
+    "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
   },
   "RVB-X4": {
-    "summary": "Shape the filter, drive and sends of RVB-X1. Increase the drive gradually to hear the transition into saturation.",
-    "setup": "On an MKI UW, leave R1 and R2 empty. Put the source on T1, RVB-X1 on T2 and RVB-X2 through RVB-X6 in order on T3–T7."
+    "summary": "Shape the path through the reverb. Select F>R or R>F on X1 and turn up FMIX here to hear the filter.",
+    "setup": "MKI UW only. Leave R1 and R2 empty. Put the source on T1, RVB-X1 on T2 and RVB-X2 through RVB-X6 in order on T3–T7.",
+    "controls": {
+      "FCUT": "Sets the cutoff or comb pitch from about 20 Hz to 18 kHz. Raise FMIX in a filter route to hear it.",
+      "FRES": "Emphasizes frequencies near the cutoff. High settings can sustain a tone without further input.",
+      "FTYP": "Selects LP12, LP24, band-pass, high-pass, notch, peak, positive comb or negative comb in steps of 16.",
+      "FDRV": "Drives the signal into saturation before filtering. Start low with high resonance.",
+      "FENV": "Controls cutoff from the input level. Loud hits close it below 64 and open it above 64. 64 is off.",
+      "FMOD": "Adds random cutoff drift. Higher values produce wider, more abrupt changes.",
+      "FMIX": "Sets the amount of filtering. Try F>R on X1 to filter the source before the reverb.",
+      "FSND": "Sends the filter output into the feedback path. Raise FBLV on X1 to hear it."
+    },
+    "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
   },
   "RVB-X5": {
-    "summary": "Set tape delay time, feedback, taps and modulation. When RVB-X6 is present the delay shares R2 with the granular processor.",
-    "setup": "On an MKI UW, leave R1 and R2 empty. Put the source on T1, RVB-X1 on T2 and RVB-X2 through RVB-X6 in order on T3–T7."
+    "summary": "Tempo-synced echoes with four playback modes. Turn up DMIX to hear the repeats. X6 shares R2 and shortens the available delay.",
+    "setup": "MKI UW only. Leave R1 and R2 empty. Put the source on T1, RVB-X1 on T2 and RVB-X2 through RVB-X6 in order on T3–T7.",
+    "controls": {
+      "DTIM": "Sets a tempo-synced interval. 8 is an eighth note, 12 a dotted eighth and 16 a quarter, limited by memory.",
+      "DFB": "Feeds echoes back. Above about 108 they can grow. At 120–127 LOOP holds the recorded sound.",
+      "DTAP": "Adds rhythmic taps. Choose OFF, 1/2, 1/3, 2/3, 3/4, TRI, QRT or RND in steps of 16.",
+      "DTON": "Darkens each repeat below 64 or thins it above 64. 64 leaves the tone unchanged.",
+      "DMOD": "Adds slow wow and fast flutter to the repeats. At 0 the delay stays steady.",
+      "DMDE": "Selects gliding TAPE, clean DIGI, 10-bit LOFI or reverse playback in steps of 32.",
+      "DMIX": "0 passes the input, 64 gives both paths at full level and 127 leaves only echoes.",
+      "DSND": "Sends echoes into the feedback path. Use FBLV on X1 to set the return level."
+    },
+    "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
   },
   "RVB-X6": {
-    "summary": "Change grain size, density and pitch. Add jitter, reverse grains or move the read position. This bank activates the granular section of RVB-X1.",
-    "setup": "On an MKI UW, leave R1 and R2 empty. Put the source on T1, RVB-X1 on T2 and RVB-X2 through RVB-X6 in order on T3–T7."
+    "summary": "Slices recent audio into grains. Raise GMIX to hear them. With X6 present, the delay and grain buffers each get half of R2.",
+    "setup": "MKI UW only. Leave R1 and R2 empty. Put the source on T1, RVB-X1 on T2 and RVB-X2 through RVB-X6 in order on T3–T7.",
+    "controls": {
+      "GSIZ": "Sets the length of each grain from 10 to 400 ms. The default 40 gives about 32 ms.",
+      "GDNS": "Sets grain spacing. Around 63 two voices overlap continuously. Higher settings use four voices.",
+      "GPIT": "Shifts by −24, −19, −12, −7, −5, 0, +5, +7, +12, +19 or +24 semitones. 59 gives unison.",
+      "GJIT": "Randomizes the start, pitch and spacing of individual grains.",
+      "GREV": "Sets the share of grains played backwards. 0 plays all forward and 127 all in reverse.",
+      "GPOS": "Moves the read point further into the past. With grain freeze on, it scans the held recording.",
+      "GMIX": "0 passes the input, 64 gives both paths at full level and 127 leaves only grains.",
+      "GSND": "Sends the grains into the feedback path. Use FBLV on X1 to set the return level."
+    },
+    "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
   },
   "RVB-Y1": {
-    "summary": "Resonant filters color each pass through the reverb loop. Use CRSH to roughen the tail. For damping, adjust TONE on RVB-Y3.",
-    "setup": "On an MKI UW, leave R1 empty. Put the source on T1, RVB-Y1 on T2, RVB-Y2 on T3 and RVB-Y3 on T4."
+    "summary": "Resonant filters color each pass through the reverb loop. At DECY above 100 the tail can grow. Start with low WET and use LIM on Y2.",
+    "setup": "MKI UW only. Leave R1 empty. Put the source on T1, RVB-Y1 on T2, RVB-Y2 on T3 and RVB-Y3 on T4.",
+    "controls": {
+      "INPT": "Feeds the reverb before predelay. Turn down for long or resonant tails without changing the dry level.",
+      "ALGO": "Changes the space every 16 steps. Choose PLAT, HALL, CLOU, SPAC, METL, CHRD, GRAN or DARK.",
+      "SIZE": "Scales the internal delay lengths. Turn slowly for a room change or quickly for a pitch glide.",
+      "DECY": "0–99 sets decay time. 100 nearly sustains. From 101 the loop can grow. Start with low WET and use LIM.",
+      "DIFF": "Smears separate reflections into a dense wash. Turn down to hear distinct echoes.",
+      "CRSH": "Reduces bit depth on every pass. From 64 it also reduces the sample rate. 0 is off.",
+      "DRY": "Sets direct level. Use 0 to hear only the loop or when the source track is already audible.",
+      "WET": "Sets reverb level. Reduce it to leave headroom for strong resonances and long tails."
+    },
+    "cycleNote": "Master only. The MKI average uses CRSH off. Resonant filters, spread and crushing can raise the load substantially."
   },
   "RVB-Y2": {
     "summary": "Set the resonant low-pass and high-pass filters in the feedback loop of RVB-Y1. Use LIM to control peaks as resonance builds.",
-    "setup": "On an MKI UW, leave R1 empty. Put the source on T1, RVB-Y1 on T2, RVB-Y2 on T3 and RVB-Y3 on T4."
+    "setup": "MKI UW only. Leave R1 empty. Put the source on T1, RVB-Y1 on T2, RVB-Y2 on T3 and RVB-Y3 on T4.",
+    "controls": {
+      "LPF": "Sets the low-pass cutoff from 40 Hz to 18 kHz. At 127 with LRES and FMOD at 0 the filter is open.",
+      "LRES": "Boosts resonance near LPF. Above about 100 the loop can start ringing by itself.",
+      "HPF": "Sets the high-pass cutoff from 20 Hz to 10 kHz. At 0 with HRES and FMOD at 0 the filter is open.",
+      "HRES": "Boosts resonance near HPF. Start low, especially with long decay or strong LRES.",
+      "LIM": "Reduces loop gain on peaks. At 0 it is off. Raise it to catch a growing tail earlier.",
+      "FSPR": "0–15 uses one filter pair. From 16 each branch gets a pair and higher settings spread the cutoff frequencies.",
+      "FAMT": "Blends filtered feedback into the loop. 0 bypasses the filters, 127 filters the entire return.",
+      "FMOD": "Adds rapid random movement to both cutoff frequencies. Start low for subtle flutter."
+    },
+    "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
   },
   "RVB-Y3": {
     "summary": "Set predelay, early reflections and modulation for RVB-Y1. Use HOLD to sustain the tail.",
-    "setup": "On an MKI UW, leave R1 empty. Put the source on T1, RVB-Y1 on T2, RVB-Y2 on T3 and RVB-Y3 on T4."
+    "setup": "MKI UW only. Leave R1 empty. Put the source on T1, RVB-Y1 on T2, RVB-Y2 on T3 and RVB-Y3 on T4.",
+    "controls": {
+      "PRE": "Delays the first wash of reverb. Up to about 740 ms is available with a full-size R1 buffer.",
+      "PRFB": "Feeds the predelay back into itself. Each repeat starts another tail at intervals set by PRE.",
+      "ERLY": "Adds early reflections. Below 64 they lead the main onset, above 64 they follow it. 64 is off.",
+      "TONE": "Adds damping to each pass. Below 64 it softens treble, above 64 it thins the bass.",
+      "SWEL": "Below 64 the tail plays in reverse windows. Above 64 it swells behind the input. 64 is off.",
+      "MDEP": "Sets the depth of pitch movement in the reverb. The range depends on ALGO.",
+      "MRAT": "Sets modulation speed. At 100 and above the movement becomes random. GRAN uses random motion throughout.",
+      "HOLD": "0–31 follows DECY. 32–63 freezes the tail. 64–95 sustains with input. 96–127 adds gain and can build rapidly."
+    },
+    "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
   },
   "SYN-FM": {
     "summary": "A two-operator FM bass with separate envelopes for brightness and pitch. RATI sets the frequency ratio between the operators.",
-    "setup": "Trigger the bass on its own track. Set the note length with the track amp envelope. Try a short PDEC for a percussive attack."
+    "setup": "Trigger the bass on its own track. Set the note length with the track amp envelope. Try a short PDEC for a percussive attack.",
+    "controls": {
+      "PTCH": "Tunes the bass note that remains after the initial pitch drop.",
+      "RATI": "Sets the modulator frequency relative to the carrier. Try 1 or 2 for harmonic tones and values in between for clang.",
+      "FM": "Sets the peak FM depth at the attack. Turn up for a brighter, more metallic hit.",
+      "FDEC": "Sets how quickly FM falls toward BODY, from about 2 ms to 2 s.",
+      "BODY": "Sets how much FM remains after the attack. At 0 the sound settles toward a sine.",
+      "PENV": "Starts the note up to two octaves high before dropping to PTCH. 0 removes the pitch punch.",
+      "PDEC": "Sets how quickly the pitch falls, from about 1 ms to 1 s. Short settings give a sharper kick.",
+      "FB": "Feeds the modulator back into itself. Increase for a more aggressive, raspy edge."
+    }
   },
   "SYN-OD": {
     "summary": "An additive oscillator builds its tone from partials. Explore the spectrum with one voice before adding more voices or FM.",
-    "setup": "Trigger the oscillator on its own track. Start with FM off. Extra voices and FM increase the DSP load."
+    "setup": "Trigger on its own track. To use FM, put a modulator on the preceding track. Start with FM at 0 and bring it up slowly.",
+    "controls": {
+      "PTCH": "Tunes the fundamental. The other partials follow it.",
+      "PART": "0–63 builds from one partial to 128. Above 63 the upper partials gain level for a brighter spectrum.",
+      "FM": "Adds through-zero FM from the preceding track. 0 ignores that track. Start with a low value.",
+      "DENS": "Sets the density of the comb pattern across the spectrum. 0 turns the comb off.",
+      "WARP": "Bends the comb pattern, packing its teeth closer at high frequencies. Raise DENS first.",
+      "PEAK": "Sharpens the teeth of the comb. Turn up to isolate narrow groups of partials.",
+      "TENS": "64 keeps the spectrum harmonic. Turn right to stretch the partials or left to compress and fold them.",
+      "VOIC": "0 plays one voice. 1–95 detunes three voices. 96–127 selects octave, fifth, fourth, major, minor, sus2, sus4 or diminished."
+    },
+    "cycleNote": "MKI average for one voice with FM off. More voices and FM increase the load."
   },
   "WTB-03": {
     "summary": "Scan the table with POS and transform the sound with 31 warp modes. WARP at 0 turns processing off. UNIS detunes the extra voices.",
-    "setup": "Open Wavetables in WebLoader. Send a single table or a full pack to a UW sample slot. Set WAVE to the value shown for the selected table."
+    "setup": "Open Wavetables in WebLoader and send a table or pack to a UW ROM slot. Set WAVE to the value shown for that entry.",
+    "controls": {
+      "PTC1": "Tunes the main oscillator. The extra voices take their intervals from this pitch.",
+      "WAVE": "Selects a table in UW ROM. 0–7 address ROM1, 8–15 ROM2, and so on. Empty entries are silent.",
+      "POS": "Scans the frames of the selected table. Use slow modulation to hear the timbre change.",
+      "UNIS": "Detunes voice 2 down and voice 3 up. Enable at least one of them to hear the spread.",
+      "PTC2": "Sets voice 2 relative to PTC1 in semitones. 0 is off, 64 is unison and 67 gives a minor third.",
+      "PTC3": "Adds a third voice. 0 is off, 64 is unison and 71 gives a fifth above PTC1.",
+      "WARP": "Chooses one of 31 transformations. 0 is off. PM-N, AM-N, RM-N and FM-N use the preceding track.",
+      "AMT": "Sets the strength of the selected warp. Choose a WARP mode above 0 first."
+    },
+    "cycleNote": "MKI average for one voice with options off. Extra voices and table changes can require more cycles."
   },
   "WTB-04": {
-    "summary": "Play up to four voices. QNTZ starts at 127 with quantization off. Select 0–119 for a key and scale or 120 for chromatic tuning. Use POS to scan the table.",
-    "setup": "Open Wavetables in WebLoader. Send a single table or a full pack to a UW sample slot. Set WAVE to the value shown for the selected table."
+    "summary": "Play up to four voices from the same table. Try chromatic mode with voices 2 and 3 set to +3 and +7 for a minor chord.",
+    "setup": "Open Wavetables in WebLoader and send a table or pack to a UW ROM slot. Set WAVE to the value shown for that entry.",
+    "controls": {
+      "PTC1": "Tunes the main oscillator. The extra voices take their intervals from this pitch.",
+      "WAVE": "Selects a table in UW ROM. 0–7 address ROM1, 8–15 ROM2, and so on. Empty entries are silent.",
+      "POS": "Scans the frames of the selected table. Use slow modulation to hear the timbre change.",
+      "UNIS": "Detunes after quantization. Voice 2 moves down, voice 3 up and voice 4 up by half as much.",
+      "PTC2": "Sets voice 2 relative to PTC1 in semitones. 0 is off, 64 is unison and 67 gives a minor third.",
+      "PTC3": "Adds a third voice. 0 is off, 64 is unison and 71 gives a fifth above PTC1.",
+      "PTC4": "Adds the fourth interval in semitones. 0 is off, 64 is unison and 76 gives an octave up.",
+      "QNTZ": "0–119 selects a key and scale in groups of ten. Try 0 for C major or 1 for C minor. 120 is chromatic and 121–127 is off."
+    },
+    "cycleNote": "MKI average for one voice with options off. Extra voices and table changes can require more cycles."
   }
 }

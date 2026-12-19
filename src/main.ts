@@ -54,7 +54,9 @@ function applyRoute(route: Route, resetScroll: boolean) {
   if (route.image && machine) {
     $<HTMLImageElement>('large-image').src = machine.image;
     $<HTMLImageElement>('large-image').alt = 'Description ' + machineLabel(machine);
-    if (!dialog.open) { $('image-dialog-content').scrollTop = 0; dialog.showModal(); }
+    if (!dialog.open) dialog.showModal();
+    // A hidden dialog has no scroll box. Reset it only after it becomes visible.
+    $('image-dialog-content').scrollTop = 0;
   }
 }
 let chains = new Map<string, Machine[]>();
@@ -196,6 +198,12 @@ function renderDetail() {
   const m = selected;
   const count = chains.get(m.key)?.length;
   $('detail-content').innerHTML = `<div class="detail-heading"><div class="eyebrow">${esc(m.manufacturer)} · ${esc(m.type)}</div><h2>${esc(m.title)}</h2><span class="tag">${esc(m.code)} · ${m.fileVersion ? 'File v' + esc(m.fileVersion) : 'MDS ' + esc(m.mdsVersion)}</span></div><button id="show-image" class="description-preview" aria-label="Open description"><img src="${esc(m.image)}" alt="Description ${esc(machineLabel(m))}" loading="lazy"><span>Open description</span></button><dl><div><dt>Version</dt><dd>${esc(m.version || 'Not specified')}</dd></div><div><dt>Program</dt><dd>${kb(m.programWords * 3)}</dd></div></dl><div class="target-control"><label for="target-slot">${count ? 'Start slot' : 'Target slot'}</label><select id="target-slot">${Array.from({ length: 16 }, (_, i) => `<option value="${i + 1}" ${selectedSlot === i + 1 ? 'selected' : ''}>${slotName(i + 1)}</option>`).join('')}</select><button id="add-job" class="primary" ${working ? 'disabled' : ''}>${count ? 'Queue ' + count + ' machines' : 'Add to queue'}</button></div><button id="send-sysex" ${working ? 'disabled' : ''}>Send SysEx</button><span class="receiver-note">Choose the slot on the Machinedrum</span>`;
+  if (m.manufacturer === 'minimal') {
+    const preview = $('show-image');
+    preview.classList.add('parameter-guide');
+    preview.setAttribute('aria-label', 'Open description, parameters and DSP cycles');
+    preview.querySelector('span')!.textContent = 'Open parameters and DSP cycles';
+  }
   if (m.manufacturer === 'minimal' && ['WTB-03', 'WTB-04'].includes(m.code)) {
     $('show-image').insertAdjacentHTML('beforebegin', '<button id="wave-shortcut">Browse wavetables →</button>');
     $('wave-shortcut').onclick = () => $('view-waves').click();

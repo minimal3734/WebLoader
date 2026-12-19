@@ -27,8 +27,19 @@ try {
       code, info, author: 'minimal', ...entries[code], ...guides[code], version: revision,
       note: certified ? 'DSP certified' : 'Quick · Development build',
     }));
-    if (await page.evaluate(() => [...document.querySelectorAll('article, section div')]
-      .some(el => el.scrollWidth > el.clientWidth))) throw new Error('Overflow in ' + code);
+    const valid = await page.evaluate(({ parameters, cycles }) => {
+      const rows = [...document.querySelectorAll('tbody tr')];
+      const counts = [...document.querySelectorAll('dd')].map(el => Number(el.textContent));
+      return rows.length === parameters.length && rows.every((row, i) =>
+        row.cells[0].firstChild.textContent === parameters[i].name &&
+        row.cells[0].querySelector('small').textContent === parameters[i].min + '–' + parameters[i].max &&
+        Number(row.cells[1].textContent) === parameters[i].default &&
+        row.cells[2].textContent.trim().length > 0) &&
+        counts.join() === [cycles.mkii, cycles.mkiDram, cycles.mkiSram].join() &&
+        [...document.querySelectorAll('article, header, th, td, aside, footer')]
+          .every(el => el.scrollWidth <= el.clientWidth);
+    }, info);
+    if (!valid) throw new Error('Check parameters, cycles and layout for ' + code);
     await page.locator('article').screenshot({ path: fileURLToPath(new URL(code + '.png', library)) });
   }
   console.log(Object.keys(entries).length + ' minimal guides rendered.');

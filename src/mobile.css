@@ -24,6 +24,7 @@
   .detail > .panel-title { display: none; }
   .detail-heading h2 { font-size: 22px; }
   .description-preview img { max-height: 50vh; }
+  .description-preview.parameter-guide img { max-height: min(36dvh, 310px); }
   .target-control { display: none; }
   .mobile-detail-action { position: sticky; bottom: calc(65px + env(safe-area-inset-bottom)); padding-top: 10px; background: #1c1c1c; }
   .mobile-detail-action button { width: 100%; min-height: 48px; }

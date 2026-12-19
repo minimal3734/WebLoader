@@ -1,8 +1,37 @@
 const esc = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 
-export function guideCard({ code, info, author, title, type, summary, setup, version, note }) {
-  const params = info.parameters.map(p =>
-    `<div><b>${esc(p.name)}</b><span>${p.default}</span></div>`).join('');
+function detailedControls(code, info, controls, cycleNote) {
+  const { parameters, cycles } = info;
+  if (!controls || Object.keys(controls).length !== parameters.length ||
+      parameters.some(p => !controls[p.name]?.trim())) {
+    throw new Error('Review parameter descriptions for ' + code);
+  }
+  const rows = parameters.map(p => `
+    <tr>
+      <th scope="row">${esc(p.name)}<small>${p.min}–${p.max}</small></th>
+      <td><b>${p.default}</b></td>
+      <td>${esc(controls[p.name])}</td>
+    </tr>`).join('');
+  const values = [['MKII', cycles.mkii], ['MKI DRAM', cycles.mkiDram], ['MKI SRAM', cycles.mkiSram]];
+  if (values.some(([, n]) => !Number.isSafeInteger(n) || n <= 0)) throw new Error('Invalid cycle counts for ' + code);
+  if (!cycleNote && new Set(values.map(([, n]) => n)).size > 1) throw new Error('Review cycle note for ' + code);
+  const note = cycleNote ?? 'The MKI average is reported in all three fields. Actual load can be higher.';
+  return `
+    <table aria-label="Controls and raw defaults">
+      <thead><tr><th>Knob</th><th>Start</th><th>Function</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+    <aside>
+      <h2>Reported DSP cycles <span>per 32 samples</span></h2>
+      <dl>${values.map(([label, count]) => `<div><dt>${label}</dt><dd>${count}</dd></div>`).join('')}</dl>
+      <p>${esc(note)}</p>
+    </aside>`;
+}
+
+export function guideCard({ code, info, author, title, type, summary, setup, controls, cycleNote, version, note }) {
+  const params = author === 'minimal' ? detailedControls(code, info, controls, cycleNote)
+    : '<h2>Controls · raw defaults</h2><section>' + info.parameters.map(p =>
+      `<div><b>${esc(p.name)}</b><span>${p.default}</span></div>`).join('') + '</section>';
   return `<!doctype html><html lang="en"><meta charset="utf-8">
   <style>
     * { box-sizing: border-box }
@@ -18,12 +47,30 @@ export function guideCard({ code, info, author, title, type, summary, setup, ver
     section div { display: flex; justify-content: space-between; padding: 14px; background: #e4eee8;
       font: 32px Consolas, monospace; font-variant-numeric: tabular-nums }
     footer { border-top: 2px solid #aebfb9; padding-top: 21px; margin-top: 40px; color: #415b55; font-size: 26px }
+    table { border-collapse: collapse; width: 100%; margin-top: 32px; text-align: left; line-height: 1.24 }
+    thead th { color: #006a59; font-size: 24px; text-transform: uppercase; letter-spacing: 1.4px; padding-bottom: 12px }
+    th, td { padding: 14px 0; vertical-align: top }
+    tbody tr { border-top: 2px solid #d6e1dc }
+    tbody th { width: 101px; font: bold 34px/1.17 Consolas, monospace; color: #006a59 }
+    th small { display: block; margin-top: 3px; font-size: 24px; font-weight: normal; color: #47665f }
+    td:nth-child(2) { width: 112px }
+    td b { display: inline-block; font: 30px/1.32 Consolas, monospace; width: 72px;
+      background: #e4eee8; text-align: center; border-radius: 6px }
+    aside { padding: 26px 28px; margin-top: 28px; background: #e4eee8; border-radius: 12px }
+    aside h2 { margin: 0; display: flex; justify-content: space-between; align-items: baseline }
+    aside h2 span { font-size: 26px; font-weight: normal; letter-spacing: 0; text-transform: none }
+    dl { display: grid; grid-template-columns: repeat(3, 1fr); margin: 22px 0; text-align: center }
+    dl div + div { border-left: 2px solid #aebfb9 }
+    dt { color: #34554f; font-size: 26px }
+    dd { margin: 2px 0 0; font: bold 42px/1.1 Consolas, monospace }
+    aside p { font-size: 28px; line-height: 1.26; color: #34554f }
+    aside + footer { border: 0; padding: 0; margin-top: 22px }
   </style><article>
     <header><strong>${esc(code)}</strong><span>${esc(author)} · ${esc(type)}</span></header>
     <h1>${esc(title)}</h1>
     <p>${esc(summary)}</p>
     <h2>Setup</h2><p>${esc(setup)}</p>
-    <h2>Controls · raw defaults</h2><section>${params}</section>
+    ${params}
     <footer><span>MDS ${esc(info.mdsVersion)} · ${esc(version)}</span>
       <span>${esc(note)}</span></footer>
   </article></html>`;

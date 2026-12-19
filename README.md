@@ -212,7 +212,8 @@ It checks for missing or unused entries and rebuilds `catalog.json`, preserving
 package names, content IDs, hashes and image paths.
 
 The 39 machines by **minimal** are an [MDLab development snapshot](machines/minimal/README.md).
-Their cards show track order, memory requirements and revision status.
+Their cards explain each knob alongside its range and default value. Scroll
+to the bottom for the reported DSP cycles for MKII, MKI DRAM and MKI SRAM.
 
 The 55 original X.20-C machines by **jmamma** have generated description
 images. See [image generation](machines/jmamma/README.md) and [credits](CREDITS.md).

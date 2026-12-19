@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { decodeDump } from '../src/protocol.ts';
+import { decodeDump, sha256 } from '../src/protocol.ts';
 import { filterMachines, machineLabel, readEntry, type Machine } from '../src/library.ts';
 
 const root = new URL('../', import.meta.url);
@@ -58,6 +58,25 @@ test('The minimal catalog contains the active MDLab snapshot with its original d
     assert.equal(m.image, 'machines/minimal/' + m.code + '.png');
     const card = await readFile(new URL(m.image, root));
     assert.equal(card.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
+  }
+});
+
+test('All minimal guide controls and DSP declarations match the shipped dumps', async () => {
+  const { minimal_mdlab: pins } = JSON.parse(await readFile(new URL('toolchain.lock.json', root), 'utf8'));
+  const source = await readFile(new URL(pins.guides.path, root));
+  assert.equal(await sha256(source), pins.guides.sha256);
+  const guides = JSON.parse(source.toString());
+  for (const machine of filterMachines(machines, { manufacturer: 'minimal' })) {
+    const { info } = await decodeDump(new Uint8Array(await readFile(new URL(machine.file, root))));
+    const { controls, cycleNote } = guides[machine.code];
+    assert.deepEqual(Object.keys(controls), info.parameters.map(p => p.name), machine.code);
+    for (const p of info.parameters) {
+      assert.ok(controls[p.name].trim(), machine.code + '/' + p.name);
+    }
+    assert.deepEqual(machine.cycles, info.cycles);
+    assert.deepEqual(machine.parameters, info.parameters);
+    assert.ok(Object.values(info.cycles).every(n => Number.isSafeInteger(n) && n > 0));
+    if (new Set(Object.values(info.cycles)).size > 1) assert.ok(cycleNote?.trim(), machine.code);
   }
 });
 
