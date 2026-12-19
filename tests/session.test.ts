@@ -9,9 +9,11 @@ import type { Packet } from '../src/protocol.ts';
 const sample = await decodeDump(new Uint8Array(await readFile(new URL('../machines/dbx/drone-0.5.syx', import.meta.url))));
 const replacement = await decodeDump(new Uint8Array(await readFile(new URL('../machines/dbx/kick2-0.9.slot1.syx', import.meta.url))));
 class Device extends DemoLink {
+  onRead?: (request: Packet) => boolean;
   behavior = ''; sent: Uint8Array[] = []; replies = new Map<string, number>();
   send(raw: Uint8Array) {
     this.sent.push(raw);
+    if (raw[6] === 116 && raw[8] === CMD.REQUEST && this.onRead?.(decodePacket(raw))) return;
     if (this.behavior === 'legacy-timeout' && raw[1] === 126) return;
     if (this.behavior === 'in-use' && raw[6] === 83) { this.emit(demoKit([196, ...Array(15).fill(1)])); return; }
     if (this.behavior === 'read-timeout' && raw[6] === 116 && raw[8] === CMD.REQUEST) return;
@@ -43,7 +45,7 @@ class Device extends DemoLink {
 }
 const setup = async (behavior = '', compatibility = true) => {
   const link = new Device(); link.behavior = behavior;
-  const session = new Session(link, compatibility, { reply: 15, total: 120, read: 50, legacy: 50, hold: 1, gap: 1 });
+  const session = new Session(link, compatibility, { reply: 15, total: 120, read: 100, readBusy: 5, legacy: 50, hold: 1, gap: 1 });
   await session.connect(); return { link, session };
 };
 test('X20 capability NAK15 enables only the scoped conservative limits', async () => {
@@ -55,6 +57,92 @@ test('NAK12 is empty only for the configured X20 profile; timeout stays unknown'
   session.compatibility = false; await assert.rejects(session.readSlot(1), Rejected);
   session.compatibility = true; link.behavior = 'read-timeout'; await assert.rejects(session.readSlot(1), TimeoutError);
 });
+const busyRead = (p: Packet) => packet(CMD.WAIT, p.transaction, p.slot, p.sequence, Uint8Array.of(CMD.REQUEST, 11));
+
+test('Queued installs retry only the busy slot read after each commit', async () => {
+  const { session, link } = await setup();
+  const targets = [await session.readSlot(1), await session.readSlot(2), await session.readSlot(3)];
+  link.sent = [];
+  const busy = new Set<number>();
+  link.onRead = p => {
+    if (link.generation === 1 || busy.has(p.slot)) return false;
+    busy.add(p.slot); link.reply(busyRead(p)); return true;
+  };
+  const commits: number[] = [];
+  for (const target of targets) await session.install(sample.data, target, () => {}, c => commits.push(c.slot));
+  assert.deepEqual(commits, [1, 2, 3]);
+  const reads = link.commands().filter(p => p.command === CMD.REQUEST);
+  assert.deepEqual(reads.map(p => p.slot + 1), [1, 2, 2, 3, 3]);
+  assert.equal(new Set(reads.map(p => p.transaction)).size, reads.length);
+  for (const command of [CMD.HEADER, CMD.END]) {
+    assert.deepEqual(link.commands().filter(p => p.command === command).map(p => p.slot + 1), commits);
+  }
+  assert.equal(link.commands().at(-1)?.command, CMD.END);
+  assert.equal(link.listeners.size, 0);
+});
+
+test('A stale empty reply after Busy cannot authorize overwriting a changed target', async () => {
+  const { session, link } = await setup();
+  const target = await session.readSlot(2);
+  let first: Packet | undefined;
+  link.onRead = p => {
+    if (!first) { first = p; link.reply(busyRead(p)); return true; }
+    link.reply(packet(CMD.NAK, first.transaction, first.slot, 127, Uint8Array.of(CMD.REQUEST, 12, 0, 0)));
+    link.memory.set(2, replacement.data);
+    return false;
+  };
+  await assert.rejects(session.install(sample.data, target, () => {}, () => {}), /Target contents changed/);
+  assert(!link.commands().some(p => p.command === CMD.HEADER));
+});
+
+test('A dump starting during the busy wait cancels the retry, even for slow data', async () => {
+  const { session, link } = await setup();
+  const frames = await encodeDump(sample.data, 1, 1);
+  link.onRead = p => {
+    const reply = (frame: Packet) => link.reply({ ...frame, transaction: p.transaction });
+    link.reply(busyRead(p)); reply(frames[0]); link.reply(busyRead(p));
+    setTimeout(() => frames.slice(1).forEach(reply), 20);
+    return true;
+  };
+  assert.equal((await session.readSlot(1)).info?.sha256, sample.info.sha256);
+  assert.equal(link.commands().filter(p => p.command === CMD.REQUEST).length, 1);
+});
+
+test('Only a matching, intact WAIT/Busy for Dump Request schedules a retry', async () => {
+  const { session, link } = await setup();
+  link.onRead = p => {
+    const w = busyRead(p), damaged = encodePacket(w);
+    damaged[10] ^= 1; link.emit(damaged);
+    link.reply({ ...w, transaction: p.transaction + 1 });
+    link.reply({ ...w, slot: p.slot + 1 });
+    link.reply({ ...w, sequence: 0 });
+    link.reply({ ...w, body: Uint8Array.of(CMD.END, 11) });
+    link.reply({ ...w, body: Uint8Array.of(CMD.REQUEST, 9) });
+    link.reply({ ...w, body: Uint8Array.of(CMD.REQUEST, 11, 0) });
+    return true;
+  };
+  await assert.rejects(session.readSlot(1), TimeoutError);
+  assert.equal(link.commands().filter(p => p.command === CMD.REQUEST).length, 1);
+});
+
+test('Busy retries stop at the retry limit, the original read deadline or cancellation', async () => {
+  for (const mode of ['limit', 'deadline', 'abort']) {
+    const { session, link } = await setup();
+    const controller = new AbortController();
+    session.timing.read = mode === 'deadline' ? 20 : 1000;
+    if (mode !== 'limit') session.timing.readBusy = 100;
+    link.onRead = p => {
+      link.reply(busyRead(p));
+      if (mode === 'abort') setTimeout(() => controller.abort(), 1);
+      return true;
+    };
+    await assert.rejects(session.readSlot(1, controller.signal),
+      mode === 'limit' ? /still busy/ : mode === 'deadline' ? TimeoutError : { name: 'AbortError' });
+    assert.equal(link.commands().filter(p => p.command === CMD.REQUEST).length, mode === 'limit' ? 4 : 1);
+    assert.equal(link.listeners.size, 0);
+  }
+});
+
 test('The scanned queue cannot address high slots directly', async () => {
   const { link, session } = await setup(); await assert.rejects(session.readSlot(17));
   await assert.rejects(session.upload(sample.data, 17, () => {})); assert.equal(link.commands().filter(p => p.command === CMD.HEADER).length, 0);

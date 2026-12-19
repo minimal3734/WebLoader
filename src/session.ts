@@ -49,14 +49,14 @@ const MD = [240, 0, 32, 60, 2, 0];
 const md = (...bytes: number[]) => new Uint8Array([...MD, ...bytes, 247]);
 const starts = (data: Uint8Array, prefix: number[] | Uint8Array) => prefix.every((n, i) => data[i] === n);
 function framed(raw: Uint8Array) { check(raw.length >= 3 && raw[0] === 240 && raw.at(-1) === 247 && raw.slice(1, -1).every(n => n < 128), 'Corrupt SysEx reply.'); }
-export type Timing = { reply: number; total: number; read: number; legacy: number; hold: number; gap: number };
+export type Timing = { reply: number; total: number; read: number; readBusy: number; legacy: number; hold: number; gap: number };
 export class Session {
   link: Link; compatibility: boolean; state?: DeviceState; needsReconnect = false; busy = false;
   trace: { at: string; direction: string; hex: string }[] = [];
   timing: Timing; transaction = 1 + Math.floor(Math.random() * 12000);
   constructor(link: Link, compatibility = true, timing: Partial<Timing> = {}) {
     this.link = link; this.compatibility = compatibility;
-    this.timing = { reply: 2200, total: 120000, read: 30000, legacy: 4000, hold: 60, gap: 140, ...timing };
+    this.timing = { reply: 2200, total: 120000, read: 30000, readBusy: 250, legacy: 4000, hold: 60, gap: 140, ...timing };
   }
   log(direction: string, bytes: Uint8Array) { this.trace.push({ at: new Date().toISOString(), direction, hex: hex(bytes) }); if (this.trace.length > 5000) this.trace.shift(); }
   send(bytes: Uint8Array) { this.log('out', bytes); this.link.send(bytes); }
@@ -120,18 +120,40 @@ export class Session {
   }); }
   async readSlot(slot: number, signal?: AbortSignal): Promise<SlotState & { bytes?: Uint8Array; data?: Uint8Array }> {
     check(slot >= 1 && slot <= Math.min(this.state?.caps.slots ?? 0, 16), 'This slot is not supported in version 0.1.');
-    const id = this.nextId(), box = new Inbox(this.link), deadline = Date.now() + this.timing.read, frames: Uint8Array[] = [];
+    const box = new Inbox(this.link), deadline = Date.now() + this.timing.read, frames: Uint8Array[] = [];
+    const request = () => {
+      aborted(signal);
+      const id = this.nextId();
+      this.send(encodePacket(packet(CMD.REQUEST, id, slot - 1)));
+      return id;
+    };
     try {
-      aborted(signal); this.send(encodePacket(packet(CMD.REQUEST, id, slot - 1)));
+      let id = request(), retryAt = deadline, retries = 0;
       while (true) {
-        const p = await this.nextPacket(box, deadline, signal);
+        let p: Packet;
+        try { p = await this.nextPacket(box, retryAt, signal); }
+        catch (error) {
+          if (!(error instanceof TimeoutError) || retryAt === deadline || Date.now() >= deadline) throw error;
+          check(retries < 3, 'Machinedrum is still busy. Refresh slots and try again.');
+          retries++; retryAt = deadline;
+          id = request(); continue;
+        }
         if (p.transaction !== id || p.slot !== slot - 1) continue;
+        // X.20-C/D can answer the next dump request with WAIT/Busy after a
+        // commit, then stay silent. Allow a late response before issuing a
+        // fresh read. Never restart a dump in progress or extend its deadline.
+        if (!frames.length && p.command === CMD.WAIT && p.sequence === 127 &&
+            p.body.length === 2 && p.body[0] === CMD.REQUEST && p.body[1] === 11) {
+          retryAt = Math.min(retryAt, Date.now() + this.timing.readBusy * 2 ** retries);
+          continue;
+        }
         if ((p.command === CMD.NAK || p.command === CMD.CANCEL) && p.sequence === 127 && p.body[0] === CMD.REQUEST && p.body.length === (p.command === CMD.NAK ? 4 : 2)) {
           const error = new Rejected(p);
           if (this.compatibility && this.state?.revision === 'X20' && p.command === CMD.NAK && error.reason === 12 && error.detail === 0) return { slot, status: 'empty', source: 'NAK 12 / X.20-C rule', checkedAt: new Date().toISOString() };
           throw error;
         }
         if (![CMD.HEADER, CMD.DATA, CMD.END].includes(p.command as 1)) continue;
+        retryAt = deadline;
         frames.push(encodePacket(p)); check(frames.length <= 129, 'MDS dump exceeds the maximum size.');
         if (p.command !== CMD.END) continue;
         const bytes = concat(...frames), dump = await decodeDump(bytes);
