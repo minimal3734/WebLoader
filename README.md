@@ -45,6 +45,10 @@ contents and prevents replacing a machine used by the current kit. Enhanced
 GUI must be available; the loader sends four NO key presses to leave an open
 MACHINE MGR. Retargeting preserves the MDS payload bytes.
 
+The queue clears automatically once the device confirms every machine.
+Completed transfers remain in the session log. If a transfer fails or you
+cancel, the queue stays visible so you can review each slot.
+
 For a User Machine, **Loaded** means the device returned the final commit ACK.
 Machine transfers have no automatic backup or readback comparison. If a commit is unconfirmed, refresh
 the target slot before retrying. Canceling cannot undo a completed commit.

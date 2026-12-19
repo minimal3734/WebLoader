@@ -107,6 +107,7 @@ function requestPlacement(machine: Machine, start: number, fromMobile = false) {
   dialog.showModal();
 }
 const cache = new Map<string, { raw: Uint8Array; data: Uint8Array }>();
+const completedJobs: Job[] = [];
 const manualLog: (ManualCommit & { machine: string })[] = [];
 function toast(message: string, error = false) { $('notice').textContent = message; $('notice').className = 'notice visible' + (error ? ' error' : ''); }
 function clearNotice() { $('notice').className = 'notice'; }
@@ -322,7 +323,7 @@ async function scan(signal: AbortSignal) {
 }
 async function disconnect() {
   if (working) return;
-  const old = native; native = undefined; session = undefined; jobs = []; invalidate();
+  const old = native; native = undefined; session = undefined; jobs = []; completedJobs.length = 0; invalidate();
   try { await old?.close(); } finally { lockRelease?.(); lockRelease = undefined; renderConnection(); }
   $('scan-note').textContent = 'Disconnected. Reconnect to refresh slots.';
 }
@@ -604,8 +605,13 @@ function events() {
         renderSlots(); renderStats(); renderQueue(); throw error;
       }
     }
+    if (jobs.length && jobs.every(job => job.status === 'done')) {
+      completedJobs.push(...jobs);
+      toast(jobs.length === 1 ? '1 machine loaded.' : jobs.length + ' machines loaded.');
+      jobs = [];
+    }
   });
-  $('log').onclick = () => download(new TextEncoder().encode(JSON.stringify({ version: '0.1.0', device: session?.state, slots, jobs, manualLog, trace: session?.trace ?? [] }, null, 2)), 'webloader-log.json', 'application/json');
+  $('log').onclick = () => download(new TextEncoder().encode(JSON.stringify({ version: '0.1.0', device: session?.state, slots, jobs: [...completedJobs, ...jobs], manualLog, trace: session?.trace ?? [] }, null, 2)), 'webloader-log.json', 'application/json');
   document.addEventListener('keydown', event => { if (event.key === '/' && !(event.target instanceof HTMLInputElement) && !document.querySelector('dialog[open]')) { event.preventDefault(); $(location.hash === '#wavetables' ? 'wt-search' : 'search').focus(); } });
   window.addEventListener('beforeunload', event => { if (working) { event.preventDefault(); event.returnValue = ''; } });
 }
