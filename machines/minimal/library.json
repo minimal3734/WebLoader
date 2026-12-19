@@ -1,6 +1,6 @@
 {
   "DCR-01": {
-    "title": "Haas Stereo Delay",
+    "title": "Decorrelator / Haas Stereo Delay",
     "type": "Stereo",
     "keywords": [
       "mono to stereo",
@@ -12,7 +12,7 @@
     ]
   },
   "DCR-02": {
-    "title": "Lauridsen Stereo Widener",
+    "title": "Decorrelator / Lauridsen Stereo Widener",
     "type": "Stereo",
     "keywords": [
       "mono to stereo",
@@ -24,7 +24,7 @@
     ]
   },
   "DCR-07": {
-    "title": "Modulated Stereo Delay",
+    "title": "Decorrelator / Modulated Stereo Delay",
     "type": "Stereo",
     "keywords": [
       "mono to stereo",

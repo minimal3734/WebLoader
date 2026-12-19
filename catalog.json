@@ -9938,7 +9938,7 @@
           "max": 127
         }
       ],
-      "title": "Haas Stereo Delay",
+      "title": "Decorrelator / Haas Stereo Delay",
       "type": "Stereo",
       "keywords": [
         "mono to stereo",
@@ -10030,7 +10030,7 @@
           "max": 127
         }
       ],
-      "title": "Lauridsen Stereo Widener",
+      "title": "Decorrelator / Lauridsen Stereo Widener",
       "type": "Stereo",
       "keywords": [
         "mono to stereo",
@@ -10128,7 +10128,7 @@
           "max": 127
         }
       ],
-      "title": "Modulated Stereo Delay",
+      "title": "Decorrelator / Modulated Stereo Delay",
       "type": "Stereo",
       "keywords": [
         "mono to stereo",
