@@ -24,7 +24,16 @@ independent. Select a different free slot for each machine you intend to use.
 | Moritz Klein Triple Pair Reverb | Source → RVB-K1 left → RVB-K2 right |
 | Alesis MIDIVerb I P41 Large Dark | Source → RVB-M1 left → RVB-M2 right |
 | Modular Reverb | Source → RVB-X1 through RVB-X6 in order |
-| Resonant Loop Reverb | Source → RVB-Y1 through RVB-Y3 in order |
+| Resonant Loop Reverb | Source → RVB-Y1 mono → RVB-Y2 left → RVB-Y3 right |
+
+**RVB-Y stereo** uses Y1 r0010, Y2 r0004 and Y3 r0003 together. Leave R1
+free. With the source on T1, set T2 LEVEL to 0 and keep all three effects
+active. Pan T3 left and T4 right at equal levels. Move both PAN controls
+toward center to narrow the image. WET on Y1 controls both channels.
+
+For stereo from a mono reverb, put a decorrelator such as DCR-01 directly
+after RVB-01 through RVB-08 or after the last track of the RVB-X chain.
+Pan the return left and the decorrelator right at equal levels.
 
 **RVB-K needs no RAM slot.** Its six delays use the memory of the two
 effect tracks. R1 and R2 stay free, and the User Sample Bank has no

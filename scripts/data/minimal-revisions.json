@@ -204,22 +204,22 @@
     "sysex_sha256": "377b9d9e4526b295e8899144934eead4c40b2c5c615693f857c50be22d467aca"
   },
   "RVB-Y1": {
-    "revision": "r0009",
+    "revision": "r0010",
     "slot": 2,
     "certified": false,
-    "sysex_sha256": "e80001cfc1e0b9ec463390475489120bb5d8bd47b90a478f503f0845e505f2fb"
+    "sysex_sha256": "aa3c05527506acae00c99f2eb491b88695921c2bf10a1039b247143fa41670f8"
   },
   "RVB-Y2": {
-    "revision": "r0003",
+    "revision": "r0004",
     "slot": 3,
     "certified": false,
-    "sysex_sha256": "9fc74d1ab9c57fbf1f7065e085e6c903a7e687143701d97ac51518d06a75db6a"
+    "sysex_sha256": "b0a6422ef4086f43dc4a893b3828f5375186ef10265ab90a483e4b2ebfd3051a"
   },
   "RVB-Y3": {
-    "revision": "r0002",
+    "revision": "r0003",
     "slot": 4,
     "certified": false,
-    "sysex_sha256": "fd94e3ff78538f32de93d2bbfa718c88333f954bb46efce1e8f1164ce213e8d0"
+    "sysex_sha256": "caa96b758ffdfd26a0687fe40f9c6d6e480b08f19774048a76273cfcb372bac8"
   },
   "SYN-FM": {
     "revision": "r0005",

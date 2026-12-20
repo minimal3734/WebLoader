@@ -1,3 +1,5 @@
+import { reverbOutput } from '../src/reverb.ts';
+
 const esc = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 
 function detailedControls(code, info, controls, cycleNote) {
@@ -29,6 +31,7 @@ function detailedControls(code, info, controls, cycleNote) {
 }
 
 export function guideCard({ code, info, author, title, type, summary, setup, sampleBankNote, trackMemoryNote, controls, cycleNote, version, note }) {
+  const output = reverbOutput(author, code);
   const params = author === 'minimal' ? detailedControls(code, info, controls, cycleNote)
     : '<h2>Controls · raw defaults</h2><section>' + info.parameters.map(p =>
       `<div><b>${esc(p.name)}</b><span>${p.default}</span></div>`).join('') + '</section>';
@@ -43,6 +46,9 @@ export function guideCard({ code, info, author, title, type, summary, setup, sam
     h1 { margin: 28px 0 20px; font-size: 54px; letter-spacing: -1.5px; line-height: 1.08; text-wrap: balance }
     h2 { font-size: 25px; letter-spacing: 2px; margin: 36px 0 12px; color: #006a59; text-transform: uppercase }
     p { margin: 0; text-wrap: pretty }
+    .return { margin-top: 24px; padding: 19px 24px; border-left: 7px solid #285781; background: #e6eff7 }
+    .return h2 { margin: 0 0 7px; color: #214e76 }
+    .return p { font-size: 30px; line-height: 1.28 }
     .sample-bank, .track-memory { margin-top: 26px; padding: 21px 25px; border-left: 7px solid }
     .sample-bank { border-color: #aa570e; background: #fff0d6 }
     .track-memory { border-color: #087566; background: #e4eee8 }
@@ -75,6 +81,9 @@ export function guideCard({ code, info, author, title, type, summary, setup, sam
     <header><strong>${esc(code)}</strong><span>${esc(author)} · ${esc(type)}</span></header>
     <h1>${esc(title)}</h1>
     <p>${esc(summary)}</p>
+    ${output ? `<div class="return">
+      <h2>${esc(output.mode)} output</h2><p>${esc(output.guide)}</p>
+    </div>` : ''}
     ${trackMemoryNote ? `<div class="track-memory">
       <h2>No RAM slot required</h2><p>${esc(trackMemoryNote)}</p>
     </div>` : ''}

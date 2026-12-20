@@ -13811,23 +13811,23 @@
     },
     {
       "name": "DEV RVB-Y1",
-      "id": "dev.2b03706e028862d4fd1df117b95",
+      "id": "dev.aba5f0a54ea84d7e6c5c071b447",
       "category": "RVB",
       "label": "Y1",
-      "version": "0.9",
+      "version": "0.10",
       "mdsVersion": "1.1",
-      "bytes": 12292,
-      "programWords": 3772,
+      "bytes": 11412,
+      "programWords": 3489,
       "imports": 4,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 21549,
-        "mkiDram": 21549,
-        "mkiSram": 21549
+        "mkii": 24192,
+        "mkiDram": 24192,
+        "mkiSram": 24192
       },
-      "contentId": "87206ecf9cff08a7acd0a8aa8d47c55f6ed37ecdbc48322b57e564b56abb3513",
-      "sha256": "19bd2c33d4c138bd3302a2ee0ea785dae7b2e7f3183c4f8e3d83439c8dab98cb",
+      "contentId": "1e62d9568d7682389dfb35cd3add0367a4c80755b2d41f96e1c06fb0fdc431fb",
+      "sha256": "b9f0cc1cca4e2f3097f9dbbbaaed73c7b4af711c8a1d9b9ea6398d3fa81c1ce3",
       "sprite": [
         0,
         0,
@@ -13922,7 +13922,10 @@
         "abtastrate",
         "wet only",
         "loop limiter",
-        "jomox alphabase"
+        "jomox alphabase",
+        "stereo",
+        "pan",
+        "stereobreite"
       ],
       "code": "RVB-Y1",
       "key": "minimal/RVB-Y1.syx",
@@ -13930,28 +13933,28 @@
       "fileVersion": "",
       "file": "machines/minimal/RVB-Y1.syx",
       "image": "machines/minimal/RVB-Y1.png",
-      "fileHash": "e80001cfc1e0b9ec463390475489120bb5d8bd47b90a478f503f0845e505f2fb",
+      "fileHash": "aa3c05527506acae00c99f2eb491b88695921c2bf10a1039b247143fa41670f8",
       "originalSlot": 2
     },
     {
       "name": "DEV RVB-Y2",
-      "id": "dev.1ec6f13704af534593a94234ecc",
+      "id": "dev.e1473a722a998257872263086c2",
       "category": "RVB",
       "label": "Y2",
-      "version": "0.3",
+      "version": "0.4",
       "mdsVersion": "1.1",
-      "bytes": 740,
-      "programWords": 97,
+      "bytes": 772,
+      "programWords": 107,
       "imports": 2,
       "xWords": 0,
       "yWords": 11,
       "cycles": {
-        "mkii": 453,
-        "mkiDram": 453,
-        "mkiSram": 453
+        "mkii": 784,
+        "mkiDram": 784,
+        "mkiSram": 784
       },
-      "contentId": "36d28bedee3706d2da463e1ed6405f1e085a7fd265744ffe98b6fa1dfb8e723d",
-      "sha256": "a62e5dd8342ccb4d04cdb899887127ada6c5a974dbbe985bbf8aba536164b701",
+      "contentId": "72bda224463cbad217d86935951cdb1a415fa299347395b3d17c39e49d9d28d3",
+      "sha256": "a984e7575af8761a93294102ac0928b278cb31d7517bb1153b0c8cc751ad73bc",
       "sprite": [
         0,
         0,
@@ -14036,7 +14039,7 @@
           "max": 127
         }
       ],
-      "title": "Resonant Loop Reverb – Filter Controls",
+      "title": "Resonant Loop Reverb – Filter Controls / Left",
       "type": "Reverb",
       "keywords": [
         "feedback filter",
@@ -14044,7 +14047,10 @@
         "hall",
         "tiefpass",
         "hochpass",
-        "parameterbank"
+        "parameterbank",
+        "stereo",
+        "pan",
+        "stereobreite"
       ],
       "code": "RVB-Y2",
       "key": "minimal/RVB-Y2.syx",
@@ -14052,28 +14058,28 @@
       "fileVersion": "",
       "file": "machines/minimal/RVB-Y2.syx",
       "image": "machines/minimal/RVB-Y2.png",
-      "fileHash": "9fc74d1ab9c57fbf1f7065e085e6c903a7e687143701d97ac51518d06a75db6a",
+      "fileHash": "b0a6422ef4086f43dc4a893b3828f5375186ef10265ab90a483e4b2ebfd3051a",
       "originalSlot": 3
     },
     {
       "name": "DEV RVB-Y3",
-      "id": "dev.598d4f6c987111e1075efaff1cc",
+      "id": "dev.d0662ee9c50932545a3afe16cbc",
       "category": "RVB",
       "label": "Y3",
-      "version": "0.2",
+      "version": "0.3",
       "mdsVersion": "1.1",
-      "bytes": 756,
-      "programWords": 97,
+      "bytes": 788,
+      "programWords": 107,
       "imports": 2,
       "xWords": 0,
       "yWords": 11,
       "cycles": {
-        "mkii": 453,
-        "mkiDram": 453,
-        "mkiSram": 453
+        "mkii": 784,
+        "mkiDram": 784,
+        "mkiSram": 784
       },
-      "contentId": "0dbc046e3ed91cb2a3c793c320bb53ae528725a3e37819887c35ea1c0e1c179d",
-      "sha256": "a7d646cf58f819fe5e6c18fcd7f2446811cadcfccd8b6a2374f9c92f989f9024",
+      "contentId": "17db31ed984f0438a7f6242ad5c469d7efae918584f211784a07554c863a4b0f",
+      "sha256": "ecdf9ffb5c82911e067932bdf6f4d10f04bd73944ce7860582f0d987a8070e5c",
       "sprite": [
         0,
         0,
@@ -14158,7 +14164,7 @@
           "max": 127
         }
       ],
-      "title": "Resonant Loop Reverb – Space Controls",
+      "title": "Resonant Loop Reverb – Space Controls / Right",
       "type": "Reverb",
       "keywords": [
         "feedback filter",
@@ -14166,7 +14172,10 @@
         "hall",
         "raum",
         "predelay",
-        "parameterbank"
+        "parameterbank",
+        "stereo",
+        "pan",
+        "stereobreite"
       ],
       "code": "RVB-Y3",
       "key": "minimal/RVB-Y3.syx",
@@ -14174,7 +14183,7 @@
       "fileVersion": "",
       "file": "machines/minimal/RVB-Y3.syx",
       "image": "machines/minimal/RVB-Y3.png",
-      "fileHash": "fd94e3ff78538f32de93d2bbfa718c88333f954bb46efce1e8f1164ce213e8d0",
+      "fileHash": "caa96b758ffdfd26a0687fe40f9c6d6e480b08f19774048a76273cfcb372bac8",
       "originalSlot": 4
     },
     {

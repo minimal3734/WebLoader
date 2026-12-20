@@ -321,7 +321,7 @@
   "RVB-K1": {
     "summary": "Three coupled delay pairs turn one mono source into a stereo reverb. K1 shapes the room and plays the left channel. K2 controls the clock and feedback filter.",
     "trackMemoryNote": "All six delays fit in the two tracks’ own memory. R1 and R2 stay free. Filling the User Sample Bank leaves the delay times unchanged.",
-    "setup": "Place the source, RVB-K1 and RVB-K2 on consecutive tracks. Pan K1 hard left and K2 hard right at equal levels. Trigger both effects once. Leave MIX at 127 to blend in the source on its own track.",
+    "setup": "Place the source, RVB-K1 and RVB-K2 on consecutive tracks. Trigger both effects once. Leave MIX at 127 to blend in the source on its own track.",
     "controls": {
       "SIZE": "Sets the longest delay from 17 to 61 ms at full rate. Moving SIZE bends the pitch of the tail.",
       "DECY": "Raises feedback for a longer tail. Large rooms ring longer at the same setting.",
@@ -337,7 +337,7 @@
   "RVB-K2": {
     "summary": "K2 plays the right channel and runs four of the six delays. Use SR to slow the whole stereo reverb, even while the tail is ringing.",
     "trackMemoryNote": "All six delays fit in the two tracks’ own memory. R1 and R2 stay free. Filling the User Sample Bank leaves the delay times unchanged.",
-    "setup": "Place the source, RVB-K1 and RVB-K2 on consecutive tracks. Pan K1 hard left and K2 hard right at equal levels. Trigger both effects once. Start quietly when using resonance.",
+    "setup": "Place the source, RVB-K1 and RVB-K2 on consecutive tracks. Trigger both effects once. Start quietly when using resonance.",
     "controls": {
       "LPF": "Darkens both feedback paths at the same cutoff. At 127 the filter is open if LRES and FMOD are 0.",
       "LRES": "Emphasizes tones near the cutoff. Turn it down if a note keeps ringing or grows louder.",
@@ -350,7 +350,7 @@
   },
   "RVB-M1": {
     "summary": "Left side of the stereo Large Dark program. Use DEC to set the tail length and SIZE for the room scale. Set MIX to 127 with the dry source audible.",
-    "setup": "Keep UW R1 empty. Place the source, RVB-M1 and RVB-M2 on consecutive tracks. Pan M1 hard left and M2 hard right at equal levels. Trigger both effects once before the source.",
+    "setup": "Keep UW R1 empty. Place the source, RVB-M1 and RVB-M2 on consecutive tracks. Trigger both effects once before the source.",
     "sampleBankNote": "A fuller bank leaves less space in R1 for the stereo pair. You may lose predelay or hear only the dry signal, even at MIX 127.",
     "controls": {
       "MIX": "Blends dry sound and reverb. Use 127 for a parallel return. The reverb still runs at 0.",
@@ -366,7 +366,7 @@
   },
   "RVB-M2": {
     "summary": "Right side of the stereo pair. These controls affect the shared reverb. Adjust width, processing precision, clock rate and freeze here.",
-    "setup": "Keep UW R1 empty. Place the source, RVB-M1 and RVB-M2 on consecutive tracks. Pan M1 hard left and M2 hard right at equal levels. Trigger both effects once before the source.",
+    "setup": "Keep UW R1 empty. Place the source, RVB-M1 and RVB-M2 on consecutive tracks. Trigger both effects once before the source.",
     "sampleBankNote": "A fuller bank leaves less space in R1 for the stereo pair. You may lose predelay or hear only the dry signal, even at MIX 127 on M1.",
     "controls": {
       "WDTH": "Sets the width of the wet signal. 0 is mono, 64 is half width and 127 restores the original stereo field.",
@@ -475,8 +475,8 @@
     "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
   },
   "RVB-Y1": {
-    "summary": "Resonant filters color each pass through the reverb. This version outputs only the reverb. Mix in the source on its own track. Old DRY locks now change SR.",
-    "setup": "MKI UW only. Leave R1 empty. Put the source on T1, RVB-Y1 on T2, RVB-Y2 on T3 and RVB-Y3 on T4.",
+    "summary": "Resonant filters color each pass through the loop. Y1 alone plays the mono return. With Y2 and Y3, use WET on Y1 for both channels. Old DRY locks now change SR.",
+    "setup": "MKI UW only. Keep R1 free. Load all three together. Put the source on T1, Y1 on T2, Y2 on T3 and Y3 on T4. Set T2 LEVEL to 0. Trigger all three effects once.",
     "sampleBankNote": "A fuller bank leaves less space in R1. Shorter delay lines can change the reverb sound even at the same SIZE and PRE settings.",
     "controls": {
       "INPT": "Sets the level entering the predelay. Turn it down to let the tail ring out without feeding in more sound.",
@@ -486,13 +486,13 @@
       "DIFF": "Smears separate reflections into a dense wash. Turn down to hear distinct echoes.",
       "CRSH": "Reduces bit depth inside the loop. From 64 it also holds samples for longer on each pass. 0 is off.",
       "SR": "Sets the entire reverb clock. 85–127 gives 100%, 43–84 gives 50% and 0–42 gives 25%. Slower rates stretch the tail and lower its pitch. Switching is immediate and can click.",
-      "WET": "Sets the reverb output level. 0 silences the output. Start low with long tails or strong resonance."
+      "WET": "Sets both reverb channels together. 0 silences the return. Start low with long tails or strong resonance."
     },
-    "cycleNote": "Master only. All fields show the MKI average at 100% SR with CRSH off. Filters, spread and crushing can more than double the load."
+    "cycleNote": "Master only. All fields show the MKI average at 100% SR with CRSH off. Allow extra headroom for filters, spread and crushing. The full chain peaked at 57,812 cycles in a stress test."
   },
   "RVB-Y2": {
-    "summary": "Shape the reverb with resonant filters in the feedback loop. The cutoff ranges below apply at 100% SR on Y1. At 50% or 25% SR, divide both ranges by two or four.",
-    "setup": "MKI UW only. Leave R1 empty. Put the source on T1, RVB-Y1 on T2, RVB-Y2 on T3 and RVB-Y3 on T4.",
+    "summary": "Y2 plays the left channel and controls the filters in the feedback loop. Cutoffs below assume 100% SR on Y1. At 50% or 25% SR, divide both ranges by two or four.",
+    "setup": "MKI UW only. Keep R1 free. Load all three together. Put the source on T1, Y1 on T2, Y2 on T3 and Y3 on T4. Set T2 LEVEL to 0. Trigger all three effects once.",
     "sampleBankNote": "A fuller bank leaves less space in R1 for RVB-Y1. Shorter delay lines can change the reverb sound even with the same filter settings.",
     "controls": {
       "LPF": "Sets the low-pass cutoff from 40 Hz to 18 kHz. At 127 with LRES and FMOD at 0 the filter is open.",
@@ -504,11 +504,11 @@
       "FAMT": "Blends filtered feedback into the loop. 0 bypasses the filters, 127 filters the entire return.",
       "FMOD": "Adds rapid random movement to both cutoff frequencies. Start low for subtle flutter."
     },
-    "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
+    "cycleNote": "MKI average for this bank while passing audio. The three machines report 25,760 cycles together. Actual load can be higher."
   },
   "RVB-Y3": {
-    "summary": "Set predelay, early reflections and modulation for RVB-Y1. At 50% SR on Y1 the times double and modulation runs at half speed. At 25% SR the times quadruple and modulation runs at quarter speed.",
-    "setup": "MKI UW only. Leave R1 empty. Put the source on T1, RVB-Y1 on T2, RVB-Y2 on T3 and RVB-Y3 on T4.",
+    "summary": "Y3 plays the right channel and controls the space. At 50% SR on Y1, times double and modulation slows to half speed. At 25%, times quadruple and modulation runs at quarter speed.",
+    "setup": "MKI UW only. Keep R1 free. Load all three together. Put the source on T1, Y1 on T2, Y2 on T3 and Y3 on T4. Set T2 LEVEL to 0. Trigger all three effects once.",
     "sampleBankNote": "A fuller bank leaves less space in R1 for RVB-Y1. This can shorten the maximum predelay and change the sound of the room.",
     "controls": {
       "PRE": "Delays the first wash of reverb. At 100% SR with a full-size R1 buffer the maximum is about 740 ms.",
@@ -520,7 +520,7 @@
       "MRAT": "Sets modulation speed. At 100 and above the movement becomes random. GRAN uses random motion throughout.",
       "HOLD": "0–31 follows DECY. 32–63 freezes the tail. 64–95 sustains with input. 96–127 adds gain and can build rapidly."
     },
-    "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
+    "cycleNote": "MKI average for this bank while passing audio. The three machines report 25,760 cycles together. Actual load can be higher."
   },
   "SYN-FM": {
     "summary": "A two-operator FM bass with separate envelopes for brightness and pitch. RATI sets the frequency ratio between the operators.",

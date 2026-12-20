@@ -430,11 +430,14 @@
       "abtastrate",
       "wet only",
       "loop limiter",
-      "jomox alphabase"
+      "jomox alphabase",
+      "stereo",
+      "pan",
+      "stereobreite"
     ]
   },
   "RVB-Y2": {
-    "title": "Resonant Loop Reverb – Filter Controls",
+    "title": "Resonant Loop Reverb – Filter Controls / Left",
     "type": "Reverb",
     "keywords": [
       "feedback filter",
@@ -442,11 +445,14 @@
       "hall",
       "tiefpass",
       "hochpass",
-      "parameterbank"
+      "parameterbank",
+      "stereo",
+      "pan",
+      "stereobreite"
     ]
   },
   "RVB-Y3": {
-    "title": "Resonant Loop Reverb – Space Controls",
+    "title": "Resonant Loop Reverb – Space Controls / Right",
     "type": "Reverb",
     "keywords": [
       "feedback filter",
@@ -454,7 +460,10 @@
       "hall",
       "raum",
       "predelay",
-      "parameterbank"
+      "parameterbank",
+      "stereo",
+      "pan",
+      "stereobreite"
     ]
   },
   "SYN-FM": {

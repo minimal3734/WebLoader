@@ -1,5 +1,6 @@
 import './style.css';
 import './mobile.css';
+import { reverbOutput } from './reverb.ts';
 import { waveBrowser } from './waves.ts';
 import { decodeDump, sha256 } from './protocol.ts';
 import { filterMachines, machineLabel, type Machine } from './library.ts';
@@ -182,14 +183,18 @@ function renderLibrary(refreshSelection = false) {
       renderDetail();
     }
   }
-  $('library-list').innerHTML = filtered.map(m => `
+  $('library-list').innerHTML = filtered.map(m => {
+    const output = reverbOutput(m.manufacturer, m.code);
+    return `
     <button class="machine-card ${selected === m ? 'selected' : ''}" draggable="${!mobile.matches}"
       data-machine="${esc(m.key)}" aria-pressed="${selected === m}">
       <strong>${esc(m.title)}</strong>
       <span class="machine-meta"><b>${esc(m.code)}</b> · ${esc(m.manufacturer)}${m.fileVersion ? ' · v' + esc(m.fileVersion) : ''}${chains.has(m.key) ? ' · ' + chains.get(m.key)!.length + '-slot chain' : ''}</span>
-      <span class="machine-type">${esc(m.type)}</span>
+      <span class="machine-type">${esc(m.type)}${output ? ' · ' + esc(output.mode) : ''}</span>
       <span class="machine-size">${kb(m.programWords * 3)}</span>
-    </button>`).join('') || '<div class="empty-state">No matches. Try another name or reset the filters.</div>';
+      ${output ? `<span class="return-hint">${esc(output.hint)}</span>` : ''}
+    </button>`;
+  }).join('') || '<div class="empty-state">No matches. Try another name or reset the filters.</div>';
 }
 function renderDetail() {
   if (!selected) {

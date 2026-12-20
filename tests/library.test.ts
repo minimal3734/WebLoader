@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { reverbOutput } from '../src/reverb.ts';
 import { indexChains } from '../src/chains.ts';
 import { decodeDump, sha256 } from '../src/protocol.ts';
 import { filterMachines, machineLabel, readEntry, type Machine } from '../src/library.ts';
@@ -106,6 +107,38 @@ test('User Sample Bank notes cover UW workspace users and their fixed chains', a
     if (m.manufacturer === 'minimal' && ['RVB-K1', 'RVB-K2'].includes(m.code)) {
       assert.match(guide.trackMemoryNote, /R1 and R2 stay free/);
     }
+  }
+});
+
+test('All reverb cards explain the return and the matching stereo setup', () => {
+  const reverbs = machines.filter(m => m.type === 'Reverb' || /\breverb\b/i.test(m.title));
+  for (const m of machines) {
+    const output = reverbOutput(m.manufacturer, m.code);
+    if (!reverbs.includes(m)) {
+      assert.equal(output, undefined, m.key);
+      continue;
+    }
+    assert.ok(output, m.key);
+    const stereo = m.manufacturer === 'minimal' && /^RVB-[KMY]/.test(m.code);
+    assert.equal(output.mode, stereo ? 'Stereo' : 'Mono', m.key);
+    assert.ok(codes(output.mode + ' ' + m.code).includes(m.code), m.key);
+    for (const text of [output.hint, output.guide]) {
+      if (!stereo) assert.match(text, /decorrelator/i, m.key);
+      if (m.code.startsWith('RVB-Y')) assert.match(text, /PAN.*T3.*T4/i, m.key);
+      if (m.code.startsWith('RVB-X')) assert.match(text, /after X6/i, m.key);
+    }
+  }
+});
+
+test('All three RVB-Y guides describe the matching stereo revision set', async () => {
+  const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
+  const pins = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
+  const y = machines.filter(m => m.manufacturer === 'minimal' && m.code.startsWith('RVB-Y'));
+  assert.deepEqual(y.map(m => pins[m.code].revision), ['r0010', 'r0004', 'r0003']);
+  assert.deepEqual(y.map(m => m.cycles.mkiDram), [24192, 784, 784]);
+  for (const m of y) {
+    assert.match(guides[m.code].setup, /T2 LEVEL to 0/);
+    assert.equal(m.parameters.length, 8);
   }
 });
 

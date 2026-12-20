@@ -1,3 +1,4 @@
+import { reverbOutput } from './reverb.ts';
 import type { MachineInfo } from './protocol.ts';
 
 export interface LibraryEntry {
@@ -45,6 +46,8 @@ const authorAliases: Record<string, string[]> = {
 function searchText(machine: Machine) {
   const fields = [machine.title, machine.code, machine.type, machine.manufacturer,
     machine.name, machine.category, machine.key, ...(authorAliases[machine.manufacturer] ?? []), ...machine.keywords];
+  const output = reverbOutput(machine.manufacturer, machine.code);
+  if (output) fields.push(output.mode);
   return fields.map(field => {
     const words = normalize(field);
     return words + ' ' + words.replaceAll(' ', '');

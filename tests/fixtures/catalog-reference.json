@@ -605,19 +605,19 @@
     "words": 97
   },
   "minimal/RVB-Y1.syx": {
-    "hash": "19bd2c33d4c138bd3302a2ee0ea785dae7b2e7f3183c4f8e3d83439c8dab98cb",
-    "contentId": "87206ecf9cff08a7acd0a8aa8d47c55f6ed37ecdbc48322b57e564b56abb3513",
-    "words": 3772
+    "hash": "b9f0cc1cca4e2f3097f9dbbbaaed73c7b4af711c8a1d9b9ea6398d3fa81c1ce3",
+    "contentId": "1e62d9568d7682389dfb35cd3add0367a4c80755b2d41f96e1c06fb0fdc431fb",
+    "words": 3489
   },
   "minimal/RVB-Y2.syx": {
-    "hash": "a62e5dd8342ccb4d04cdb899887127ada6c5a974dbbe985bbf8aba536164b701",
-    "contentId": "36d28bedee3706d2da463e1ed6405f1e085a7fd265744ffe98b6fa1dfb8e723d",
-    "words": 97
+    "hash": "a984e7575af8761a93294102ac0928b278cb31d7517bb1153b0c8cc751ad73bc",
+    "contentId": "72bda224463cbad217d86935951cdb1a415fa299347395b3d17c39e49d9d28d3",
+    "words": 107
   },
   "minimal/RVB-Y3.syx": {
-    "hash": "a7d646cf58f819fe5e6c18fcd7f2446811cadcfccd8b6a2374f9c92f989f9024",
-    "contentId": "0dbc046e3ed91cb2a3c793c320bb53ae528725a3e37819887c35ea1c0e1c179d",
-    "words": 97
+    "hash": "ecdf9ffb5c82911e067932bdf6f4d10f04bd73944ce7860582f0d987a8070e5c",
+    "contentId": "17db31ed984f0438a7f6242ad5c469d7efae918584f211784a07554c863a4b0f",
+    "words": 107
   },
   "minimal/SYN-FM.syx": {
     "hash": "ba6d82536d27fc7a91ee5014a5b8408a35324b662b573046eee71e3027e2d9b3",
