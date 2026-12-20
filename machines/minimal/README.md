@@ -1,6 +1,6 @@
 # minimal · MDLab
 
-This set contains 39 MDS 1.1 User Machines for MDX X.20-C. Choose
+This set contains 41 MDS 1.1 User Machines for MDX X.20-C. Choose
 **minimal** under **Author** or search by title, original module, keyword
 or MD code. Open a card for setup and a row for each knob. The small
 numbers below the knob name give its raw range. **Start** shows the raw
@@ -21,9 +21,15 @@ independent. Select a different free slot for each machine you intend to use.
 | --- | --- |
 | Hikari Monos CV | NOI-H1 voice → NOI-H2 filter controls |
 | Noise Texture Synth | NOI-T1 voice → NOI-T2 controls |
+| Moritz Klein Triple Pair Reverb | Source → RVB-K1 left → RVB-K2 right |
 | Alesis MIDIVerb I P41 Large Dark | Source → RVB-M1 left → RVB-M2 right |
 | Modular Reverb | Source → RVB-X1 through RVB-X6 in order |
 | Resonant Loop Reverb | Source → RVB-Y1 through RVB-Y3 in order |
+
+**RVB-K needs no RAM slot.** Its six delays use the memory of the two
+effect tracks. R1 and R2 stay free, and the User Sample Bank has no
+effect on the delay times. Pan K1 left and K2 right at equal levels.
+Use SR on K2 to switch both channels between 100%, 50% and 25%.
 
 RVB-01 through RVB-08 are independent reverbs. Check each description for
 UW RAM requirements. Keep the requested RAM slots free of recordings and
@@ -36,8 +42,8 @@ Loading the machine itself leaves the samples unchanged.
 
 These are development builds. The current NOI-03 is the r0007
 noise gate test. NOI-04 r0005 passed MDLab DSP certification. The other
-38 entries are Quick builds. DSP checks do not establish firmware or
-hardware compatibility. For 37 machines, MDLab reports the measured
+40 entries are Quick builds. DSP checks do not establish firmware or
+hardware compatibility. For 39 machines, MDLab reports the measured
 MKI mean in all three cycle fields. Peak load can be higher, especially
 with additional voices and effects. NOI-03 and NOI-04 retain their separate
 cycle fields. Back up affected slots before testing on hardware.

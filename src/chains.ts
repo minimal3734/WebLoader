@@ -6,6 +6,7 @@ import type { SlotState } from './session.ts';
 const fixedChains = [
   ['minimal', 'NOI-H1', 'NOI-H2'],
   ['minimal', 'NOI-T1', 'NOI-T2'],
+  ['minimal', 'RVB-K1', 'RVB-K2'],
   ['minimal', 'RVB-M1', 'RVB-M2'],
   ['minimal', 'RVB-X1', 'RVB-X2', 'RVB-X3', 'RVB-X4', 'RVB-X5', 'RVB-X6'],
   ['minimal', 'RVB-Y1', 'RVB-Y2', 'RVB-Y3'],

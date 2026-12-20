@@ -1,6 +1,6 @@
 # Machinedrum WebLoader
 
-Browse 213 MDS User Machines by seven authors, view their descriptions, and load them into
+Browse 215 MDS User Machines by seven authors, view their descriptions, and load them into
 **MDX X.20** over WebMIDI. The **Wavetables** view supports
 individual tables and original sample packs for WTB-03 and WTB-04.
 
@@ -9,7 +9,7 @@ individual tables and original sample packs for WTB-03 and WTB-04.
 The app runs in your browser. GitHub Pages serves the static files; MIDI
 access stays on the device running the browser.
 
-**Development builds.** Of the 39 machines by **minimal**, 38 are Quick
+**Development builds.** Of the 41 machines by **minimal**, 40 are Quick
 builds. Most use average MKI cycle counts, which can understate peak DSP
 load. Check the [development notes](machines/minimal/README.md#development-status)
 and back up affected slots before testing.
@@ -85,6 +85,7 @@ code even when the other members are hidden by your search.
 | --- | --- |
 | NOI-H1 | NOI-H1 → NOI-H2 |
 | NOI-T1 | NOI-T1 → NOI-T2 |
+| RVB-K1 | RVB-K1 → RVB-K2 |
 | RVB-M1 | RVB-M1 → RVB-M2 |
 | RVB-X1 | RVB-X1 → RVB-X2 → RVB-X3 → RVB-X4 → RVB-X5 → RVB-X6 |
 | RVB-Y1 | RVB-Y1 → RVB-Y2 → RVB-Y3 |
@@ -215,7 +216,7 @@ search keywords. Include common aliases and local spellings where useful.
 It checks for missing or unused entries and rebuilds `catalog.json`, preserving
 package names, content IDs, hashes and image paths.
 
-The 39 machines by **minimal** are an [MDLab development snapshot](machines/minimal/README.md).
+The 41 machines by **minimal** are an [MDLab development snapshot](machines/minimal/README.md).
 Their cards explain each knob alongside its range and default value. Scroll
 to the bottom for the reported DSP cycles for MKII, MKI DRAM and MKI SRAM.
 

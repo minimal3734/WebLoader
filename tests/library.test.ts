@@ -44,7 +44,7 @@ test('The minimal catalog contains the active MDLab snapshot with its original d
   const local = filterMachines(machines, { manufacturer: 'minimal' });
   const snapshots = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
   const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
-  assert.equal(local.length, 39);
+  assert.equal(local.length, 41);
   assert.deepEqual(local.map(m => m.code), Object.keys(snapshots).sort());
   assert.deepEqual(Object.keys(guides).sort(), Object.keys(snapshots).sort());
   for (const code of ['NOI-05', 'NFX-DC', 'NFX-OT', 'RVB-MR', 'RVB-XA', 'RVB-XB']) {
@@ -102,6 +102,10 @@ test('User Sample Bank notes cover UW workspace users and their fixed chains', a
     const guide = m.manufacturer === 'minimal' ? minimal[m.code] : community[m.manufacturer + '/' + m.code];
     assert.equal(Boolean(guide?.sampleBankNote?.trim()), affected.has(m.key), m.key);
     if (affected.has(m.key)) assert.ok(guide.summary && guide.setup, m.key);
+    if (guide?.trackMemoryNote) assert.ok(!affected.has(m.key), m.key);
+    if (m.manufacturer === 'minimal' && ['RVB-K1', 'RVB-K2'].includes(m.code)) {
+      assert.match(guide.trackMemoryNote, /R1 and R2 stay free/);
+    }
   }
 });
 
@@ -113,6 +117,9 @@ test('MDLab adaptations can be found by original name, alias or chain', () => {
   assert.deepEqual(codes('xaoc oradea'), ['RES-OA']);
   assert.deepEqual(codes('xaoc odessa'), ['SYN-OD']);
   assert.deepEqual(codes('endorphin.es pacific'), ['RVB-08']);
+  assert.deepEqual(codes('Moritz Klein Triple Pair'), ['RVB-K1', 'RVB-K2']);
+  assert.deepEqual(codes('no RAM slot'), ['RVB-K1', 'RVB-K2']);
+  assert.deepEqual(codes('ohne RAM-Slot'), ['RVB-K1', 'RVB-K2']);
   assert.deepEqual(codes('Alesis MIDIVerb P41'), ['RVB-M1', 'RVB-M2']);
   assert.deepEqual(filterMachines(machines, { manufacturer: 'minimal', category: 'NOI', query: 'monos' })
     .map(m => m.title), ['Hikari Monos CV – Voice', 'Hikari Monos CV – Filter Controls']);

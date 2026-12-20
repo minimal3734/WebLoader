@@ -36,7 +36,7 @@ try {
         Number(row.cells[1].textContent) === parameters[i].default &&
         row.cells[2].textContent.trim().length > 0) &&
         counts.join() === [cycles.mkii, cycles.mkiDram, cycles.mkiSram].join() &&
-        [...document.querySelectorAll('article, header, .sample-bank, th, td, aside, footer')]
+        [...document.querySelectorAll('article, header, .sample-bank, .track-memory, th, td, aside, footer')]
           .every(el => el.scrollWidth <= el.clientWidth);
     }, info);
     if (!valid) throw new Error('Check parameters, cycles and layout for ' + code);

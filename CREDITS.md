@@ -8,7 +8,7 @@
 | dbx | 2 | [MonCalamari · DBX](https://moncalamari.github.io/dbx-usr-machines/) · [DR 0.5](https://github.com/MonCalamari/DBX-DR/releases/tag/drone-v0.5) · [K2 0.9](https://github.com/MonCalamari/DBX-K2/releases/tag/kick2-v0.9) |
 | drelva | 22 | [Rafael Cruz · rafaelcruz314 · Drelva source](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva/tree/70d6b939e0960c5a54b97cb570c2bf169c9fe721) |
 | jmamma | 55 | [X.20-C library](machines/jmamma/README.md) |
-| minimal | 39 | [MDLab snapshot](machines/minimal/README.md) |
+| minimal | 41 | [MDLab snapshot](machines/minimal/README.md) |
 | murdenihcam | 15 | [USR machines](https://murdenihcam.github.io/murdenihcam-usr-machines/) · [Source](https://github.com/murdenihcam/murdenihcam-usr-machines/tree/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1) |
 | waftlord | 72 | [waft soft · wftlrd USR machines](https://wftlrd.uk/machinedrum-usr/) · USR collection v1.1 |
 

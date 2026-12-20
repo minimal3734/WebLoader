@@ -554,6 +554,16 @@
     "contentId": "247c246f2596b07f9738515491ba21811e0cffa15177e352c3d4cf650343be81",
     "words": 1465
   },
+  "minimal/RVB-K1.syx": {
+    "hash": "0248587d9c2e215b6c860d2727441e1e3d1ab46608981864260378cb8f4eab7d",
+    "contentId": "c1fb3b6c69695a8522b2679a693f61909460420219d8e7649585607ad037a758",
+    "words": 1224
+  },
+  "minimal/RVB-K2.syx": {
+    "hash": "623bcbfbc22363c4e82d0c1d5b1ca690064f53f657a98a422c97ae04d516a119",
+    "contentId": "6370191e9a7d9751c1538ac5202b80f49487d4ff413907df5ab675bc20d9cd8b",
+    "words": 513
+  },
   "minimal/RVB-M1.syx": {
     "hash": "f5f7ab8b74a7d1ca4c2d09f5ef47b21d5f4ed87be547eb24c503f62ffd44a30e",
     "contentId": "95bd5496e10676e3022eed105011fbb5fc43fef3f08db0c0cab7e24462fa328b",

@@ -318,6 +318,36 @@
     },
     "cycleNote": "MKI average with HAZE and HOLD off. Enabling them can increase the load."
   },
+  "RVB-K1": {
+    "summary": "Three coupled delay pairs turn one mono source into a stereo reverb. K1 shapes the room and plays the left channel. K2 controls the clock and feedback filter.",
+    "trackMemoryNote": "All six delays fit in the two tracks’ own memory. R1 and R2 stay free. Filling the User Sample Bank leaves the delay times unchanged.",
+    "setup": "Place the source, RVB-K1 and RVB-K2 on consecutive tracks. Pan K1 hard left and K2 hard right at equal levels. Trigger both effects once. Leave MIX at 127 to blend in the source on its own track.",
+    "controls": {
+      "SIZE": "Sets the longest delay from 17 to 61 ms at full rate. Moving SIZE bends the pitch of the tail.",
+      "DECY": "Raises feedback for a longer tail. Large rooms ring longer at the same setting.",
+      "TONE": "Tilts the input around 700 Hz at full rate. Below 64 is darker, above 64 brighter.",
+      "MIX": "Blends the direct sound at 0 with reverb alone at 127. SR on K2 also affects the direct sound here.",
+      "DAMP": "Softens the highs on each pass through the main pair. Raise it for a darker tail.",
+      "HPF": "Cuts bass before it enters the reverb. Try it on kicks and toms. 0 bypasses the filter.",
+      "DIFF": "Sends more energy into the shorter delays. At 64 the two paths share it equally before modulation.",
+      "WDTH": "Sets stereo width. 0 gives mono and 127 separates the two reverb taps fully."
+    },
+    "cycleNote": "K1 only. All three fields report the MKI average at 100% SR with the filter and LIM off. Enabling them on K2 increases the load on K1."
+  },
+  "RVB-K2": {
+    "summary": "K2 plays the right channel and runs four of the six delays. Use SR to slow the whole stereo reverb, even while the tail is ringing.",
+    "trackMemoryNote": "All six delays fit in the two tracks’ own memory. R1 and R2 stay free. Filling the User Sample Bank leaves the delay times unchanged.",
+    "setup": "Place the source, RVB-K1 and RVB-K2 on consecutive tracks. Pan K1 hard left and K2 hard right at equal levels. Trigger both effects once. Start quietly when using resonance.",
+    "controls": {
+      "LPF": "Darkens both feedback paths at the same cutoff. At 127 the filter is open if LRES and FMOD are 0.",
+      "LRES": "Emphasizes tones near the cutoff. Turn it down if a note keeps ringing or grows louder.",
+      "SR": "85–127 gives 100%, 43–84 gives 50% and 0–42 gives 25%. Lower rates hold samples without interpolation, stretching the tail and lowering its pitch.",
+      "LIM": "Reduces feedback as the tail grows loud. Higher values act sooner. 0 turns it off. Fast peaks can still pass.",
+      "FAMT": "Blends the filtered signal into both feedback paths. 0 bypasses the filter. LIM still works.",
+      "FMOD": "Makes the cutoff drift on both paths together. Turn up for a wider sweep. 0 stops the drift."
+    },
+    "cycleNote": "K2 only. All three fields report the MKI average at 100% SR. Allow for both machines and extra load on K1 when using the filter or LIM."
+  },
   "RVB-M1": {
     "summary": "Left side of the stereo Large Dark program. Use DEC to set the tail length and SIZE for the room scale. Set MIX to 127 with the dry source audible.",
     "setup": "Keep UW R1 empty. Place the source, RVB-M1 and RVB-M2 on consecutive tracks. Pan M1 hard left and M2 hard right at equal levels. Trigger both effects once before the source.",

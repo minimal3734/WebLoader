@@ -274,6 +274,54 @@
       "rvb-h7"
     ]
   },
+  "RVB-K1": {
+    "title": "Moritz Klein Triple Pair Reverb – Master / Left",
+    "type": "Reverb",
+    "keywords": [
+      "moritz klein",
+      "golden ratio",
+      "stereo",
+      "hall",
+      "delay pairs",
+      "rvb-02",
+      "rvb-k1",
+      "rvb-k2",
+      "no UW",
+      "no RAM slot",
+      "ohne RAM-Slot",
+      "rvb-y",
+      "resonant low-pass",
+      "sample rate",
+      "SR",
+      "LPF",
+      "HPF",
+      "feedback"
+    ]
+  },
+  "RVB-K2": {
+    "title": "Moritz Klein Triple Pair Reverb – Filters / Right",
+    "type": "Reverb",
+    "keywords": [
+      "moritz klein",
+      "golden ratio",
+      "stereo",
+      "hall",
+      "delay pairs",
+      "rvb-02",
+      "rvb-k1",
+      "rvb-k2",
+      "no UW",
+      "no RAM slot",
+      "ohne RAM-Slot",
+      "rvb-y",
+      "resonant low-pass",
+      "sample rate",
+      "SR",
+      "LPF",
+      "LRES",
+      "feedback"
+    ]
+  },
   "RVB-M1": {
     "title": "Alesis MIDIVerb I P41 Large Dark – Left",
     "type": "Reverb",
