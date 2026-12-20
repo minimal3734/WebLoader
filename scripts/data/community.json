@@ -231,28 +231,32 @@
     "sha256": "7858ef92a2e7990acc37c00f130a2bec5f7ac6f84f0fbc8c54b0790472375926",
     "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/RAM-BR/RAM-BR_U03.syx",
     "summary": "Rolls the end of a live recording. LEN sizes the fragment, RPT sets the repeat count and STEP changes pitch on each pass.",
-    "setup": "Reserve a free UW RAM slot and select INPT. Let audio accumulate before the first trig. Use GATE to separate the hits and FLUX to introduce reversals."
+    "setup": "Reserve a free UW RAM slot and select INPT. Let audio accumulate before the first trig. Use GATE to separate the hits and FLUX to introduce reversals.",
+    "sampleBankNote": "A fuller bank leaves less RAM for live audio. A shorter recording can change which sounds you hear in the repeats."
   },
   "murdenihcam/RAM-GR": {
     "file": "murdenihcam/RAM-GR_U11-v0.6.syx",
     "sha256": "e6b1d927b794b882e0a7688c83f35f2d2eca1a1a4e786701c037cb7a7f6ba5a8",
     "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/RAM-GR/RAM-GR_U11.syx",
     "summary": "Scatter grains from incoming audio or freeze a short passage and move through it at a different speed.",
-    "setup": "Leave a UW RAM slot free. Start with SCAN at 0 for live delay. Turn it to 64 and trig to hold a position, then move either side to scan."
+    "setup": "Leave a UW RAM slot free. Start with SCAN at 0 for live delay. Turn it to 64 and trig to hold a position, then move either side to scan.",
+    "sampleBankNote": "A fuller bank leaves less RAM for live audio. Grains may draw on a shorter recording, changing the texture as you scan."
   },
   "murdenihcam/RAM-PS": {
     "file": "murdenihcam/RAM-PS_U04-v0.3.syx",
     "sha256": "6990768a1e315aaab1f9da1c3e1e41cbaadd1559bea1914e497415a8f9df4c93",
     "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/RAM-PS/RAM-PS_U04.syx",
     "summary": "Two pitch shifts draw on the same live recording. Offset the voices with PTCH and PTC2 and space them out with DLAY.",
-    "setup": "Leave a UW RAM slot free. Start with a single input and low feedback. MAIN or ALL can capture the return and shift it again."
+    "setup": "Leave a UW RAM slot free. Start with a single input and low feedback. MAIN or ALL can capture the return and shift it again.",
+    "sampleBankNote": "A fuller bank leaves less RAM for the recording shared by both voices. This can change what you hear at longer delay settings."
   },
   "murdenihcam/RAM-ST": {
     "file": "murdenihcam/RAM-ST_U10-v0.5.syx",
     "sha256": "58b9e07fc007c245d408073c6ed31a899b750b2868718cca86f7ef873f8e96ca",
     "url": "https://raw.githubusercontent.com/murdenihcam/murdenihcam-usr-machines/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1/docs/downloads/RAM-ST/RAM-ST_U10.syx",
     "summary": "Stretches a recent recording in short overlapping slices while keeping pitch independent. FLUX varies the splice points.",
-    "setup": "Use a free UW RAM slot. Choose INPT and record in REC before switching to HOLD. Try TIME 42 for half speed or 127 for a freeze."
+    "setup": "Use a free UW RAM slot. Choose INPT and record in REC before switching to HOLD. Try TIME 42 for half speed or 127 for a freeze.",
+    "sampleBankNote": "A fuller bank leaves less RAM for live audio. A shorter recording can change which slices you hear when stretching a phrase."
   },
   "murdenihcam/SMP-CO": {
     "file": "murdenihcam/SMP-CO-v0.4.syx",
@@ -512,7 +516,8 @@
     "sha256": "5dd3b797b8013bfff413fb7cac31bf4323d17bff734bfca8c393668aeec7835c",
     "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-DU-v1.1.syx",
     "summary": "A tape-style echo spills into a reverb chamber. ECHO and VERB balance the two returns.",
-    "setup": "Place after the sources and select their blend with NBAL. Lock TIME between echoes for pitch bends. Keep FDBK low at first."
+    "setup": "Place after the sources and select their blend with NBAL. Lock TIME between echoes for pitch bends. Keep FDBK low at first.",
+    "sampleBankNote": "A fuller bank leaves less UW RAM for this effect. The echoes and reverb can sound different at the same settings."
   },
   "waftlord/NFX-FQ": {
     "file": "waftlord/NFX-FQ-v1.1.syx",
@@ -554,7 +559,8 @@
     "sha256": "205b69a18be857dbc67178a0817f185020f4458fbf7873fa70263e59ff977671",
     "url": "https://wftlrd.uk/machinedrum-usr/downloads/NFX-PC-v1.1.syx",
     "summary": "A delay that follows pitch and can freeze its recording. The motion can come from a nearby track or the return.",
-    "setup": "Select an empty UW slot R1 or R2 with RAM. Record in LIVE before choosing FRZE. Switching the RAM slot clears the recording."
+    "setup": "Select an empty UW slot R1 or R2 with RAM. Record in LIVE before choosing FRZE. Switching the RAM slot clears the recording.",
+    "sampleBankNote": "A fuller bank leaves less room in the selected RAM slot. This can change how much audio you hear when you freeze the delay."
   },
   "waftlord/NFX-RU": {
     "file": "waftlord/NFX-RU-v1.0.syx",

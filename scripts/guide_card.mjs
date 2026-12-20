@@ -28,7 +28,7 @@ function detailedControls(code, info, controls, cycleNote) {
     </aside>`;
 }
 
-export function guideCard({ code, info, author, title, type, summary, setup, controls, cycleNote, version, note }) {
+export function guideCard({ code, info, author, title, type, summary, setup, sampleBankNote, controls, cycleNote, version, note }) {
   const params = author === 'minimal' ? detailedControls(code, info, controls, cycleNote)
     : '<h2>Controls · raw defaults</h2><section>' + info.parameters.map(p =>
       `<div><b>${esc(p.name)}</b><span>${p.default}</span></div>`).join('') + '</section>';
@@ -43,6 +43,9 @@ export function guideCard({ code, info, author, title, type, summary, setup, con
     h1 { margin: 28px 0 20px; font-size: 54px; letter-spacing: -1.5px; line-height: 1.08; text-wrap: balance }
     h2 { font-size: 25px; letter-spacing: 2px; margin: 36px 0 12px; color: #006a59; text-transform: uppercase }
     p { margin: 0; text-wrap: pretty }
+    .sample-bank { margin-top: 26px; padding: 21px 25px; border-left: 7px solid #aa570e; background: #fff0d6 }
+    .sample-bank h2 { margin: 0 0 7px; color: #854007 }
+    .sample-bank p { font-size: 30px; line-height: 1.28 }
     section { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 18px }
     section div { display: flex; justify-content: space-between; padding: 14px; background: #e4eee8;
       font: 32px Consolas, monospace; font-variant-numeric: tabular-nums }
@@ -70,6 +73,9 @@ export function guideCard({ code, info, author, title, type, summary, setup, con
     <h1>${esc(title)}</h1>
     <p>${esc(summary)}</p>
     <h2>Setup</h2><p>${esc(setup)}</p>
+    ${sampleBankNote ? `<div class="sample-bank">
+      <h2>User Sample Bank</h2><p>${esc(sampleBankNote)}</p>
+    </div>` : ''}
     ${params}
     <footer><span>MDS ${esc(info.mdsVersion)} · ${esc(version)}</span>
       <span>${esc(note)}</span></footer>

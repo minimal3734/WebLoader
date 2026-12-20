@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { indexChains } from '../src/chains.ts';
 import { decodeDump, sha256 } from '../src/protocol.ts';
 import { filterMachines, machineLabel, readEntry, type Machine } from '../src/library.ts';
 
@@ -77,6 +78,30 @@ test('All minimal guide controls and DSP declarations match the shipped dumps', 
     assert.deepEqual(machine.parameters, info.parameters);
     assert.ok(Object.values(info.cycles).every(n => Number.isSafeInteger(n) && n > 0));
     if (new Set(Object.values(info.cycles)).size > 1) assert.ok(cycleNote?.trim(), machine.code);
+  }
+});
+
+test('User Sample Bank notes cover UW workspace users and their fixed chains', async () => {
+  const minimal = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
+  const community = JSON.parse(await readFile(new URL('scripts/data/community.json', root), 'utf8'));
+  const affected = new Set<string>();
+  for (const m of machines) {
+    const { data } = await decodeDump(new Uint8Array(await readFile(new URL(m.file, root))));
+    // MDS1 import records: word offset, kind, symbol. Service 11 borrows UW RAM, 12 records into it.
+    const header = new DataView(data.buffer, data.byteOffset, data.byteLength);
+    const start = header.getUint32(48), count = header.getUint16(24);
+    for (let i = 0; i < count; i++) {
+      const offset = start + i * 4;
+      if (data[offset + 2] === 5 && [11, 12].includes(data[offset + 3])) affected.add(m.key);
+    }
+  }
+  for (const members of indexChains(machines).values()) {
+    if (members.some(m => affected.has(m.key))) members.forEach(m => affected.add(m.key));
+  }
+  for (const m of machines) {
+    const guide = m.manufacturer === 'minimal' ? minimal[m.code] : community[m.manufacturer + '/' + m.code];
+    assert.equal(Boolean(guide?.sampleBankNote?.trim()), affected.has(m.key), m.key);
+    if (affected.has(m.key)) assert.ok(guide.summary && guide.setup, m.key);
   }
 });
 

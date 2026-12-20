@@ -25,9 +25,10 @@ try {
     }
     await page.setContent(guideCard({
       code, info, author, ...entries.get(author)[code], summary: record.summary, setup: record.setup,
+      sampleBankNote: record.sampleBankNote,
       version: info.version ? 'Package v' + info.version : 'USR', note: 'Machinedrum WebLoader',
     }));
-    if (await page.evaluate(() => [...document.querySelectorAll('article, header, section div, footer')]
+    if (await page.evaluate(() => [...document.querySelectorAll('article, header, .sample-bank, section div, footer')]
       .some(el => el.scrollWidth > el.clientWidth))) throw new Error('Overflow in ' + key);
     const path = fileURLToPath(new URL(record.file.replace(/\.syx$/, '.png'), library));
     await page.locator('article').screenshot({ path });
