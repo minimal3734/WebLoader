@@ -378,6 +378,9 @@
       "feedback filter",
       "resonanz",
       "hall",
+      "sample rate",
+      "abtastrate",
+      "wet only",
       "loop limiter",
       "jomox alphabase"
     ]

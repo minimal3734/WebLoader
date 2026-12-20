@@ -192,10 +192,10 @@
     "sysex_sha256": "377b9d9e4526b295e8899144934eead4c40b2c5c615693f857c50be22d467aca"
   },
   "RVB-Y1": {
-    "revision": "r0008",
+    "revision": "r0009",
     "slot": 2,
     "certified": false,
-    "sysex_sha256": "8c773a90d69a3df8b79a3b339c8188f447c7fe7a3d389ae97b7de9ad5425603a"
+    "sysex_sha256": "e80001cfc1e0b9ec463390475489120bb5d8bd47b90a478f503f0845e505f2fb"
   },
   "RVB-Y2": {
     "revision": "r0003",

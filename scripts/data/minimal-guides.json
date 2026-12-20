@@ -445,23 +445,23 @@
     "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
   },
   "RVB-Y1": {
-    "summary": "Resonant filters color each pass through the reverb loop. At DECY above 100 the tail can grow. Start with low WET and use LIM on Y2.",
+    "summary": "Resonant filters color each pass through the reverb. This version outputs only the reverb. Mix in the source on its own track. Old DRY locks now change SR.",
     "setup": "MKI UW only. Leave R1 empty. Put the source on T1, RVB-Y1 on T2, RVB-Y2 on T3 and RVB-Y3 on T4.",
     "sampleBankNote": "A fuller bank leaves less space in R1. Shorter delay lines can change the reverb sound even at the same SIZE and PRE settings.",
     "controls": {
-      "INPT": "Feeds the reverb before predelay. Turn down for long or resonant tails without changing the dry level.",
+      "INPT": "Sets the level entering the predelay. Turn it down to let the tail ring out without feeding in more sound.",
       "ALGO": "Changes the space every 16 steps. Choose PLAT, HALL, CLOU, SPAC, METL, CHRD, GRAN or DARK.",
       "SIZE": "Scales the internal delay lengths. Turn slowly for a room change or quickly for a pitch glide.",
       "DECY": "0–99 sets decay time. 100 nearly sustains. From 101 the loop can grow. Start with low WET and use LIM.",
       "DIFF": "Smears separate reflections into a dense wash. Turn down to hear distinct echoes.",
-      "CRSH": "Reduces bit depth on every pass. From 64 it also reduces the sample rate. 0 is off.",
-      "DRY": "Sets direct level. Use 0 to hear only the loop or when the source track is already audible.",
-      "WET": "Sets reverb level. Reduce it to leave headroom for strong resonances and long tails."
+      "CRSH": "Reduces bit depth inside the loop. From 64 it also holds samples for longer on each pass. 0 is off.",
+      "SR": "Sets the entire reverb clock. 85–127 gives 100%, 43–84 gives 50% and 0–42 gives 25%. Slower rates stretch the tail and lower its pitch. Switching is immediate and can click.",
+      "WET": "Sets the reverb output level. 0 silences the output. Start low with long tails or strong resonance."
     },
-    "cycleNote": "Master only. The MKI average uses CRSH off. Resonant filters, spread and crushing can raise the load substantially."
+    "cycleNote": "Master only. All fields show the MKI average at 100% SR with CRSH off. Filters, spread and crushing can more than double the load."
   },
   "RVB-Y2": {
-    "summary": "Set the resonant low-pass and high-pass filters in the feedback loop of RVB-Y1. Use LIM to control peaks as resonance builds.",
+    "summary": "Shape the reverb with resonant filters in the feedback loop. The cutoff ranges below apply at 100% SR on Y1. At 50% or 25% SR, divide both ranges by two or four.",
     "setup": "MKI UW only. Leave R1 empty. Put the source on T1, RVB-Y1 on T2, RVB-Y2 on T3 and RVB-Y3 on T4.",
     "sampleBankNote": "A fuller bank leaves less space in R1 for RVB-Y1. Shorter delay lines can change the reverb sound even with the same filter settings.",
     "controls": {
@@ -477,11 +477,11 @@
     "cycleNote": "MKI average for this control bank alone. Add the master and any other active banks separately."
   },
   "RVB-Y3": {
-    "summary": "Set predelay, early reflections and modulation for RVB-Y1. Use HOLD to sustain the tail.",
+    "summary": "Set predelay, early reflections and modulation for RVB-Y1. At 50% SR on Y1 the times double and modulation runs at half speed. At 25% SR the times quadruple and modulation runs at quarter speed.",
     "setup": "MKI UW only. Leave R1 empty. Put the source on T1, RVB-Y1 on T2, RVB-Y2 on T3 and RVB-Y3 on T4.",
     "sampleBankNote": "A fuller bank leaves less space in R1 for RVB-Y1. This can shorten the maximum predelay and change the sound of the room.",
     "controls": {
-      "PRE": "Delays the first wash of reverb. Up to about 740 ms is available with a full-size R1 buffer.",
+      "PRE": "Delays the first wash of reverb. At 100% SR with a full-size R1 buffer the maximum is about 740 ms.",
       "PRFB": "Feeds the predelay back into itself. Each repeat starts another tail at intervals set by PRE.",
       "ERLY": "Adds early reflections. Below 64 they lead the main onset, above 64 they follow it. 64 is off.",
       "TONE": "Adds damping to each pass. Below 64 it softens treble, above 64 it thins the bass.",

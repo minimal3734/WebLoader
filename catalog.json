@@ -13555,23 +13555,23 @@
     },
     {
       "name": "DEV RVB-Y1",
-      "id": "dev.8cf60efb209200c5306fc17f369",
+      "id": "dev.2b03706e028862d4fd1df117b95",
       "category": "RVB",
       "label": "Y1",
-      "version": "0.8",
+      "version": "0.9",
       "mdsVersion": "1.1",
-      "bytes": 12020,
-      "programWords": 3692,
+      "bytes": 12292,
+      "programWords": 3772,
       "imports": 4,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 21680,
-        "mkiDram": 21680,
-        "mkiSram": 21680
+        "mkii": 21549,
+        "mkiDram": 21549,
+        "mkiSram": 21549
       },
-      "contentId": "395902535763ea26424658942da731ce9aed023a4ce6286297bf31940ec1d201",
-      "sha256": "588ab97e575b9194a1526d0db5887801dc2dd3f0d8828b014be52ac318b71966",
+      "contentId": "87206ecf9cff08a7acd0a8aa8d47c55f6ed37ecdbc48322b57e564b56abb3513",
+      "sha256": "19bd2c33d4c138bd3302a2ee0ea785dae7b2e7f3183c4f8e3d83439c8dab98cb",
       "sprite": [
         0,
         0,
@@ -13644,7 +13644,7 @@
           "max": 127
         },
         {
-          "name": "DRY",
+          "name": "SR",
           "default": 127,
           "min": 0,
           "max": 127
@@ -13662,6 +13662,9 @@
         "feedback filter",
         "resonanz",
         "hall",
+        "sample rate",
+        "abtastrate",
+        "wet only",
         "loop limiter",
         "jomox alphabase"
       ],
@@ -13671,7 +13674,7 @@
       "fileVersion": "",
       "file": "machines/minimal/RVB-Y1.syx",
       "image": "machines/minimal/RVB-Y1.png",
-      "fileHash": "8c773a90d69a3df8b79a3b339c8188f447c7fe7a3d389ae97b7de9ad5425603a",
+      "fileHash": "e80001cfc1e0b9ec463390475489120bb5d8bd47b90a478f503f0845e505f2fb",
       "originalSlot": 2
     },
     {
