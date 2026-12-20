@@ -22,6 +22,10 @@ class Device extends DemoLink {
   }
   reply(p: Packet) {
     if (p.command === CMD.NAK && p.body[0] === CMD.CAP_REQUEST && this.behavior === 'wrong-cap-nak') { super.reply({ ...p, body: new Uint8Array([CMD.CAP_REQUEST, 11, 0, 0]) }); return; }
+    if (this.behavior === 'slot-nak' && p.command === CMD.ACK && p.body[0] === CMD.HEADER) {
+      super.reply({ ...p, command: CMD.NAK, body: new Uint8Array([CMD.HEADER, 10, 0, 0]) });
+      return;
+    }
     if (p.command === CMD.ACK) {
       const key = p.transaction + ':' + p.sequence, count = (this.replies.get(key) ?? 0) + 1; this.replies.set(key, count);
       if (this.behavior === 'lost' && p.body[0] === CMD.DATA && p.sequence === 0 && count === 1) return;
@@ -163,7 +167,7 @@ test('A missing final ACK retries END only and does not duplicate the commit', a
   assert.equal(link.commands().filter(p => p.command === CMD.HEADER).length, 1);
   assert.equal(link.commands().filter(p => p.command === CMD.END).length, 2); assert.equal(link.generation, 2);
 });
-test('Install checks target and kit without persistence, then finishes with the commit ACK', async () => {
+test('Install rechecks the target and finishes with the commit ACK', async () => {
   const { link, session } = await setup(); link.memory.set(3, sample.data);
   session.state!.caps.freeWords = 1000; session.state!.caps.freeBytes = 4000;
   const target = await session.readSlot(3), commits: Commit[] = [];
@@ -174,14 +178,39 @@ test('Install checks target and kit without persistence, then finishes with the 
   assert.equal(link.commands().at(-1)?.command, CMD.END);
   assert.equal(session.state!.caps.freeWords, undefined); assert.equal(session.state!.caps.freeBytes, undefined);
 });
-test('Changed targets and targets in use by the kit send no upload header', async () => {
-  for (const scenario of ['changed', 'in-use']) {
-    const { link, session } = await setup(); link.memory.set(3, sample.data); const target = await session.readSlot(3);
-    if (scenario === 'changed') link.memory.set(3, replacement.data);
-    if (scenario === 'in-use') link.behavior = 'in-use';
-    await assert.rejects(session.install(replacement.data, target, () => {}, () => {}));
-    assert.equal(link.commands().filter(p => p.command === CMD.HEADER).length, 0);
-  }
+test('A slot assigned to the current kit can be replaced without a kit request', async () => {
+  const { link, session } = await setup('in-use');
+  link.memory.set(3, sample.data);
+  const target = await session.readSlot(3), commits: Commit[] = [];
+  link.sent = [];
+  const result = await session.install(replacement.data, target, () => {}, c => commits.push(c));
+  assert.equal(link.sent.some(raw => raw[6] === 83), false);
+  assert.equal(link.commands().filter(p => p.command === CMD.REQUEST).length, 1);
+  assert.deepEqual(commits.map(c => c.slot), [3]);
+  assert.equal(result.info?.sha256, replacement.info.sha256);
+  assert.deepEqual(link.memory.get(3), replacement.data);
+});
+
+test('A changed target still stops installation before the upload header', async () => {
+  const { link, session } = await setup('in-use');
+  link.memory.set(3, sample.data);
+  const target = await session.readSlot(3);
+  link.memory.set(3, replacement.data);
+  await assert.rejects(session.install(replacement.data, target, () => {}, () => {}), /Target contents changed/);
+  assert.equal(link.commands().filter(p => p.command === CMD.HEADER).length, 0);
+});
+
+test('A device slot-in-use NAK stops the transfer without retry or commit', async () => {
+  const { link, session } = await setup('slot-nak');
+  link.memory.set(3, sample.data);
+  const target = await session.readSlot(3), commits: Commit[] = [];
+  await assert.rejects(session.install(replacement.data, target, () => {}, c => commits.push(c)),
+    (error: unknown) => error instanceof Rejected && error.reason === 10 && error.reference === CMD.HEADER);
+  assert.equal(link.commands().filter(p => p.command === CMD.HEADER).length, 1);
+  assert.ok(!link.commands().some(p => p.command === CMD.DATA || p.command === CMD.END));
+  assert.equal(commits.length, 0);
+  assert.deepEqual(link.memory.get(3), sample.data);
+  assert.equal(link.listeners.size, 0);
 });
 test('Install sends no dump after commit, including cancellation after the ACK', async () => {
   const { link, session } = await setup('no-read-after-commit');

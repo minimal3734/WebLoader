@@ -1,4 +1,4 @@
-import { CMD, PREFIX, packet, encodePacket, decodePacket, splitSysex, decodeDump, encodeDump, capabilities, inspectPackage, check, equal, concat, kitModels, hex, view } from './protocol.ts';
+import { CMD, PREFIX, packet, encodePacket, decodePacket, splitSysex, decodeDump, encodeDump, capabilities, inspectPackage, check, equal, concat, hex, view } from './protocol.ts';
 import type { Packet, MachineInfo, Capabilities } from './protocol.ts';
 
 export interface Link { send(bytes: Uint8Array): void; subscribe(receive: (bytes: Uint8Array) => void, failed: (error: Error) => void): () => void }
@@ -170,9 +170,6 @@ export class Session {
       catch (error) { onSlot({ slot, status: 'unknown', source: String(error) }); throw error; }
     }
   }); }
-  async workspace(signal?: AbortSignal) {
-    return this.legacy(md(83, 127, 0), b => starts(b, [...MD, 82]), bytes => ({ bytes, models: kitModels(bytes) }), signal);
-  }
   async prepare(signal?: AbortSignal) {
     for (let i = 0; i < 4; i++) {
       aborted(signal);
@@ -253,8 +250,6 @@ export class Session {
       const revision = await this.identity(signal); check(revision === 'X20', 'Device changed. Reconnect MIDI.');
       const prior = await this.readSlot(target.slot, signal);
       check(prior.status === target.status && (prior.status !== 'occupied' || prior.info?.sha256 === target.info?.sha256), 'Target contents changed. Refresh slots and add the transfer again.');
-      const kit = await this.workspace(signal);
-      check(!kit.models.includes(193 + target.slot), 'The current kit uses this slot. Assign another machine on the device first.');
       check(await this.mdx(signal), 'Enhanced GUI is unavailable.');
       onProgress({ stage: 'Preparing receiver', fraction: 0.06 }); await this.prepare(signal);
       const commit = await this.upload(data, target.slot, onProgress, signal);

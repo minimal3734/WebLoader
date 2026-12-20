@@ -40,10 +40,12 @@ Filters and the list position are preserved. Selecting a machine or adding
 it to the queue does not send it to the device.
 
 The queue works with the bank selected on the Machinedrum. Use **Refresh**
-after changing banks on the device. Before sending, it checks the target
-contents and prevents replacing a machine used by the current kit. Enhanced
-GUI must be available; the loader sends four NO key presses to leave an open
-MACHINE MGR. Retargeting preserves the MDS payload bytes.
+after changing banks on the device. The queue can replace a machine that
+the current kit uses. It checks each target again before sending and stops
+if the slot contents have changed since selection. It does not request
+the current kit. If the device rejects a slot in use (NAK 10), the transfer
+stops. Enhanced GUI must be available. The loader sends four NO key presses
+to leave an open MACHINE MGR. Retargeting preserves the MDS payload bytes.
 
 The queue clears automatically once the device confirms every machine.
 Completed transfers remain in the session log. If a transfer fails or you
