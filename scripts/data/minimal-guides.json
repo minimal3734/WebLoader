@@ -320,7 +320,7 @@
   },
   "RVB-D1": {
     "summary": "D1 turns one mono track into a stereo plate reverb and plays the left channel. D2 plays the right channel and shapes the feedback. Leave the source audible and set MIX to 127 for a parallel return.",
-    "setup": "Use both r0006 machines on MDX X.20-C UW. Place the source, RVB-D1 and RVB-D2 on consecutive tracks. Trigger both effects once before the source and keep them active.",
+    "setup": "Use D1 r0007 with D2 r0006 on MDX X.20-C UW. Place the source, RVB-D1 and RVB-D2 on consecutive tracks. Trigger both effects once before the source and keep them active.",
     "sampleBankNote": "Reserve UW RAM slot R1 for this pair. R2 stays free. A full sample bank can leave too little room in R1. If R1 is unavailable or too small, only the dry share of MIX remains. At MIX 127 both returns fall silent.",
     "controls": {
       "MIX": "Blends the direct sound at 0 with reverb alone at 127. D1 reads the source before its track effects.",
@@ -330,13 +330,13 @@
       "LPF": "Cuts highs at the input. Raise it for a brighter attack. 108 matches the original bandwidth setting.",
       "DAMP": "Removes more highs on each pass through the loop. 0 leaves the tail bright. 6 matches the original damping.",
       "PRED": "Delays the reverb onset by up to 180 ms at full rate. 32 gives about 11 ms.",
-      "DECY": "Sets feedback per stage. 64 gives 75%, 120 gives 100% and 127 gives 110%. Above 120 the tail can grow and clip. Start with both returns low."
+      "DECY": "Sets feedback per stage. 64 gives 75% and 120 gives 100%. Use 125 for 110%, 126 for 115% and 127 for 120%. For the old maximum, change locks from 127 to 125. Keep both returns low as the tail can grow and clip."
     },
     "cycleNote": "D1 only. All three fields show the MKI average with freeze, crusher and loop filter off. Allow extra load for BITS and FAMT on D2."
   },
   "RVB-D2": {
     "summary": "D2 plays the right channel and controls both sides of the plate. For a ringing tail, try CUT 64, RES 96 and FAMT 80 with DECY 64 on D1. Start with both returns low.",
-    "setup": "Use both r0006 machines on MDX X.20-C UW. Place the source, RVB-D1 and RVB-D2 on consecutive tracks. Trigger both effects once before the source and keep them active. D2 alone is silent.",
+    "setup": "Use D1 r0007 with D2 r0006 on MDX X.20-C UW. Place the source, RVB-D1 and RVB-D2 on consecutive tracks. Trigger both effects once before the source and keep them active. D2 alone is silent.",
     "sampleBankNote": "Reserve UW RAM slot R1 for this pair. R2 stays free. A full sample bank can leave too little room in R1. If R1 is unavailable or too small, only the dry share of MIX remains. At MIX 127 both returns fall silent.",
     "controls": {
       "DIFF": "Sets input and loop diffusion together. 64 restores the three original values of 0.75, 0.625 and 0.70.",

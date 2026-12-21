@@ -150,10 +150,13 @@ test('RVB-D ships the matching stereo pair with UW setup and its license', async
   const { minimal_mdlab: { dattorro_license: license } } = JSON.parse(await readFile(new URL('toolchain.lock.json', root), 'utf8'));
   assert.equal(await sha256(await readFile(new URL(license.path, root))), license.sha256);
   const pair = machines.filter(m => m.manufacturer === 'minimal' && /^RVB-D[12]$/.test(m.code));
-  assert.deepEqual(pair.map(m => pins[m.code].revision), ['r0006', 'r0006']);
+  assert.deepEqual(pair.map(m => pins[m.code].revision), ['r0007', 'r0006']);
+  assert.deepEqual(pair.map(m => m.version), ['0.7', '0.6']);
+  assert.match(guides['RVB-D1'].controls.DECY, /110%.*115%.*120%/);
   assert.deepEqual(pair.map(m => m.originalSlot), [11, 12]);
   assert.deepEqual(pair.map(m => m.cycles.mkiDram), [16234, 636]);
   for (const m of pair) {
+    assert.match(guides[m.code].setup, /D1 r0007 with D2 r0006/);
     assert.match(guides[m.code].setup, /source, RVB-D1 and RVB-D2 on consecutive tracks/);
     assert.match(guides[m.code].sampleBankNote, /R1.*R2 stays free.*MIX 127/);
     assert.match(reverbOutput(m.manufacturer, m.code)!.guide, /D1 hard left.*D2 hard right.*WDTH/);

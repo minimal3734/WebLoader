@@ -12590,10 +12590,10 @@
     },
     {
       "name": "DEV RVB-D1",
-      "id": "dev.0a0b44cc72928b608f6e62be834",
+      "id": "dev.a81345c5754299f60e8ca423c7e",
       "category": "RVB",
       "label": "D1",
-      "version": "0.6",
+      "version": "0.7",
       "mdsVersion": "1.1",
       "bytes": 10120,
       "programWords": 3073,
@@ -12605,8 +12605,8 @@
         "mkiDram": 16234,
         "mkiSram": 16234
       },
-      "contentId": "ead902ea51cd30f3b0c29654dac2e56a18b7ec30b0951d9d627babbebcadce3e",
-      "sha256": "6ff5caee8897708b89851a75118a8a6e989d87140f1a0773db9aed46cdc98cd2",
+      "contentId": "071faf4d2ebc07ce4ce6756a991ee650973f90ae115c08ad427b98ad4f8ed3d1",
+      "sha256": "eaf03c39f614809305a9c51463c20a5dae34b3843b18933070043078737000bf",
       "sprite": [
         0,
         0,
@@ -12719,7 +12719,7 @@
       "fileVersion": "",
       "file": "machines/minimal/RVB-D1.syx",
       "image": "machines/minimal/RVB-D1.png",
-      "fileHash": "bed36a30d5655d3567e8b5659b074fb1772c77b23115d4c5ca68fcf0fabe68a6",
+      "fileHash": "8eb570f2b943273abdbd902d0b1e94f0adafe741dc0a0d22951f0226ff5287db",
       "originalSlot": 11
     },
     {

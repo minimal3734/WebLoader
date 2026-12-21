@@ -27,7 +27,11 @@ independent. Select a different free slot for each machine you intend to use.
 | Modular Reverb | Source → RVB-X1 through RVB-X6 in order |
 | Resonant Loop Reverb | Source → RVB-Y1 mono → RVB-Y2 left → RVB-Y3 right |
 
-**RVB-D stereo** uses [D1](RVB-D1.png) and [D2](RVB-D2.png) r0006 together.
+**RVB-D stereo** uses [D1 r0007](RVB-D1.png) with [D2 r0006](RVB-D2.png).
+If both machines are at r0006, only D1 needs updating. DECY 0–124 is unchanged.
+Steps 125, 126 and 127 now give 110%, 115% and 120% feedback per stage.
+Check old kits and parameter locks. Use 125 for the previous maximum.
+
 Reserve UW RAM slot R1 for the pair. Keep it clear of recordings and other
 machines. R2 stays free. If R1 is unavailable or the User Sample Bank leaves
 too little room, both returns fall silent at MIX 127. Pan D1 hard left and D2
