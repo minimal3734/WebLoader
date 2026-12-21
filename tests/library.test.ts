@@ -130,6 +130,20 @@ test('All reverb cards explain the return and the matching stereo setup', () => 
   }
 });
 
+test('RVB-K ships the matching stereo pair with optional delay modulation', async () => {
+  const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
+  const pins = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
+  const pair = machines.filter(m => m.manufacturer === 'minimal' && m.code.startsWith('RVB-K'));
+  assert.deepEqual(pair.map(m => pins[m.code].revision), ['r0004', 'r0005']);
+  assert.deepEqual(pair.map(m => m.cycles.mkiDram), [11424, 5950]);
+  assert.deepEqual(pair[1].parameters.slice(6).map(p => [p.name, p.default]), [['RATE', 24], ['DPTH', 0]]);
+  for (const m of pair) {
+    assert.equal(m.parameters.length, 8);
+    assert.match(guides[m.code].setup, /K1 r0004 and K2 r0005/);
+    assert.match(reverbOutput(m.manufacturer, m.code)!.guide, /K1 left and K2 right/);
+  }
+});
+
 test('All three RVB-Y guides describe the matching stereo revision set', async () => {
   const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
   const pins = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));

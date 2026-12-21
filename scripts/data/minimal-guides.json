@@ -319,11 +319,11 @@
     "cycleNote": "MKI average with HAZE and HOLD off. Enabling them can increase the load."
   },
   "RVB-K1": {
-    "summary": "Three coupled delay pairs turn one mono source into a stereo reverb. K1 shapes the room and plays the left channel. K2 controls the clock and feedback filter.",
+    "summary": "Three coupled delay pairs turn a mono source into stereo reverb. K1 shapes the room and plays the left channel. RATE and DPTH on K2 move the main pair together.",
     "trackMemoryNote": "All six delays fit in the two tracks’ own memory. R1 and R2 stay free. Filling the User Sample Bank leaves the delay times unchanged.",
-    "setup": "Place the source, RVB-K1 and RVB-K2 on consecutive tracks. Trigger both effects once. Leave MIX at 127 to blend in the source on its own track.",
+    "setup": "Load K1 r0004 and K2 r0005 together. Place the source, K1 and K2 on consecutive tracks. Trigger both effects once. Set MIX to 127 to blend in the source on its own track.",
     "controls": {
-      "SIZE": "Sets the longest delay from 17 to 61 ms at full rate. Moving SIZE bends the pitch of the tail.",
+      "SIZE": "Sets the longest delay from 17 to 61 ms at full rate. Modulation on K2 shortens both main delays from this setting.",
       "DECY": "Raises feedback for a longer tail. Large rooms ring longer at the same setting.",
       "TONE": "Tilts the input around 700 Hz at full rate. Below 64 is darker, above 64 brighter.",
       "MIX": "Blends the direct sound at 0 with reverb alone at 127. SR on K2 also affects the direct sound here.",
@@ -332,21 +332,23 @@
       "DIFF": "Sends more energy into the shorter delays. At 64 the two paths share it equally before modulation.",
       "WDTH": "Sets stereo width. 0 gives mono and 127 separates the two reverb taps fully."
     },
-    "cycleNote": "K1 only. All three fields report the MKI average at 100% SR with the filter and LIM off. Enabling them on K2 increases the load on K1."
+    "cycleNote": "K1 only. All fields show the MKI average at 100% SR with DPTH, filter and LIM off. Enabling these on K2 increases the load on K1."
   },
   "RVB-K2": {
-    "summary": "K2 plays the right channel and runs four of the six delays. Use SR to slow the whole stereo reverb, even while the tail is ringing.",
+    "summary": "K2 plays the right channel and runs four of the six delays. Use RATE and DPTH to bend the pitch of the tail while keeping the main delays in the golden ratio.",
     "trackMemoryNote": "All six delays fit in the two tracks’ own memory. R1 and R2 stay free. Filling the User Sample Bank leaves the delay times unchanged.",
-    "setup": "Place the source, RVB-K1 and RVB-K2 on consecutive tracks. Trigger both effects once. Start quietly when using resonance.",
+    "setup": "Load K1 r0004 and K2 r0005 together. Place the source, K1 and K2 on consecutive tracks. Trigger both effects once. Try RATE 48 and DPTH 36 for a gentle shimmer.",
     "controls": {
       "LPF": "Darkens both feedback paths at the same cutoff. At 127 the filter is open if LRES and FMOD are 0.",
       "LRES": "Emphasizes tones near the cutoff. Turn it down if a note keeps ringing or grows louder.",
       "SR": "85–127 gives 100%, 43–84 gives 50% and 0–42 gives 25%. Lower rates hold samples without interpolation, stretching the tail and lowering its pitch.",
       "LIM": "Reduces feedback as the tail grows loud. Higher values act sooner. 0 turns it off. Fast peaks can still pass.",
       "FAMT": "Blends the filtered signal into both feedback paths. 0 bypasses the filter. LIM still works.",
-      "FMOD": "Makes the cutoff drift on both paths together. Turn up for a wider sweep. 0 stops the drift."
+      "FMOD": "Moves the low-pass cutoff on both paths together. Turn up for a wider sweep. 0 stops the filter drift.",
+      "RATE": "Sets the speed of the delay modulation from 0.05 to 5.91 Hz at full SR. Half or quarter SR slows the sweep by the same factor.",
+      "DPTH": "0 keeps the previous sound. At 64 the main delays shorten by up to 10%, at 127 by up to 39.4%. Higher values give a stronger pitch sweep."
     },
-    "cycleNote": "K2 only. All three fields report the MKI average at 100% SR. Allow for both machines and extra load on K1 when using the filter or LIM."
+    "cycleNote": "K2 only. All fields show the MKI average at 100% SR with DPTH, filter and LIM off. Count both machines when checking DSP load. Peaks can be higher."
   },
   "RVB-M1": {
     "summary": "Left side of the stereo Large Dark program. Use DEC to set the tail length and SIZE for the room scale. Set MIX to 127 with the dry source audible.",

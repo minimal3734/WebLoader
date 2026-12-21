@@ -38,7 +38,10 @@ Pan the return left and the decorrelator right at equal levels.
 **RVB-K needs no RAM slot.** Its six delays use the memory of the two
 effect tracks. R1 and R2 stay free, and the User Sample Bank has no
 effect on the delay times. Pan K1 left and K2 right at equal levels.
-Use SR on K2 to switch both channels between 100%, 50% and 25%.
+Load K1 r0004 and K2 r0005 together for delay modulation. RATE and DPTH
+on K2 move the two main delays together. Try RATE 48 and DPTH 36 for
+a gentle shimmer. DPTH 0 preserves the previous sound. SR switches
+the whole stereo reverb between 100%, 50% and 25% speed.
 
 RVB-01 through RVB-08 are independent reverbs. Check each description for
 UW RAM requirements. Keep the requested RAM slots free of recordings and

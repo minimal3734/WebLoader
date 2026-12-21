@@ -144,16 +144,16 @@
     "sysex_sha256": "5e7a39861abfcb7f6df667fb0410f87082bab1ed947a0c7e23aa4b472387a05a"
   },
   "RVB-K1": {
-    "revision": "r0003",
+    "revision": "r0004",
     "slot": 7,
     "certified": false,
-    "sysex_sha256": "110b6c5dfb6ac27bdd2ea3a67b9d0a62aedf89677231988e8c04496d7adf5702"
+    "sysex_sha256": "c2a14d72bfe60e395224746891d42b215200fdbf811b6f84ad1594def82913af"
   },
   "RVB-K2": {
-    "revision": "r0004",
+    "revision": "r0005",
     "slot": 8,
     "certified": false,
-    "sysex_sha256": "b22273e8edda4ddf603583c0ccc7ed37660ef99aef5071a26e65a97c9c68a936"
+    "sysex_sha256": "7752e38b648664e2af7ce5c71917be4bba491a4378224a3265257b5d9dc1c6b0"
   },
   "RVB-M1": {
     "revision": "r0011",

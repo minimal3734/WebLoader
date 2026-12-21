@@ -12590,23 +12590,23 @@
     },
     {
       "name": "DEV RVB-K1",
-      "id": "dev.75501f004252d60240bd1bfe0c2",
+      "id": "dev.118700cb0448661628d44b68ca5",
       "category": "RVB",
       "label": "K1",
-      "version": "0.3",
+      "version": "0.4",
       "mdsVersion": "1.1",
-      "bytes": 4220,
-      "programWords": 1224,
+      "bytes": 4568,
+      "programWords": 1335,
       "imports": 2,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 10959,
-        "mkiDram": 10959,
-        "mkiSram": 10959
+        "mkii": 11424,
+        "mkiDram": 11424,
+        "mkiSram": 11424
       },
-      "contentId": "c1fb3b6c69695a8522b2679a693f61909460420219d8e7649585607ad037a758",
-      "sha256": "0248587d9c2e215b6c860d2727441e1e3d1ab46608981864260378cb8f4eab7d",
+      "contentId": "7687293d4d804a6a4c6ff4ef950fb2ecbe835b925cf7ed7431a577e53d9db7f8",
+      "sha256": "babcc51dd14815b00409d4b12e69a294bf8a0c9c11d78fd402f60ad7cbc92e7d",
       "sprite": [
         0,
         0,
@@ -12699,6 +12699,8 @@
         "stereo",
         "hall",
         "delay pairs",
+        "delay modulation",
+        "LFO",
         "rvb-02",
         "rvb-k1",
         "rvb-k2",
@@ -12719,28 +12721,28 @@
       "fileVersion": "",
       "file": "machines/minimal/RVB-K1.syx",
       "image": "machines/minimal/RVB-K1.png",
-      "fileHash": "110b6c5dfb6ac27bdd2ea3a67b9d0a62aedf89677231988e8c04496d7adf5702",
+      "fileHash": "c2a14d72bfe60e395224746891d42b215200fdbf811b6f84ad1594def82913af",
       "originalSlot": 7
     },
     {
       "name": "DEV RVB-K2",
-      "id": "dev.827cc5551ca2dd5d6e7cf883e01",
+      "id": "dev.e130b448522a7134391c07ad359",
       "category": "RVB",
       "label": "K2",
-      "version": "0.4",
+      "version": "0.5",
       "mdsVersion": "1.1",
-      "bytes": 2048,
-      "programWords": 513,
+      "bytes": 2088,
+      "programWords": 524,
       "imports": 2,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 5844,
-        "mkiDram": 5844,
-        "mkiSram": 5844
+        "mkii": 5950,
+        "mkiDram": 5950,
+        "mkiSram": 5950
       },
-      "contentId": "6370191e9a7d9751c1538ac5202b80f49487d4ff413907df5ab675bc20d9cd8b",
-      "sha256": "623bcbfbc22363c4e82d0c1d5b1ca690064f53f657a98a422c97ae04d516a119",
+      "contentId": "55a06107fab72ef5eb4a4a552e0dd11f707d5993aa7ba9ffd4592357503606e7",
+      "sha256": "b2669b673652ba04b9fc87a3eb50659421e97903155d03da80c7024601532425",
       "sprite": [
         0,
         0,
@@ -12811,6 +12813,18 @@
           "default": 0,
           "min": 0,
           "max": 127
+        },
+        {
+          "name": "RATE",
+          "default": 24,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DPTH",
+          "default": 0,
+          "min": 0,
+          "max": 127
         }
       ],
       "title": "Moritz Klein Triple Pair Reverb – Filters / Right",
@@ -12821,6 +12835,8 @@
         "stereo",
         "hall",
         "delay pairs",
+        "delay modulation",
+        "LFO",
         "rvb-02",
         "rvb-k1",
         "rvb-k2",
@@ -12841,7 +12857,7 @@
       "fileVersion": "",
       "file": "machines/minimal/RVB-K2.syx",
       "image": "machines/minimal/RVB-K2.png",
-      "fileHash": "b22273e8edda4ddf603583c0ccc7ed37660ef99aef5071a26e65a97c9c68a936",
+      "fileHash": "7752e38b648664e2af7ce5c71917be4bba491a4378224a3265257b5d9dc1c6b0",
       "originalSlot": 8
     },
     {
