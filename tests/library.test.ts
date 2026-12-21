@@ -45,7 +45,7 @@ test('The minimal catalog contains the active MDLab snapshot with its original d
   const local = filterMachines(machines, { manufacturer: 'minimal' });
   const snapshots = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
   const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
-  assert.equal(local.length, 41);
+  assert.equal(local.length, 43);
   assert.deepEqual(local.map(m => m.code), Object.keys(snapshots).sort());
   assert.deepEqual(Object.keys(guides).sort(), Object.keys(snapshots).sort());
   for (const code of ['NOI-05', 'NFX-DC', 'NFX-OT', 'RVB-MR', 'RVB-XA', 'RVB-XB']) {
@@ -119,7 +119,7 @@ test('All reverb cards explain the return and the matching stereo setup', () => 
       continue;
     }
     assert.ok(output, m.key);
-    const stereo = m.manufacturer === 'minimal' && /^RVB-[KMY]/.test(m.code);
+    const stereo = m.manufacturer === 'minimal' && /^RVB-[DKMY]/.test(m.code);
     assert.equal(output.mode, stereo ? 'Stereo' : 'Mono', m.key);
     assert.ok(codes(output.mode + ' ' + m.code).includes(m.code), m.key);
     for (const text of [output.hint, output.guide]) {
@@ -144,6 +144,22 @@ test('RVB-K ships the matching stereo pair with optional delay modulation', asyn
   }
 });
 
+test('RVB-D ships the matching stereo pair with UW setup and its license', async () => {
+  const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
+  const pins = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
+  const { minimal_mdlab: { dattorro_license: license } } = JSON.parse(await readFile(new URL('toolchain.lock.json', root), 'utf8'));
+  assert.equal(await sha256(await readFile(new URL(license.path, root))), license.sha256);
+  const pair = machines.filter(m => m.manufacturer === 'minimal' && /^RVB-D[12]$/.test(m.code));
+  assert.deepEqual(pair.map(m => pins[m.code].revision), ['r0006', 'r0006']);
+  assert.deepEqual(pair.map(m => m.originalSlot), [11, 12]);
+  assert.deepEqual(pair.map(m => m.cycles.mkiDram), [16234, 636]);
+  for (const m of pair) {
+    assert.match(guides[m.code].setup, /source, RVB-D1 and RVB-D2 on consecutive tracks/);
+    assert.match(guides[m.code].sampleBankNote, /R1.*R2 stays free.*MIX 127/);
+    assert.match(reverbOutput(m.manufacturer, m.code)!.guide, /D1 hard left.*D2 hard right.*WDTH/);
+  }
+});
+
 test('All three RVB-Y guides describe the matching stereo revision set', async () => {
   const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
   const pins = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
@@ -165,6 +181,7 @@ test('MDLab adaptations can be found by original name, alias or chain', () => {
   assert.deepEqual(codes('xaoc odessa'), ['SYN-OD']);
   assert.deepEqual(codes('endorphin.es pacific'), ['RVB-08']);
   assert.deepEqual(codes('Moritz Klein Triple Pair'), ['RVB-K1', 'RVB-K2']);
+  assert.deepEqual(codes('Dattorro stereo R1'), ['RVB-D1', 'RVB-D2']);
   assert.deepEqual(codes('no RAM slot'), ['RVB-K1', 'RVB-K2']);
   assert.deepEqual(codes('ohne RAM-Slot'), ['RVB-K1', 'RVB-K2']);
   assert.deepEqual(codes('Alesis MIDIVerb P41'), ['RVB-M1', 'RVB-M2']);

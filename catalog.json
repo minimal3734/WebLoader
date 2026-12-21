@@ -12589,6 +12589,268 @@
       "originalSlot": 1
     },
     {
+      "name": "DEV RVB-D1",
+      "id": "dev.0a0b44cc72928b608f6e62be834",
+      "category": "RVB",
+      "label": "D1",
+      "version": "0.6",
+      "mdsVersion": "1.1",
+      "bytes": 10120,
+      "programWords": 3073,
+      "imports": 4,
+      "xWords": 64,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 16234,
+        "mkiDram": 16234,
+        "mkiSram": 16234
+      },
+      "contentId": "ead902ea51cd30f3b0c29654dac2e56a18b7ec30b0951d9d627babbebcadce3e",
+      "sha256": "6ff5caee8897708b89851a75118a8a6e989d87140f1a0773db9aed46cdc98cd2",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "MIX",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "WDTH",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SIZE",
+          "default": 32,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "HPF",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LPF",
+          "default": 108,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DAMP",
+          "default": 6,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PRED",
+          "default": 32,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DECY",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "el-visio Dattorro Stereo Plate – Master / Left",
+      "type": "Reverb",
+      "keywords": [
+        "Jon Dattorro",
+        "Pauli Pölkki",
+        "dattorro-verb",
+        "plate",
+        "Plattenhall",
+        "stereo",
+        "freeze",
+        "sample rate",
+        "SR",
+        "feedback bitcrusher",
+        "BITS",
+        "resonant lowpass",
+        "Tiefpass",
+        "FAMT",
+        "UW",
+        "R1",
+        "RVB-D1",
+        "RVB-D2"
+      ],
+      "code": "RVB-D1",
+      "key": "minimal/RVB-D1.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-D1.syx",
+      "image": "machines/minimal/RVB-D1.png",
+      "fileHash": "bed36a30d5655d3567e8b5659b074fb1772c77b23115d4c5ca68fcf0fabe68a6",
+      "originalSlot": 11
+    },
+    {
+      "name": "DEV RVB-D2",
+      "id": "dev.34a82c61ed79287e56331339742",
+      "category": "RVB",
+      "label": "D2",
+      "version": "0.6",
+      "mdsVersion": "1.1",
+      "bytes": 904,
+      "programWords": 95,
+      "imports": 1,
+      "xWords": 36,
+      "yWords": 9,
+      "cycles": {
+        "mkii": 636,
+        "mkiDram": 636,
+        "mkiSram": 636
+      },
+      "contentId": "87916fefff832576b75bca3a0dc36ba8131be9da54317d9068b4ffa0446d6054",
+      "sha256": "72b2c10c850a0af8f32cb38926c20fb560274134214ce7806167bf33ed7bb40e",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "DIFF",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FRZ",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SR",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "BITS",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "CUT",
+          "default": 80,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RES",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FAMT",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "el-visio Dattorro Stereo Plate – Controls, Bitcrusher and Resonant Filter / Right",
+      "type": "Reverb",
+      "keywords": [
+        "Jon Dattorro",
+        "Pauli Pölkki",
+        "dattorro-verb",
+        "plate",
+        "Plattenhall",
+        "stereo",
+        "freeze",
+        "sample rate",
+        "SR",
+        "feedback bitcrusher",
+        "BITS",
+        "resonant lowpass",
+        "Tiefpass",
+        "FAMT",
+        "UW",
+        "R1",
+        "RVB-D1",
+        "RVB-D2"
+      ],
+      "code": "RVB-D2",
+      "key": "minimal/RVB-D2.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/RVB-D2.syx",
+      "image": "machines/minimal/RVB-D2.png",
+      "fileHash": "ec7b86e5f0a0c37982c70794764901943998b179947429a7626e8a65b62fecd2",
+      "originalSlot": 12
+    },
+    {
       "name": "DEV RVB-K1",
       "id": "dev.118700cb0448661628d44b68ca5",
       "category": "RVB",

@@ -71,6 +71,7 @@ def import_machines(lab):
         refs['minimal/' + code + '.syx'] = dict(hash=info['sha256'], contentId=info['content_id'], words=info['program_words'])
 
     files['RVB-05.LICENSE.txt'] = (lab / 'machines/rvb-05/src/LICENSE-Mutable.txt').read_bytes()
+    files['RVB-D1.LICENSE.txt'] = (lab / 'machines/rvb-d1/src/LICENSE-dattorro.txt').read_bytes()
     # Do not silently overwrite an edited machine or mix older files into the snapshot.
     for path in OUT.glob('*.syx'):
         if files.get(path.name) != path.read_bytes():
@@ -95,6 +96,7 @@ def import_machines(lab):
         'metadata': pin('machines/minimal/library.json'),
         'guides': pin('scripts/data/minimal-guides.json'),
         'license': pin('machines/minimal/RVB-05.LICENSE.txt'),
+        'dattorro_license': pin('machines/minimal/RVB-D1.LICENSE.txt'),
         'generators': ['scripts/import_mdlab.py', 'scripts/render_minimal.mjs'],
         'card_tools': {'playwright': '1.62.1', 'chrome': '159.0.8154.113', 'fonts': 'Windows Arial and Consolas'},
     }

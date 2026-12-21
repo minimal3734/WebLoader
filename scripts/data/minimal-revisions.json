@@ -143,6 +143,18 @@
     "certified": false,
     "sysex_sha256": "5e7a39861abfcb7f6df667fb0410f87082bab1ed947a0c7e23aa4b472387a05a"
   },
+  "RVB-D1": {
+    "revision": "r0006",
+    "slot": 11,
+    "certified": false,
+    "sysex_sha256": "bed36a30d5655d3567e8b5659b074fb1772c77b23115d4c5ca68fcf0fabe68a6"
+  },
+  "RVB-D2": {
+    "revision": "r0006",
+    "slot": 12,
+    "certified": false,
+    "sysex_sha256": "ec7b86e5f0a0c37982c70794764901943998b179947429a7626e8a65b62fecd2"
+  },
   "RVB-K1": {
     "revision": "r0004",
     "slot": 7,

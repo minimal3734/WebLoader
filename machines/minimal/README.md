@@ -1,6 +1,6 @@
 # minimal · MDLab
 
-This set contains 41 MDS 1.1 User Machines for MDX X.20-C. Choose
+This set contains 43 MDS 1.1 User Machines for MDX X.20-C. Choose
 **minimal** under **Author** or search by title, original module, keyword
 or MD code. Open a card for setup and a row for each knob. The small
 numbers below the knob name give its raw range. **Start** shows the raw
@@ -21,10 +21,19 @@ independent. Select a different free slot for each machine you intend to use.
 | --- | --- |
 | Hikari Monos CV | NOI-H1 voice → NOI-H2 filter controls |
 | Noise Texture Synth | NOI-T1 voice → NOI-T2 controls |
+| el-visio Dattorro Stereo Plate | Source → RVB-D1 left → RVB-D2 right |
 | Moritz Klein Triple Pair Reverb | Source → RVB-K1 left → RVB-K2 right |
 | Alesis MIDIVerb I P41 Large Dark | Source → RVB-M1 left → RVB-M2 right |
 | Modular Reverb | Source → RVB-X1 through RVB-X6 in order |
 | Resonant Loop Reverb | Source → RVB-Y1 mono → RVB-Y2 left → RVB-Y3 right |
+
+**RVB-D stereo** uses [D1](RVB-D1.png) and [D2](RVB-D2.png) r0006 together.
+Reserve UW RAM slot R1 for the pair. Keep it clear of recordings and other
+machines. R2 stays free. If R1 is unavailable or the User Sample Bank leaves
+too little room, both returns fall silent at MIX 127. Pan D1 hard left and D2
+hard right at equal levels. Trigger both once before the source and keep them
+active. Use WDTH on D1 to narrow the image. Start with low return levels,
+as high RES or DECY above 120 can make the tail grow.
 
 **RVB-Y stereo** uses Y1 r0010, Y2 r0004 and Y3 r0003 together. Leave R1
 free. With the source on T1, set T2 LEVEL to 0 and keep all three effects
@@ -54,8 +63,8 @@ Loading the machine itself leaves the samples unchanged.
 
 These are development builds. The current NOI-03 is the r0007
 noise gate test. NOI-04 r0005 passed MDLab DSP certification. The other
-40 entries are Quick builds. DSP checks do not establish firmware or
-hardware compatibility. For 39 machines, MDLab reports the measured
+42 entries are Quick builds. DSP checks do not establish firmware or
+hardware compatibility. For 41 machines, MDLab reports the measured
 MKI mean in all three cycle fields. Peak load can be higher, especially
 with additional voices and effects. NOI-03 and NOI-04 retain their separate
 cycle fields. Back up affected slots before testing on hardware.
@@ -82,3 +91,4 @@ npm test
 The standard site build uses the existing PNGs and SysEx files. It does
 not need MDLab, Python, Playwright or Chrome. The RVB-05 package includes
 the [Mutable Instruments MIT notice](RVB-05.LICENSE.txt).
+RVB-D1 and RVB-D2 share the [dattorro-verb MIT notice](RVB-D1.LICENSE.txt).

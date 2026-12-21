@@ -318,6 +318,37 @@
     },
     "cycleNote": "MKI average with HAZE and HOLD off. Enabling them can increase the load."
   },
+  "RVB-D1": {
+    "summary": "D1 turns one mono track into a stereo plate reverb and plays the left channel. D2 plays the right channel and shapes the feedback. Leave the source audible and set MIX to 127 for a parallel return.",
+    "setup": "Use both r0006 machines on MDX X.20-C UW. Place the source, RVB-D1 and RVB-D2 on consecutive tracks. Trigger both effects once before the source and keep them active.",
+    "sampleBankNote": "Reserve UW RAM slot R1 for this pair. R2 stays free. A full sample bank can leave too little room in R1. If R1 is unavailable or too small, only the dry share of MIX remains. At MIX 127 both returns fall silent.",
+    "controls": {
+      "MIX": "Blends the direct sound at 0 with reverb alone at 127. D1 reads the source before its track effects.",
+      "WDTH": "Spreads the 14 reverb taps across the two channels. 0 gives mono and 127 gives full width.",
+      "SIZE": "Scales the delays and tail length. At full rate, 32 uses the el-visio sample counts and 64 matches Dattorro’s timings.",
+      "HPF": "Cuts bass before it enters the plate. 0 bypasses the filter. At full rate, 64 is about 200 Hz.",
+      "LPF": "Cuts highs at the input. Raise it for a brighter attack. 108 matches the original bandwidth setting.",
+      "DAMP": "Removes more highs on each pass through the loop. 0 leaves the tail bright. 6 matches the original damping.",
+      "PRED": "Delays the reverb onset by up to 180 ms at full rate. 32 gives about 11 ms.",
+      "DECY": "Sets feedback per stage. 64 gives 75%, 120 gives 100% and 127 gives 110%. Above 120 the tail can grow and clip. Start with both returns low."
+    },
+    "cycleNote": "D1 only. All three fields show the MKI average with freeze, crusher and loop filter off. Allow extra load for BITS and FAMT on D2."
+  },
+  "RVB-D2": {
+    "summary": "D2 plays the right channel and controls both sides of the plate. For a ringing tail, try CUT 64, RES 96 and FAMT 80 with DECY 64 on D1. Start with both returns low.",
+    "setup": "Use both r0006 machines on MDX X.20-C UW. Place the source, RVB-D1 and RVB-D2 on consecutive tracks. Trigger both effects once before the source and keep them active. D2 alone is silent.",
+    "sampleBankNote": "Reserve UW RAM slot R1 for this pair. R2 stays free. A full sample bank can leave too little room in R1. If R1 is unavailable or too small, only the dry share of MIX remains. At MIX 127 both returns fall silent.",
+    "controls": {
+      "DIFF": "Sets input and loop diffusion together. 64 restores the three original values of 0.75, 0.625 and 0.70.",
+      "FRZ": "At 64 and above, holds the tail, closes the reverb input and pauses the crusher and loop filter. Lower it to release.",
+      "SR": "Clocks the entire effect, including MIX. 0–42 gives 25%, 43–84 gives 50% and 85–127 gives 100%. Halving the rate doubles the tail length and drops its pitch one octave.",
+      "BITS": "Crushes the feedback on each pass. 0–3 is off. Try 64 for 16 bits, 96 for 8 bits or 122–127 for 1 bit.",
+      "CUT": "Tunes the 12 dB/octave low-pass in the loop. At full rate, 64 is 1 kHz and 80 is 2 kHz. Raise FAMT to hear it.",
+      "RES": "Emphasizes frequencies near CUT. High resonance can sustain a tone even below DECY 120. Reduce RES or FAMT to tame it.",
+      "FAMT": "Sets how much of each pass goes through the resonant filter. 0 bypasses it, 64 filters half and 127 filters the entire return."
+    },
+    "cycleNote": "D2 only. All three fields show the MKI average. Count both machines. At full rate the pair averaged 19,746 cycles with FAMT 127 and BITS 120."
+  },
   "RVB-K1": {
     "summary": "Three coupled delay pairs turn a mono source into stereo reverb. K1 shapes the room and plays the left channel. RATE and DPTH on K2 move the main pair together.",
     "trackMemoryNote": "All six delays fit in the two tracks’ own memory. R1 and R2 stay free. Filling the User Sample Bank leaves the delay times unchanged.",

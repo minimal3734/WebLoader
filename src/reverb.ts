@@ -19,6 +19,11 @@ export function reverbOutput(author: string, code: string) {
       hint: 'Pan T3 and T4 to set stereo width.',
       guide: 'Set stereo width with PAN on T3 and T4. For full width, pan T3 hard left and T4 hard right at equal levels. Move both toward center to narrow the sound. Center both for mono.',
     };
+    if (/^RVB-D[12]$/.test(code)) return {
+      mode: 'Stereo',
+      hint: 'Pan D1 left and D2 right. Reserve UW RAM slot R1.',
+      guide: 'Pan D1 hard left and D2 hard right at equal LEVEL. Use WDTH on D1 to go from mono at 0 to full stereo at 127.',
+    };
     if (/^RVB-K[12]$/.test(code)) return {
       mode: 'Stereo',
       hint: 'Pan K1 left and K2 right.',

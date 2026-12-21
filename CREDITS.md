@@ -8,7 +8,7 @@
 | dbx | 2 | [MonCalamari · DBX](https://moncalamari.github.io/dbx-usr-machines/) · [DR 0.5](https://github.com/MonCalamari/DBX-DR/releases/tag/drone-v0.5) · [K2 0.9](https://github.com/MonCalamari/DBX-K2/releases/tag/kick2-v0.9) |
 | drelva | 22 | [Rafael Cruz · rafaelcruz314 · Drelva source](https://github.com/Zzzzzpt/Machinedrum-USR-byDrelva/tree/70d6b939e0960c5a54b97cb570c2bf169c9fe721) |
 | jmamma | 55 | [X.20-C library](machines/jmamma/README.md) |
-| minimal | 41 | [MDLab snapshot](machines/minimal/README.md) |
+| minimal | 43 | [MDLab snapshot](machines/minimal/README.md) |
 | murdenihcam | 15 | [USR machines](https://murdenihcam.github.io/murdenihcam-usr-machines/) · [Source](https://github.com/murdenihcam/murdenihcam-usr-machines/tree/d84b8f35b20453c998e1cf0c3ddf2cd115ca5bb1) |
 | waftlord | 72 | [waft soft · wftlrd USR machines](https://wftlrd.uk/machinedrum-usr/) · USR collection v1.1 |
 
@@ -35,6 +35,8 @@ The [minimal snapshot](machines/minimal/README.md) comes from MDLab. Its
 English descriptions use the machine documentation and package defaults.
 RVB-05 is based on the reverb from Mutable Instruments Rings, copyright
 2014 Emilie Gillet. See the [MIT notice](machines/minimal/RVB-05.LICENSE.txt).
+RVB-D1 and RVB-D2 adapt [dattorro-verb](https://github.com/el-visio/dattorro-verb/tree/41e976a0228a2472156f5c010b3bfbb444e777d2)
+by Pauli Pölkki, copyright 2022. See the [MIT notice for the pair](machines/minimal/RVB-D1.LICENSE.txt).
 
 The WTB-03 and WTB-04 sample library comes from the owner's
 MDLab collections Misc, Shrub and Tonverk. The 21 supplied packs retain

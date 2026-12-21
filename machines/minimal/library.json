@@ -274,6 +274,54 @@
       "rvb-h7"
     ]
   },
+  "RVB-D1": {
+    "title": "el-visio Dattorro Stereo Plate – Master / Left",
+    "type": "Reverb",
+    "keywords": [
+      "Jon Dattorro",
+      "Pauli Pölkki",
+      "dattorro-verb",
+      "plate",
+      "Plattenhall",
+      "stereo",
+      "freeze",
+      "sample rate",
+      "SR",
+      "feedback bitcrusher",
+      "BITS",
+      "resonant lowpass",
+      "Tiefpass",
+      "FAMT",
+      "UW",
+      "R1",
+      "RVB-D1",
+      "RVB-D2"
+    ]
+  },
+  "RVB-D2": {
+    "title": "el-visio Dattorro Stereo Plate – Controls, Bitcrusher and Resonant Filter / Right",
+    "type": "Reverb",
+    "keywords": [
+      "Jon Dattorro",
+      "Pauli Pölkki",
+      "dattorro-verb",
+      "plate",
+      "Plattenhall",
+      "stereo",
+      "freeze",
+      "sample rate",
+      "SR",
+      "feedback bitcrusher",
+      "BITS",
+      "resonant lowpass",
+      "Tiefpass",
+      "FAMT",
+      "UW",
+      "R1",
+      "RVB-D1",
+      "RVB-D2"
+    ]
+  },
   "RVB-K1": {
     "title": "Moritz Klein Triple Pair Reverb – Master / Left",
     "type": "Reverb",

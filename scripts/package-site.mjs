@@ -7,6 +7,7 @@ const waveFiles = [...waveIndex.tables, ...waveIndex.packs].map(t => 'wavetables
 const names = new Set(['wavetables/index.json', ...waveFiles,
   'catalog.json', 'icon.svg', 'CREDITS.md', 'licenses/GPL-3.0.txt',
   'machines/murdenihcam/NOTICE.md', 'machines/drelva/SMP-G2-NOTICE.md', 'machines/minimal/RVB-05.LICENSE.txt',
+  'machines/minimal/RVB-D1.LICENSE.txt',
   ...catalog.machines.flatMap(m => [m.file, m.image])]);
 for (const name of names) {
   const destination = new URL(`artifacts/site/${name}`, root);
