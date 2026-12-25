@@ -78,7 +78,8 @@
       "Zufall",
       "Selektion",
       "Neighbour",
-      "EXP-T2"
+      "EXP-T2",
+      "FEEL"
     ]
   },
   "EXP-T2": {
@@ -117,7 +118,8 @@
       "Chords",
       "Paraphonic",
       "Akkorde",
-      "Voicing"
+      "Voicing",
+      "FEEL"
     ]
   },
   "EXP-U2": {

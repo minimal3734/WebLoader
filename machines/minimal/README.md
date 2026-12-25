@@ -43,20 +43,24 @@ DSP recordings. Both machines are Quick builds.
 
 **EXP-T** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-T.html) · [Print PDF](EXP-T.pdf) · [EXP-T1 card](EXP-T1.png) · [EXP-T2 card](EXP-T2.png)
 
-Load a WTB-03 pack into UW ROM1. Use T1 r0030 with T2 r0011 on the
+Load a WTB-03 pack into UW ROM1. Use T1 r0031 with T2 r0011 on the
 next track. Put normal trigs on every step of T1, trigger T2 on step 1
 and set its LEVEL to zero. Set TONAL on T2. Try TRIG · RAND · AMT 13 · SIZE 5
-and turn minus. Try EXPR · RAND to vary accents, decay and timbre while keeping the same notes and rhythm. Both machines are Quick development builds. The HTML
+and turn minus. Choose FUNC FEEL and turn + from 0 through 64 to 127 to
+bring out the accents without changing the melody. Use EXPR · RAND to
+vary articulation and timbre. Both machines are Quick builds. The HTML
 guide includes three dry voice excerpts from the emulated EXP-T pair
 using Shrub wavetables. No sample pack is included in either machine.
 
 **EXP-U** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-U.html) · [Print PDF](EXP-U.pdf) · [EXP-U1 card](EXP-U1.png) · [EXP-U2 card](EXP-U2.png)
 
-Use U1 r0005 with U2 r0002 on adjacent tracks with cooperative memory.
+Use U1 r0006 with U2 r0002 on adjacent tracks with cooperative memory.
 Load a WTB-03 pack in UW ROM1, enable TONAL on U2 and set its LEVEL to zero.
 Try C2 · MIN · 9TH. Put normal trigs on both tracks on steps 1, 5, 9 and 13
 and set LEN to 4. Lock ROOT, QNTZ and CHRD on U2 to write a progression.
-Try EXPR · RAND on U1 to change its articulation. The guide includes a
+Try EXPR · RAND on U1 to change its articulation. Choose FUNC FEEL and
+turn + to scale level and decay together across all motifs. Return to 64
+to hear the original accents. The guide includes a
 chord comparison, 24 rhythm profiles and three dry DSP recordings.
 Both machines are Quick builds. Leave headroom for up to five voices.
 

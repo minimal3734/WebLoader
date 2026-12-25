@@ -30,10 +30,10 @@
     "sysex_sha256": "e83b8e830d0c3800194f9eaff8a78e456f98c51b9305ee07dba37e7f7d74ee54"
   },
   "EXP-T1": {
-    "revision": "r0030",
+    "revision": "r0031",
     "slot": 7,
     "certified": false,
-    "sysex_sha256": "eedbcb27850b1dcaec6ec48cb184b999b9b163e04fdaa28da6ad59bad02acde8"
+    "sysex_sha256": "e3cf8f1b7c163ae18ab4ac3f6697f8074fdafe4b02375e49d6c972b09f3fe7b0"
   },
   "EXP-T2": {
     "revision": "r0011",
@@ -42,10 +42,10 @@
     "sysex_sha256": "41709c30e979d6be69134840bb881cb7ca3ab7aa2345ceb1f54f2a66d0a3daed"
   },
   "EXP-U1": {
-    "revision": "r0005",
+    "revision": "r0006",
     "slot": 10,
     "certified": false,
-    "sysex_sha256": "9d3139102f4e97f36aef4f536b99d922628aab7f1b58938fa553dfe78eecc7f4"
+    "sysex_sha256": "1621208c0c1ac59435eb1d564e03ad2b03e673d23da596fb317fbb97a6b16806"
   },
   "EXP-U2": {
     "revision": "r0002",

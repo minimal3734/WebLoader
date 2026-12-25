@@ -460,9 +460,9 @@
     "words": 123
   },
   "minimal/EXP-T1.syx": {
-    "hash": "6794bf96057e7c67cfe0fcc97e1e037ea4748454bacc22641c5cb40cc887b93b",
-    "contentId": "f3f2c3e1491f4c9099c89bd9d5705cfb60f945cdc0dff83d23bc8374618d36af",
-    "words": 5921
+    "hash": "9b6f148b71aa55bfbbc61df12d612721be9ab42873e43642dcbbaf7963cad508",
+    "contentId": "20fde291d5d25635d71624017a4e867eafc9d57ba7e87a77a8d86cad151f7ecd",
+    "words": 5959
   },
   "minimal/EXP-T2.syx": {
     "hash": "10c987a251dec049d35ff916c03a5372fcfc12677aa42d19b505e7fe52a84bb5",
@@ -470,9 +470,9 @@
     "words": 77
   },
   "minimal/EXP-U1.syx": {
-    "hash": "1567ee62868af2bf7bf6ecdb5c65446baef0ca8704d5f566343a587238e8dfe7",
-    "contentId": "4e31f7d471e15b37cdba861e22d3bd84843b01e291a9705b4cc1c9ba0035f496",
-    "words": 7085
+    "hash": "675145e1dcf76b3f0c34c75649aa709336c5f4b728169d460c376b33944ec830",
+    "contentId": "daf7a9f15f776397e63f72181e4b2d9ea0c6173eec32f7a2dd5f9077b4812948",
+    "words": 7123
   },
   "minimal/EXP-U2.syx": {
     "hash": "bfb6a7a3123f85a5f7c2b2693213e9089b2b18b14effb72bf81faed88168fa58",

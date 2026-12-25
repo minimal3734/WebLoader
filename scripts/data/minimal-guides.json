@@ -60,10 +60,10 @@
     "summary": "Monophonic wavetable sequencer with 24 rhythm profiles. Try EXPR · RAND to vary level, decay and timbre while keeping the notes and rhythm.",
     "setup": "Put EXP-T2 on the next track and trigger it on step 1. Set a normal trig on every step of EXP-T1. Load a WTB-03 pack in UW ROM1. Try TRIG · RAND · AMT 13 · SIZE 5, then move −.",
     "controls": {
-      "-": "Turn either way for the minus action. With TRIG RAND, recall the basic rhythm and its accents.",
-      "+": "Turn either way for the plus action. With TRIG RAND, make a variation with the same hit count.",
+      "-": "Turn either way for the minus action. TRIG RAND recalls the basic rhythm. In FEEL this knob is idle.",
+      "+": "Turn either way for the plus action. In FEEL the knob sets accent depth directly. 0 evens out hits, 64 plays the motif as written and 127 exaggerates it.",
       "DIM": "Choose TRIG, PTCH, LEVL, DEC, POS, WAVE, EXPR or ALL. EXPR edits expression and keeps pitch in place. ALL includes pitch.",
-      "FUNC": "Choose a transformation, SAVE or CLIP. Start with RAND. SHFT rotates by one position.",
+      "FUNC": "Choose a transformation, SAVE, CLIP or FEEL. Select FEEL and move + to scale LEVL and DEC across all motifs. The setting stays when you leave FEEL.",
       "AMT": "TRIG RAND selects a rhythm. For other rows, RAND + at 16 uses the full range. 17–24 distribute one to eight sets.",
       "SIZE": "Limit the selection. With TRIG RAND, set the number of hits in LEN. With CLIP +, set paste length.",
       "FROM": "Start the selection at this step. TRIG RAND uses the entire loop. CLIP remembers the source start on −.",
@@ -90,16 +90,16 @@
     "summary": "Paraphonic wavetable sequencer. Play up to five notes per chord with a shared envelope and filter. Try EXPR · RAND to vary a locked progression.",
     "setup": "Put EXP-U2 on the next track with a trig on step 1. Enable cooperative memory. Load a WTB-03 pack in UW ROM1. Trigger U1 on all 16 steps. Try TRIG · RAND · AMT 13 · SIZE 5, then turn −.",
     "controls": {
-      "-": "Turn either way for the minus action. With TRIG RAND, recall the basic rhythm and its accents.",
-      "+": "Turn either way for the plus action. With TRIG RAND, make a variation with the same hit count.",
+      "-": "Turn either way for the minus action. TRIG RAND recalls the basic rhythm. In FEEL this knob is idle.",
+      "+": "Turn either way for the plus action. In FEEL the knob sets accent depth directly. 0 evens out hits, 64 plays the motif as written and 127 exaggerates it.",
       "DIM": "Edit TRIG, PTCH, CHRD, VOIC, LEVL, DEC, POS or WAVE. HARM pairs PTCH and CHRD. EXPR varies the performance. ALL includes both.",
-      "FUNC": "Choose a transformation, SAVE or CLIP. Start with RAND. SHFT rotates by one position.",
+      "FUNC": "Choose a transformation, SAVE, CLIP or FEEL. Select FEEL and move + to scale LEVL and DEC across all motifs. The setting stays when you leave FEEL.",
       "AMT": "TRIG RAND selects one of 24 rhythms. Other RAND + edits reach full range at 16. Use 17–24 for one to eight sets.",
       "SIZE": "Limit the selection. With TRIG RAND, set the number of hits in LEN. With CLIP +, set paste length.",
       "FROM": "Start the selection at this step. TRIG RAND uses the entire loop. CLIP remembers the source start on −.",
       "MOTF": "Switch between 16 volatile drafts. In SAVE, select a target. Use + to store or − to recall. Reinitializing clears all drafts and saves."
     },
-    "cycleNote": "U1 only. MKI mean with one voice and LPG off. Five voices with LPG 127 averaged 5,198 cycles. Add U2 separately."
+    "cycleNote": "U1 only. MKI mean with one voice and LPG off. Five voices with LPG 127 averaged 5,214 cycles. Add U2 separately."
   },
   "EXP-U2": {
     "summary": "Set the key, chord shape and shared sound for EXP-U1. Lock ROOT, QNTZ and CHRD on U2 trigs to write a progression. Audio passes to the next neighbour.",

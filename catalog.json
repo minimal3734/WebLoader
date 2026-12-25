@@ -10398,23 +10398,23 @@
     },
     {
       "name": "DEV EXP-T1",
-      "id": "dev.32a502bf3a8780fe8a043455df6",
+      "id": "dev.5092384f17966e381275e1ca980",
       "category": "EXP",
       "label": "T1",
       "version": "0.1",
       "mdsVersion": "1.1",
-      "bytes": 19104,
-      "programWords": 5921,
+      "bytes": 19232,
+      "programWords": 5959,
       "imports": 13,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 2439,
-        "mkiDram": 2439,
-        "mkiSram": 2439
+        "mkii": 2451,
+        "mkiDram": 2451,
+        "mkiSram": 2451
       },
-      "contentId": "f3f2c3e1491f4c9099c89bd9d5705cfb60f945cdc0dff83d23bc8374618d36af",
-      "sha256": "6794bf96057e7c67cfe0fcc97e1e037ea4748454bacc22641c5cb40cc887b93b",
+      "contentId": "20fde291d5d25635d71624017a4e867eafc9d57ba7e87a77a8d86cad151f7ecd",
+      "sha256": "9b6f148b71aa55bfbbc61df12d612721be9ab42873e43642dcbbaf7963cad508",
       "sprite": [
         0,
         0,
@@ -10472,7 +10472,7 @@
           "name": "FUNC",
           "default": 0,
           "min": 0,
-          "max": 11
+          "max": 12
         },
         {
           "name": "AMT",
@@ -10512,7 +10512,8 @@
         "Zufall",
         "Selektion",
         "Neighbour",
-        "EXP-T2"
+        "EXP-T2",
+        "FEEL"
       ],
       "code": "EXP-T1",
       "key": "minimal/EXP-T1.syx",
@@ -10520,7 +10521,7 @@
       "fileVersion": "",
       "file": "machines/minimal/EXP-T1.syx",
       "image": "machines/minimal/EXP-T1.png",
-      "fileHash": "eedbcb27850b1dcaec6ec48cb184b999b9b163e04fdaa28da6ad59bad02acde8",
+      "fileHash": "e3cf8f1b7c163ae18ab4ac3f6697f8074fdafe4b02375e49d6c972b09f3fe7b0",
       "originalSlot": 7
     },
     {
@@ -10652,23 +10653,23 @@
     },
     {
       "name": "DEV EXP-U1",
-      "id": "dev.a14fae4a25cffd95d1d7982db6d",
+      "id": "dev.559d920e9c2683d8f5cdedf9248",
       "category": "EXP",
       "label": "U1",
       "version": "0.1",
       "mdsVersion": "1.1",
-      "bytes": 22764,
-      "programWords": 7085,
+      "bytes": 22892,
+      "programWords": 7123,
       "imports": 13,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 2708,
-        "mkiDram": 2708,
-        "mkiSram": 2708
+        "mkii": 2724,
+        "mkiDram": 2724,
+        "mkiSram": 2724
       },
-      "contentId": "4e31f7d471e15b37cdba861e22d3bd84843b01e291a9705b4cc1c9ba0035f496",
-      "sha256": "1567ee62868af2bf7bf6ecdb5c65446baef0ca8704d5f566343a587238e8dfe7",
+      "contentId": "daf7a9f15f776397e63f72181e4b2d9ea0c6173eec32f7a2dd5f9077b4812948",
+      "sha256": "675145e1dcf76b3f0c34c75649aa709336c5f4b728169d460c376b33944ec830",
       "sprite": [
         0,
         0,
@@ -10726,7 +10727,7 @@
           "name": "FUNC",
           "default": 0,
           "min": 0,
-          "max": 11
+          "max": 12
         },
         {
           "name": "AMT",
@@ -10771,7 +10772,8 @@
         "Chords",
         "Paraphonic",
         "Akkorde",
-        "Voicing"
+        "Voicing",
+        "FEEL"
       ],
       "code": "EXP-U1",
       "key": "minimal/EXP-U1.syx",
@@ -10779,7 +10781,7 @@
       "fileVersion": "",
       "file": "machines/minimal/EXP-U1.syx",
       "image": "machines/minimal/EXP-U1.png",
-      "fileHash": "9d3139102f4e97f36aef4f536b99d922628aab7f1b58938fa553dfe78eecc7f4",
+      "fileHash": "1621208c0c1ac59435eb1d564e03ad2b03e673d23da596fb317fbb97a6b16806",
       "originalSlot": 10
     },
     {

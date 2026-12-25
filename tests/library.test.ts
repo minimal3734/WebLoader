@@ -146,6 +146,24 @@ test('MIX-S titles omit the old search alias and the master queues both mixer tr
   ]);
 });
 
+test('EXP-T and EXP-U expose FEEL through FUNC and keep their two-machine chains', async () => {
+  const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
+  const chains = indexChains(machines);
+  const hits = codes('FEEL');
+  for (const [prefix, slot] of [['EXP-T', 7], ['EXP-U', 10]] as const) {
+    const master = machines.find(m => m.manufacturer === 'minimal' && m.code === prefix + '1')!;
+    assert.ok(hits.includes(master.code));
+    assert.deepEqual(chains.get(master.key)?.map(m => [m.code, m.originalSlot]),
+      [[prefix + '1', slot], [prefix + '2', slot + 1]]);
+    const [, plus, , func] = master.parameters;
+    assert.deepEqual([func.name, func.max], ['FUNC', 12]);
+    assert.deepEqual([plus.name, plus.min, plus.default, plus.max], ['+', 0, 64, 127]);
+    assert.match(guides[master.code].controls.FUNC, /FEEL/);
+    const html = await readFile(new URL('machines/minimal/' + prefix + '.html', root), 'utf8');
+    assert.ok(html.includes('id="FEEL"') && html.includes('href="' + prefix + '.pdf"'));
+  }
+});
+
 test('RVB-K ships the matching stereo pair with optional delay modulation', async () => {
   const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
   const pins = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
