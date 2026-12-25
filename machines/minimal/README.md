@@ -1,6 +1,6 @@
 # minimal · MDLab
 
-This set contains 49 MDS 1.1 User Machines for MDX X.20-C. Choose
+This set contains 43 MDS 1.1 User Machines for MDX X.20-C. Choose
 **minimal** under **Author** or search by title, original module, keyword
 or MD code. Open a card for setup and a row for each knob. The small
 numbers below the knob name give its raw range. **Start** shows the raw
@@ -27,7 +27,6 @@ independent. Select a different free slot for each machine you intend to use.
 | el-visio Dattorro Stereo Plate | Source → RVB-D1 left → RVB-D2 right |
 | Moritz Klein Triple Pair Reverb | Source → RVB-K1 left → RVB-K2 right |
 | Alesis MIDIVerb I P41 Large Dark | Source → RVB-M1 left → RVB-M2 right |
-| Modular Reverb | Source → RVB-X1 through RVB-X6 in order |
 | Resonant Loop Reverb | Source → RVB-Y1 mono → RVB-Y2 left → RVB-Y3 right |
 
 **EXP-T** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-T.html) · [Print PDF](EXP-T.pdf) · [EXP-T1 card](EXP-T1.png) · [EXP-T2 card](EXP-T2.png)
@@ -67,7 +66,7 @@ active. Pan T3 left and T4 right at equal levels. Move both PAN controls
 toward center to narrow the image. WET on Y1 controls both channels.
 
 For stereo from a mono reverb, put a decorrelator such as DCR-01 directly
-after RVB-01 through RVB-08 or after the last track of the RVB-X chain.
+after any of the eight standalone reverbs (RVB-01 through RVB-08).
 Pan the return left and the decorrelator right at equal levels.
 
 **RVB-K needs no RAM slot.** Its six delays use the memory of the two
@@ -107,8 +106,8 @@ track memory and leave both UW recording slots free.
 
 These are development builds. The current NOI-03 is the r0007
 noise gate test. NOI-04 r0005 passed MDLab DSP certification. The other
-48 entries are Quick builds. DSP checks do not establish firmware or
-hardware compatibility. For 47 machines, MDLab reports the measured
+42 entries are Quick builds. DSP checks do not establish firmware or
+hardware compatibility. For 41 machines, MDLab reports the measured
 MKI mean in all three cycle fields. Peak load can be higher, especially
 with additional voices and effects. NOI-03 and NOI-04 retain their separate
 cycle fields. Back up affected slots before testing on hardware.
@@ -117,7 +116,7 @@ cycle fields. Back up affected slots before testing on hardware.
 
 The [revision manifest](../../scripts/data/minimal-revisions.json) records
 the MDLab revisions, original file slots, DSP status and dump SHA-256 values.
-The importer reads the active MDLab catalog and checks each latest revision.
+The importer checks the latest revision of each machine selected for WebLoader.
 It copies the SysEx bytes unchanged and keeps the frozen stereo pair together.
 It refuses a changed set of machine codes or conflicting destination dumps.
 Review the [guides](../../scripts/data/minimal-guides.json) before updating.

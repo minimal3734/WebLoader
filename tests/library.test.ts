@@ -45,7 +45,9 @@ test('The minimal catalog contains the active MDLab snapshot with its original d
   const local = filterMachines(machines, { manufacturer: 'minimal' });
   const snapshots = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
   const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
-  assert.equal(local.length, 49);
+  assert.equal(local.length, 43);
+  assert.ok(!local.some(m => /^RVB-X[1-6]$/.test(m.code)));
+  assert.deepEqual(codes('Modular Reverb'), []);
   assert.deepEqual(local.map(m => m.code), Object.keys(snapshots).sort());
   assert.deepEqual(Object.keys(guides).sort(), Object.keys(snapshots).sort());
   for (const code of ['NOI-05', 'NFX-DC', 'NFX-OT', 'RVB-MR', 'RVB-XA', 'RVB-XB']) {
@@ -125,7 +127,6 @@ test('All reverb cards explain the return and the matching stereo setup', () => 
     for (const text of [output.hint, output.guide]) {
       if (!stereo) assert.match(text, /decorrelator/i, m.key);
       if (m.code.startsWith('RVB-Y')) assert.match(text, /PAN.*T3.*T4/i, m.key);
-      if (m.code.startsWith('RVB-X')) assert.match(text, /after X6/i, m.key);
     }
   }
 });

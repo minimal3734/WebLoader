@@ -1,6 +1,6 @@
 # Machinedrum WebLoader
 
-Browse 223 MDS User Machines by seven authors, view their descriptions, and load them into
+Browse 217 MDS User Machines by seven authors, view their descriptions, and load them into
 **MDX X.20** over WebMIDI. The **Wavetables** view supports
 individual tables and original sample packs for WTB-03, WTB-04, EXP-T and EXP-U.
 
@@ -13,7 +13,7 @@ individual tables and original sample packs for WTB-03, WTB-04, EXP-T and EXP-U.
 The app runs in your browser. GitHub Pages serves the static files; MIDI
 access stays on the device running the browser.
 
-**Development builds.** Of the 49 machines by **minimal**, 48 are Quick
+**Development builds.** Of the 43 machines by **minimal**, 42 are Quick
 builds. Most use average MKI cycle counts, which can understate peak DSP
 load. Check the [development notes](machines/minimal/README.md#development-status)
 and back up affected slots before testing.
@@ -101,10 +101,9 @@ code even when the other members are hidden by your search.
 | RVB-D1 | RVB-D1 → RVB-D2 |
 | RVB-K1 | RVB-K1 → RVB-K2 |
 | RVB-M1 | RVB-M1 → RVB-M2 |
-| RVB-X1 | RVB-X1 → RVB-X2 → RVB-X3 → RVB-X4 → RVB-X5 → RVB-X6 |
 | RVB-Y1 | RVB-Y1 → RVB-Y2 → RVB-Y3 |
 
-For example, dropping RVB-X1 on U04 fills U04–U09 across grid rows.
+For example, dropping RVB-Y1 on U04 fills U04–U06 across grid rows.
 The whole chain must fit within U01–U16 without overlapping pending
 transfers. If a scan shows an occupied slot, review the replacements.
 For a conflict discovered after an offline placement, remove and re-add
@@ -230,7 +229,7 @@ search keywords. Include common aliases and local spellings where useful.
 It checks for missing or unused entries and rebuilds `catalog.json`, preserving
 package names, content IDs, hashes and image paths.
 
-The 49 machines by **minimal** are an [MDLab development snapshot](machines/minimal/README.md).
+The 43 machines by **minimal** are an [MDLab development snapshot](machines/minimal/README.md).
 Their cards explain each knob alongside its range and default value. Scroll
 to the bottom for the reported DSP cycles for MKII, MKI DRAM and MKI SRAM.
 

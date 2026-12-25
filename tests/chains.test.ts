@@ -14,7 +14,7 @@ const group = (code: string) => {
 const slots: SlotState[] = Array.from({ length: 48 }, (_, i) => ({ slot: i + 1, status: 'unknown' }));
 
 test('Only declared MDLab masters expand, independently of catalog order and search', () => {
-  const expected = { 'EXP-T1': 2, 'EXP-U1': 2, 'MIX-S1': 2, 'NOI-H1': 2, 'NOI-T1': 2, 'RVB-D1': 2, 'RVB-K1': 2, 'RVB-M1': 2, 'RVB-X1': 6, 'RVB-Y1': 3 };
+  const expected = { 'EXP-T1': 2, 'EXP-U1': 2, 'MIX-S1': 2, 'NOI-H1': 2, 'NOI-T1': 2, 'RVB-D1': 2, 'RVB-K1': 2, 'RVB-M1': 2, 'RVB-Y1': 3 };
   assert.equal(chains.size, Object.keys(expected).length);
   for (const [master, length] of Object.entries(expected)) {
     const codes = Array.from({ length }, (_, i) => master.slice(0, -1) + (i + 1));
@@ -24,12 +24,12 @@ test('Only declared MDLab masters expand, independently of catalog order and sea
   for (const code of ['RVB-01', 'RVB-08', 'OTT-01', 'NFX-D1', 'SYN-O1', 'SYN-F1']) {
     assert.equal(group(code).length, 1);
   }
-  const foreign = { ...group('RVB-X1')[0], key: 'other/RVB-X1.syx', manufacturer: 'other' };
+  const foreign = { ...group('RVB-Y1')[0], key: 'other/RVB-Y1.syx', manufacturer: 'other' };
   assert.ok(!indexChains([...machines, foreign]).has(foreign.key));
 });
 
 test('A missing or duplicate chain member cannot silently produce a shorter chain', () => {
-  assert.throws(() => indexChains(machines.filter(m => m.code !== 'RVB-X6')), /RVB-X6/);
+  assert.throws(() => indexChains(machines.filter(m => m.code !== 'RVB-Y3')), /RVB-Y3/);
   assert.throws(() => indexChains([...machines, group('NOI-H2')[0]]), /NOI-H2/);
 });
 
@@ -53,9 +53,9 @@ test('Chains cross row boundaries and use consecutive targets through U16', () =
 
 test('A pending transfer anywhere blocks the entire group and leaves the queue intact', () => {
   for (const status of ['queued', 'running', 'error']) {
-    for (const index of [3, 5, 8]) {
+    for (const index of [3, 4, 5]) {
       const existing = [{ target: slots[index], status }];
-      const plan = planPlacement(group('RVB-X1'), 4, slots, existing);
+      const plan = planPlacement(group('RVB-Y1'), 4, slots, existing);
       assert.ok(!plan.ok && !('items' in plan));
       assert.deepEqual(existing, [{ target: slots[index], status }]);
     }

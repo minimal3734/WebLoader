@@ -34,7 +34,8 @@ def import_machines(lab):
     from mdlab.catalog import catalog
     from mdlab.protocol import inspect_package, decode_dump
 
-    rows = catalog(lab)['machines']
+    # The modular reverb remains in MDLab but is excluded from WebLoader.
+    rows = [row for row in catalog(lab)['machines'] if not re.fullmatch(r'RVB-X[1-6]', row['code'])]
     guides = read(DATA / 'minimal-guides.json')
     if set(guides) != {row['code'] for row in rows} or len(guides) != len(rows):
         raise ValueError('Review the guide list before changing the set of imported machines')

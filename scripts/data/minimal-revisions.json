@@ -215,42 +215,6 @@
     "certified": false,
     "sysex_sha256": "d45fab7c38760dc9391197fb9689f33b70dde92e2dee0fd2f648fc70d992076c"
   },
-  "RVB-X1": {
-    "revision": "r0006",
-    "slot": 10,
-    "certified": false,
-    "sysex_sha256": "be2010016a7d70d1a35923df5779eefffe0c79b78509710eaabcf302fa786403"
-  },
-  "RVB-X2": {
-    "revision": "r0001",
-    "slot": 8,
-    "certified": false,
-    "sysex_sha256": "7ece2ee4dff3a6e7d75b8c5c79371c35bdf5af03c8f08d82460bdc6867345de5"
-  },
-  "RVB-X3": {
-    "revision": "r0002",
-    "slot": 9,
-    "certified": false,
-    "sysex_sha256": "7f414bb4c1c2199ccf3ba2378e586cd5dc5db76a9b3d28cb5d7a36ac6c964346"
-  },
-  "RVB-X4": {
-    "revision": "r0001",
-    "slot": 7,
-    "certified": false,
-    "sysex_sha256": "d4ba8c06a2a1671bae09f77a7e44749c56f8e40f2c0ad2e43fd149415b823009"
-  },
-  "RVB-X5": {
-    "revision": "r0001",
-    "slot": 6,
-    "certified": false,
-    "sysex_sha256": "9079a9a9171298043102c0ef1cae579babf0a3e62557a09c78a1a4daddf9b8a9"
-  },
-  "RVB-X6": {
-    "revision": "r0001",
-    "slot": 5,
-    "certified": false,
-    "sysex_sha256": "377b9d9e4526b295e8899144934eead4c40b2c5c615693f857c50be22d467aca"
-  },
   "RVB-Y1": {
     "revision": "r0010",
     "slot": 2,

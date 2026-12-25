@@ -9,11 +9,6 @@ const mono = {
 export function reverbOutput(author: string, code: string) {
   if (author === 'minimal') {
     if (/^RVB-0[1-8]$/.test(code)) return mono;
-    if (/^RVB-X[1-6]$/.test(code)) return {
-      mode: 'Mono',
-      hint: 'For stereo, add a decorrelator after X6.',
-      guide: 'For stereo, put a decorrelator such as DCR-01 directly after X6. Pan X6 left and the decorrelator right at equal levels. Set LEVEL to 0 on X1 through X5.',
-    };
     if (/^RVB-Y[1-3]$/.test(code)) return {
       mode: 'Stereo',
       hint: 'Pan T3 and T4 to set stereo width.',

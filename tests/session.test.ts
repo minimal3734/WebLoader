@@ -85,12 +85,13 @@ test('Queued installs retry only the busy slot read after each commit', async ()
   assert.equal(link.listeners.size, 0);
 });
 
-test('RVB-X loads U01–U06 in order through repeated WAIT/Busy after each commit', async () => {
+test('Six queued machines load U01–U06 in order through repeated WAIT/Busy after each commit', async () => {
   const { session, link } = await setup();
   session.timing.read = 1000;
   session.timing.readBusy = 2;
   session.timing.total = 2000;
-  const slots = [1, 2, 3, 4, 5, 6];
+  const codes = ['RVB-M1', 'RVB-M2', 'RVB-Y1', 'RVB-Y2', 'RVB-Y3', 'DCR-01'];
+  const slots = codes.map((_, i) => i + 1);
   const commits: number[] = [];
   const attempts = new Map<number, number>();
   link.onRead = p => {
@@ -102,7 +103,7 @@ test('RVB-X loads U01–U06 in order through repeated WAIT/Busy after each commi
   };
   const stages: string[] = [];
   for (const slot of slots) {
-    const file = new URL('../machines/minimal/RVB-X' + slot + '.syx', import.meta.url);
+    const file = new URL('../machines/minimal/' + codes[slot - 1] + '.syx', import.meta.url);
     const { data } = await decodeDump(new Uint8Array(await readFile(file)));
     await session.install(data, { slot, status: 'empty' }, p => stages.push(p.stage), c => commits.push(c.slot));
     assert.deepEqual(link.memory.get(slot), data);
@@ -344,7 +345,7 @@ test('Manual RECV sends the unchanged dump alone, with the destination chosen on
     const save = link.memory.set.bind(link.memory);
     link.memory.set = (_, bytes) => save(destination, bytes);
     const session = new Session(link);
-    const raw = new Uint8Array(await readFile(new URL('../machines/minimal/RVB-X1.syx', import.meta.url)));
+    const raw = new Uint8Array(await readFile(new URL('../machines/minimal/RVB-M1.syx', import.meta.url)));
     const parsed = await decodeDump(raw);
     const result = await session.sendSysex(raw, () => {});
     assert.deepEqual(concat(...link.sent), raw);

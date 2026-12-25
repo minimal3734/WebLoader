@@ -614,36 +614,6 @@
     "contentId": "0f2d25a17452e53054f6df26a83c1c907420048c748d3391fedd1d6369d3ca19",
     "words": 131
   },
-  "minimal/RVB-X1.syx": {
-    "hash": "e1812b10daf22d1ad6b97bb1b7e01dc05e00c467b9880a08addf186c74ece9ae",
-    "contentId": "8994586d36eb9fd311ef521afcae5d8e859d2ac0ce2d172601186b4cada08275",
-    "words": 6139
-  },
-  "minimal/RVB-X2.syx": {
-    "hash": "30e4578b169b1593634edfee4d6b2ecf0460cc3fe9790aa79664fac4e9ee6302",
-    "contentId": "7f3b4b794ce62e0cb465f1c4326cd09f69a12ccddfc025924088b44acd75111e",
-    "words": 97
-  },
-  "minimal/RVB-X3.syx": {
-    "hash": "39458938d890ab23791618c0aa743a5ae0d6224c8495e1a54d3f3269b1f8490c",
-    "contentId": "c0eba22c82b4b32e55aa4502689ec57e5f94e1f5072e0cc50713a7fbb7eeb4c8",
-    "words": 97
-  },
-  "minimal/RVB-X4.syx": {
-    "hash": "9e0bdad95e32b03532dc7b3d12428128cc73c84832b69a431ae845df87a0a5fe",
-    "contentId": "947f0fc6893a7a6605b4578caf67c82bf7fee5c6d330d1d70c3f46d54513c7e6",
-    "words": 97
-  },
-  "minimal/RVB-X5.syx": {
-    "hash": "036c50e3e2628249a484aca9576100efb39e0253001f99883565ec6128438602",
-    "contentId": "96c079e7c8aa15cbf363f293eecf9edcd98caf1f3ba06066e93cf04e00b59931",
-    "words": 97
-  },
-  "minimal/RVB-X6.syx": {
-    "hash": "d3e7ed25d4edbfbe427296288386b9b9b144c4a29d79806945e69fb73c1ea640",
-    "contentId": "bfd6d6b3e8116bed14616ac3b462dd4fce60507d21983624c7ded7577a07b7bb",
-    "words": 97
-  },
   "minimal/RVB-Y1.syx": {
     "hash": "b9f0cc1cca4e2f3097f9dbbbaaed73c7b4af711c8a1d9b9ea6398d3fa81c1ce3",
     "contentId": "1e62d9568d7682389dfb35cd3add0367a4c80755b2d41f96e1c06fb0fdc431fb",
