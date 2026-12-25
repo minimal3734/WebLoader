@@ -10401,6 +10401,270 @@
       "originalSlot": 8
     },
     {
+      "name": "DEV EXP-U1",
+      "id": "dev.a14fae4a25cffd95d1d7982db6d",
+      "category": "EXP",
+      "label": "U1",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 22764,
+      "programWords": 7085,
+      "imports": 13,
+      "xWords": 64,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 2708,
+        "mkiDram": 2708,
+        "mkiSram": 2708
+      },
+      "contentId": "4e31f7d471e15b37cdba861e22d3bd84843b01e291a9705b4cc1c9ba0035f496",
+      "sha256": "1567ee62868af2bf7bf6ecdb5c65446baef0ca8704d5f566343a587238e8dfe7",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "-",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "+",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DIM",
+          "default": 1,
+          "min": 0,
+          "max": 10
+        },
+        {
+          "name": "FUNC",
+          "default": 0,
+          "min": 0,
+          "max": 11
+        },
+        {
+          "name": "AMT",
+          "default": 2,
+          "min": 1,
+          "max": 24
+        },
+        {
+          "name": "SIZE",
+          "default": 16,
+          "min": 1,
+          "max": 16
+        },
+        {
+          "name": "FROM",
+          "default": 1,
+          "min": 1,
+          "max": 16
+        },
+        {
+          "name": "MOTF",
+          "default": 1,
+          "min": 1,
+          "max": 16
+        }
+      ],
+      "title": "Exploratory Harmony – Chord Sequencer and Voice",
+      "type": "Sequencer",
+      "keywords": [
+        "Transformation",
+        "Sequencer",
+        "Operator",
+        "Wavetable",
+        "UW",
+        "LPG",
+        "Skalen",
+        "Zufall",
+        "Selektion",
+        "Neighbour",
+        "EXP-U2",
+        "Harmony",
+        "Chords",
+        "Paraphonic",
+        "Akkorde",
+        "Voicing"
+      ],
+      "code": "EXP-U1",
+      "key": "minimal/EXP-U1.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/EXP-U1.syx",
+      "image": "machines/minimal/EXP-U1.png",
+      "fileHash": "9d3139102f4e97f36aef4f536b99d922628aab7f1b58938fa553dfe78eecc7f4",
+      "originalSlot": 10
+    },
+    {
+      "name": "DEV EXP-U2",
+      "id": "dev.d0b02550796794f1694e1351de6",
+      "category": "EXP",
+      "label": "U2",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 852,
+      "programWords": 77,
+      "imports": 0,
+      "xWords": 12,
+      "yWords": 9,
+      "cycles": {
+        "mkii": 479,
+        "mkiDram": 479,
+        "mkiSram": 479
+      },
+      "contentId": "e8e02c8ec929b4b77116569d0a00c8c8a4271ba7f0d9e938372e43acefe90964",
+      "sha256": "bfb6a7a3123f85a5f7c2b2693213e9089b2b18b14effb72bf81faed88168fa58",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "ROOT",
+          "default": 22,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "QNTZ",
+          "default": 1,
+          "min": 0,
+          "max": 11
+        },
+        {
+          "name": "WAVE",
+          "default": 0,
+          "min": 0,
+          "max": 63
+        },
+        {
+          "name": "POS",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DEC",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LPG",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "CHRD",
+          "default": 3,
+          "min": 0,
+          "max": 27
+        },
+        {
+          "name": "LEN",
+          "default": 16,
+          "min": 1,
+          "max": 16
+        }
+      ],
+      "title": "Exploratory Harmony – Harmony and Voice Controls",
+      "type": "Parameter bank",
+      "keywords": [
+        "Transformation",
+        "Sequencer",
+        "Operator",
+        "Wavetable",
+        "UW",
+        "LPG",
+        "Skalen",
+        "Zufall",
+        "Selektion",
+        "Neighbour",
+        "EXP-U1",
+        "Harmony",
+        "Chords",
+        "Paraphonic",
+        "Akkorde",
+        "Voicing"
+      ],
+      "code": "EXP-U2",
+      "key": "minimal/EXP-U2.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/EXP-U2.syx",
+      "image": "machines/minimal/EXP-U2.png",
+      "fileHash": "f15a68e5b59d5e4a0e4a9623a12746ec8fc3d320976110b40086dafe9e4ac94b",
+      "originalSlot": 11
+    },
+    {
       "name": "DEV LPG-01",
       "id": "dev.f228787b1378ee6b40806b95080",
       "category": "LPG",

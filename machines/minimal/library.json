@@ -68,6 +68,50 @@
       "EXP-T1"
     ]
   },
+  "EXP-U1": {
+    "title": "Exploratory Harmony – Chord Sequencer and Voice",
+    "type": "Sequencer",
+    "keywords": [
+      "Transformation",
+      "Sequencer",
+      "Operator",
+      "Wavetable",
+      "UW",
+      "LPG",
+      "Skalen",
+      "Zufall",
+      "Selektion",
+      "Neighbour",
+      "EXP-U2",
+      "Harmony",
+      "Chords",
+      "Paraphonic",
+      "Akkorde",
+      "Voicing"
+    ]
+  },
+  "EXP-U2": {
+    "title": "Exploratory Harmony – Harmony and Voice Controls",
+    "type": "Parameter bank",
+    "keywords": [
+      "Transformation",
+      "Sequencer",
+      "Operator",
+      "Wavetable",
+      "UW",
+      "LPG",
+      "Skalen",
+      "Zufall",
+      "Selektion",
+      "Neighbour",
+      "EXP-U1",
+      "Harmony",
+      "Chords",
+      "Paraphonic",
+      "Akkorde",
+      "Voicing"
+    ]
+  },
   "LPG-01": {
     "title": "Steady State Fate SSG Mono Low Pass Gate",
     "type": "Filter",

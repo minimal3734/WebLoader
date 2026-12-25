@@ -29,6 +29,18 @@
     "certified": false,
     "sysex_sha256": "41709c30e979d6be69134840bb881cb7ca3ab7aa2345ceb1f54f2a66d0a3daed"
   },
+  "EXP-U1": {
+    "revision": "r0005",
+    "slot": 10,
+    "certified": false,
+    "sysex_sha256": "9d3139102f4e97f36aef4f536b99d922628aab7f1b58938fa553dfe78eecc7f4"
+  },
+  "EXP-U2": {
+    "revision": "r0002",
+    "slot": 11,
+    "certified": false,
+    "sysex_sha256": "f15a68e5b59d5e4a0e4a9623a12746ec8fc3d320976110b40086dafe9e4ac94b"
+  },
   "LPG-01": {
     "revision": "r0005",
     "slot": 1,

@@ -56,6 +56,36 @@
     },
     "cycleNote": "T2 only. All three fields report the MKI mean. Add the EXP-T1 load when planning the kit."
   },
+  "EXP-U1": {
+    "summary": "Paraphonic wavetable sequencer. Play up to five notes per chord with a shared envelope and filter. Try EXPR · RAND to vary a locked progression.",
+    "setup": "Put EXP-U2 on the next track with a trig on step 1. Enable cooperative memory. Load a WTB-03 pack in UW ROM1. Trigger U1 on all 16 steps. Try TRIG · RAND · AMT 13 · SIZE 5, then turn −.",
+    "controls": {
+      "-": "Turn either way for the minus action. With TRIG RAND, recall the basic rhythm and its accents.",
+      "+": "Turn either way for the plus action. With TRIG RAND, make a variation with the same hit count.",
+      "DIM": "Edit TRIG, PTCH, CHRD, VOIC, LEVL, DEC, POS or WAVE. HARM pairs PTCH and CHRD. EXPR varies the performance. ALL includes both.",
+      "FUNC": "Choose a transformation, SAVE or CLIP. Start with RAND. SHFT rotates by one position.",
+      "AMT": "TRIG RAND selects one of 24 rhythms. Other RAND + edits reach full range at 16. Use 17–24 for one to eight sets.",
+      "SIZE": "Limit the selection. With TRIG RAND, set the number of hits in LEN. With CLIP +, set paste length.",
+      "FROM": "Start the selection at this step. TRIG RAND uses the entire loop. CLIP remembers the source start on −.",
+      "MOTF": "Switch between 16 volatile drafts. In SAVE, select a target. Use + to store or − to recall. Reinitializing clears all drafts and saves."
+    },
+    "cycleNote": "U1 only. MKI mean with one voice and LPG off. Five voices with LPG 127 averaged 5,198 cycles. Add U2 separately."
+  },
+  "EXP-U2": {
+    "summary": "Set the key, chord shape and shared sound for EXP-U1. Lock ROOT, QNTZ and CHRD on U2 trigs to write a progression. Audio passes to the next neighbour.",
+    "setup": "Place directly after EXP-U1. Trigger on step 1 and set LEVEL to 0. Select TONAL in KIT → EDIT. For chord locks, trig both tracks on the same steps. Try C2 · MIN · 9TH with a UW pack in ROM1.",
+    "controls": {
+      "ROOT": "Set the pitch centre. Raw 22 gives C2 in TONAL. Use TONAL−1 or TONAL+1 in the kit for octave shifts.",
+      "QNTZ": "Choose one of 12 scales for the roots and chord tones. MIN gives natural minor. CHRM moves a major shape in semitones.",
+      "WAVE": "Choose a base table. 0–7 use ROM1, 8–15 use ROM2 and so on. Empty entries are silent.",
+      "POS": "Scan through the table. Each hit adds its own position offset to this setting.",
+      "DEC": "Set the decay of the voice and low-pass gate. At 127, OPEN holds the sound and ignores stored decay offsets.",
+      "LPG": "Control how far the resonant low-pass filter opens on each hit. 0 bypasses the gate.",
+      "CHRD": "0–13 build on each scale degree. 14–27 move a fixed shape in parallel. With MIN, choose 23 for minor ninths on every root.",
+      "LEN": "Count U1 trigs per loop. With trigs on 1, 5, 9 and 13, LEN 4 gives a one-bar phrase."
+    },
+    "cycleNote": "U2 only. All three fields report the MKI mean. Include the load of EXP-U1 and leave room for extra voices."
+  },
   "LPG-01": {
     "summary": "Filter cutoff and volume decay together. Use STRK for the attack and TIMB and SHPE to color the sound. DEC at 127 holds the gate open.",
     "setup": "Place the gate after the source. Set the source LEVEL to 0 and trigger both tracks together.",

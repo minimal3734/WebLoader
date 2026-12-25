@@ -1,6 +1,6 @@
 # minimal · MDLab
 
-This set contains 47 MDS 1.1 User Machines for MDX X.20-C. Choose
+This set contains 49 MDS 1.1 User Machines for MDX X.20-C. Choose
 **minimal** under **Author** or search by title, original module, keyword
 or MD code. Open a card for setup and a row for each knob. The small
 numbers below the knob name give its raw range. **Start** shows the raw
@@ -20,6 +20,7 @@ independent. Select a different free slot for each machine you intend to use.
 | Family | Track order |
 | --- | --- |
 | Exploratory Transformations | EXP-T1 sequencer and voice → EXP-T2 controls |
+| Exploratory Harmony | EXP-U1 chord sequencer and voice → EXP-U2 harmony and voice controls |
 | Four-Channel Stereo Ducking Mixer | Four sources → MIX-S1 left → MIX-S2 right |
 | Hikari Monos CV | NOI-H1 voice → NOI-H2 filter controls |
 | Noise Texture Synth | NOI-T1 voice → NOI-T2 controls |
@@ -37,6 +38,16 @@ and set its LEVEL to zero. Set TONAL on T2. Try TRIG · RAND · AMT 13 · SIZE 5
 and turn minus. Try EXPR · RAND to vary accents, decay and timbre while keeping the same notes and rhythm. Both machines are Quick development builds. The HTML
 guide includes three dry voice excerpts from the emulated EXP-T pair
 using Shrub wavetables. No sample pack is included in either machine.
+
+**EXP-U** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-U.html) · [Print PDF](EXP-U.pdf) · [EXP-U1 card](EXP-U1.png) · [EXP-U2 card](EXP-U2.png)
+
+Use U1 r0005 with U2 r0002 on adjacent tracks with cooperative memory.
+Load a WTB-03 pack in UW ROM1, enable TONAL on U2 and set its LEVEL to zero.
+Try C2 · MIN · 9TH. Put normal trigs on both tracks on steps 1, 5, 9 and 13
+and set LEN to 4. Lock ROOT, QNTZ and CHRD on U2 to write a progression.
+Try EXPR · RAND on U1 to change its articulation. The guide includes a
+chord comparison, 24 rhythm profiles and three dry DSP recordings.
+Both machines are Quick builds. Leave headroom for up to five voices.
 
 **RVB-D stereo** uses [D1 r0007](RVB-D1.png) with [D2 r0006](RVB-D2.png).
 If both machines are at r0006, only D1 needs updating. DECY 0–124 is unchanged.
@@ -96,8 +107,8 @@ track memory and leave both UW recording slots free.
 
 These are development builds. The current NOI-03 is the r0007
 noise gate test. NOI-04 r0005 passed MDLab DSP certification. The other
-46 entries are Quick builds. DSP checks do not establish firmware or
-hardware compatibility. For 45 machines, MDLab reports the measured
+48 entries are Quick builds. DSP checks do not establish firmware or
+hardware compatibility. For 47 machines, MDLab reports the measured
 MKI mean in all three cycle fields. Peak load can be higher, especially
 with additional voices and effects. NOI-03 and NOI-04 retain their separate
 cycle fields. Back up affected slots before testing on hardware.
