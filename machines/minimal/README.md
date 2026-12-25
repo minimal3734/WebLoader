@@ -1,6 +1,6 @@
 # minimal · MDLab
 
-This set contains 43 MDS 1.1 User Machines for MDX X.20-C. Choose
+This set contains 45 MDS 1.1 User Machines for MDX X.20-C. Choose
 **minimal** under **Author** or search by title, original module, keyword
 or MD code. Open a card for setup and a row for each knob. The small
 numbers below the knob name give its raw range. **Start** shows the raw
@@ -19,6 +19,7 @@ independent. Select a different free slot for each machine you intend to use.
 
 | Family | Track order |
 | --- | --- |
+| Exploratory Transformations | EXP-T1 sequencer and voice → EXP-T2 controls |
 | Hikari Monos CV | NOI-H1 voice → NOI-H2 filter controls |
 | Noise Texture Synth | NOI-T1 voice → NOI-T2 controls |
 | el-visio Dattorro Stereo Plate | Source → RVB-D1 left → RVB-D2 right |
@@ -26,6 +27,15 @@ independent. Select a different free slot for each machine you intend to use.
 | Alesis MIDIVerb I P41 Large Dark | Source → RVB-M1 left → RVB-M2 right |
 | Modular Reverb | Source → RVB-X1 through RVB-X6 in order |
 | Resonant Loop Reverb | Source → RVB-Y1 mono → RVB-Y2 left → RVB-Y3 right |
+
+**EXP-T** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-T.html) · [Print PDF](EXP-T.pdf) · [EXP-T1 card](EXP-T1.png) · [EXP-T2 card](EXP-T2.png)
+
+Load a WTB-03 pack into UW ROM1. Use T1 r0029 with T2 r0011 on the
+next track. Put normal trigs on every step of T1, trigger T2 on step 1
+and set its LEVEL to zero. Set TONAL on T2. Try TRIG · RAND · AMT 13 · SIZE 5
+and turn minus. Both machines are Quick development builds. The HTML
+guide includes three dry voice excerpts from the emulated EXP-T pair
+using Shrub wavetables. No sample pack is included in either machine.
 
 **RVB-D stereo** uses [D1 r0007](RVB-D1.png) with [D2 r0006](RVB-D2.png).
 If both machines are at r0006, only D1 needs updating. DECY 0–124 is unchanged.
@@ -67,7 +77,7 @@ Loading the machine itself leaves the samples unchanged.
 
 These are development builds. The current NOI-03 is the r0007
 noise gate test. NOI-04 r0005 passed MDLab DSP certification. The other
-42 entries are Quick builds. DSP checks do not establish firmware or
+44 entries are Quick builds. DSP checks do not establish firmware or
 hardware compatibility. For 41 machines, MDLab reports the measured
 MKI mean in all three cycle fields. Peak load can be higher, especially
 with additional voices and effects. NOI-03 and NOI-04 retain their separate

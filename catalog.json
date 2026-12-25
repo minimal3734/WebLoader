@@ -10147,6 +10147,260 @@
       "originalSlot": 1
     },
     {
+      "name": "DEV EXP-T1",
+      "id": "dev.28dcce474f03bf9750b0fd055d5",
+      "category": "EXP",
+      "label": "T1",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 19088,
+      "programWords": 5920,
+      "imports": 13,
+      "xWords": 64,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 2439,
+        "mkiDram": 2439,
+        "mkiSram": 2439
+      },
+      "contentId": "c67efefa9c307db33bdc964d82279ce4a7e670d8b81db2ae8780376f483d0cb4",
+      "sha256": "22b82e503d95c9e4982dfa0cdae9370e5942d7adcc293990fc67b7b5fd95060c",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "-",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "+",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DIM",
+          "default": 1,
+          "min": 0,
+          "max": 6
+        },
+        {
+          "name": "FUNC",
+          "default": 0,
+          "min": 0,
+          "max": 11
+        },
+        {
+          "name": "AMT",
+          "default": 2,
+          "min": 1,
+          "max": 24
+        },
+        {
+          "name": "SIZE",
+          "default": 16,
+          "min": 1,
+          "max": 16
+        },
+        {
+          "name": "FROM",
+          "default": 1,
+          "min": 1,
+          "max": 16
+        },
+        {
+          "name": "MOTF",
+          "default": 1,
+          "min": 1,
+          "max": 16
+        }
+      ],
+      "title": "Exploratory Transformations – Sequencer and Voice",
+      "type": "Sequencer",
+      "keywords": [
+        "Transformation",
+        "Sequencer",
+        "Operator",
+        "Wavetable",
+        "UW",
+        "LPG",
+        "Skalen",
+        "Zufall",
+        "Selektion",
+        "Neighbour",
+        "EXP-T2"
+      ],
+      "code": "EXP-T1",
+      "key": "minimal/EXP-T1.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/EXP-T1.syx",
+      "image": "machines/minimal/EXP-T1.png",
+      "fileHash": "260c791e477f8bf330d2ba95909c13a90ddd7d4e8b9bf30d96b1956b641e1db1",
+      "originalSlot": 7
+    },
+    {
+      "name": "DEV EXP-T2",
+      "id": "dev.f354902e73061cfd53615129bcd",
+      "category": "EXP",
+      "label": "T2",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 740,
+      "programWords": 77,
+      "imports": 0,
+      "xWords": 12,
+      "yWords": 9,
+      "cycles": {
+        "mkii": 479,
+        "mkiDram": 479,
+        "mkiSram": 479
+      },
+      "contentId": "7ebe3c76628bda6aa9895861953c87d5c747030b63ef23983862babf9f28a2ff",
+      "sha256": "10c987a251dec049d35ff916c03a5372fcfc12677aa42d19b505e7fe52a84bb5",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "ROOT",
+          "default": 22,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "QNTZ",
+          "default": 0,
+          "min": 0,
+          "max": 11
+        },
+        {
+          "name": "WAVE",
+          "default": 0,
+          "min": 0,
+          "max": 63
+        },
+        {
+          "name": "POS",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DEC",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LPG",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SPAN",
+          "default": 24,
+          "min": 0,
+          "max": 24
+        },
+        {
+          "name": "LEN",
+          "default": 16,
+          "min": 1,
+          "max": 16
+        }
+      ],
+      "title": "Exploratory Transformations – Voice and Selection Controls",
+      "type": "Parameter bank",
+      "keywords": [
+        "Transformation",
+        "Sequencer",
+        "Operator",
+        "Wavetable",
+        "UW",
+        "LPG",
+        "Skalen",
+        "Zufall",
+        "Selektion",
+        "Neighbour",
+        "EXP-T1"
+      ],
+      "code": "EXP-T2",
+      "key": "minimal/EXP-T2.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/EXP-T2.syx",
+      "image": "machines/minimal/EXP-T2.png",
+      "fileHash": "41709c30e979d6be69134840bb881cb7ca3ab7aa2345ceb1f54f2a66d0a3daed",
+      "originalSlot": 8
+    },
+    {
       "name": "DEV LPG-01",
       "id": "dev.f228787b1378ee6b40806b95080",
       "category": "LPG",

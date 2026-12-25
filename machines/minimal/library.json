@@ -34,6 +34,40 @@
       "modulierte verzögerung"
     ]
   },
+  "EXP-T1": {
+    "title": "Exploratory Transformations – Sequencer and Voice",
+    "type": "Sequencer",
+    "keywords": [
+      "Transformation",
+      "Sequencer",
+      "Operator",
+      "Wavetable",
+      "UW",
+      "LPG",
+      "Skalen",
+      "Zufall",
+      "Selektion",
+      "Neighbour",
+      "EXP-T2"
+    ]
+  },
+  "EXP-T2": {
+    "title": "Exploratory Transformations – Voice and Selection Controls",
+    "type": "Parameter bank",
+    "keywords": [
+      "Transformation",
+      "Sequencer",
+      "Operator",
+      "Wavetable",
+      "UW",
+      "LPG",
+      "Skalen",
+      "Zufall",
+      "Selektion",
+      "Neighbour",
+      "EXP-T1"
+    ]
+  },
   "LPG-01": {
     "title": "Steady State Fate SSG Mono Low Pass Gate",
     "type": "Filter",

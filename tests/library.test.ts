@@ -45,7 +45,7 @@ test('The minimal catalog contains the active MDLab snapshot with its original d
   const local = filterMachines(machines, { manufacturer: 'minimal' });
   const snapshots = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
   const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
-  assert.equal(local.length, 43);
+  assert.equal(local.length, 45);
   assert.deepEqual(local.map(m => m.code), Object.keys(snapshots).sort());
   assert.deepEqual(Object.keys(guides).sort(), Object.keys(snapshots).sort());
   for (const code of ['NOI-05', 'NFX-DC', 'NFX-OT', 'RVB-MR', 'RVB-XA', 'RVB-XB']) {
@@ -176,6 +176,7 @@ test('All three RVB-Y guides describe the matching stereo revision set', async (
 });
 
 test('MDLab adaptations can be found by original name, alias or chain', () => {
+  assert.deepEqual(codes('exploratory transformations'), ['EXP-T1', 'EXP-T2']);
   assert.deepEqual(codes('hikari monos'), ['NOI-H1', 'NOI-H2']);
   assert.deepEqual(codes('over the top kompressor'), ['OTT-01']);
   assert.deepEqual(codes('ott compressor'), ['OTT-01']);

@@ -11,6 +11,8 @@ button.primary:hover:not(:disabled), button.connect:hover:not(:disabled) { backg
 :focus-visible { outline: 2px solid #ddd; outline-offset: 3px; }
 [hidden] { display: none !important; }
 a { color: inherit; }
+.exp-guides { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 18px; padding: 6px 0; }
+.exp-guides a { color: inherit; font-size: 14px; font-weight: 600; text-underline-offset: 3px; padding: 6px 0; }
 .credits-link { display: block; text-align: center; color: var(--muted); font-size: 12px; padding: 6px; }
 h1, h2, h3, p { margin: 0; }
 h2 { font-size: 18px; font-weight: 600; }

@@ -26,6 +26,36 @@
       "RATE": "Sets the speed of the sine sweep from 0.05 to 5 Hz. Turn up DPTH to hear it."
     }
   },
+  "EXP-T1": {
+    "summary": "Monophonic wavetable sequencer. Shape up to 16 steps with 24 rhythm profiles, then change pitch, accents, decay or timbre independently.",
+    "setup": "Put EXP-T2 on the next track and trigger it on step 1. Set a normal trig on every step of EXP-T1. Load a WTB-03 pack in UW ROM1. Try TRIG · RAND · AMT 13 · SIZE 5, then move −.",
+    "controls": {
+      "-": "Turn either way for the minus action. With TRIG RAND, recall the basic rhythm and its accents.",
+      "+": "Turn either way for the plus action. With TRIG RAND, make a variation with the same hit count.",
+      "DIM": "Choose TRIG, PTCH, LEVL, DEC, POS, WAVE or ALL. PTCH is the default.",
+      "FUNC": "Choose a transformation, SAVE or CLIP. Start with RAND. SHFT rotates by one position.",
+      "AMT": "TRIG RAND selects a rhythm. For other rows, RAND + at 16 uses the full range. 17–24 distribute one to eight sets.",
+      "SIZE": "Limit the selection. With TRIG RAND, set the number of hits in LEN. With CLIP +, set paste length.",
+      "FROM": "Start the selection at this step. TRIG RAND uses the entire loop. CLIP remembers the source start on −.",
+      "MOTF": "Switch between 16 volatile drafts. In SAVE, select a target. Use + to store or − to recall. Reinitializing clears all drafts and saves."
+    },
+    "cycleNote": "T1 only. All three fields report the MKI mean with LPG off. Editing can cost more. Add T2 separately."
+  },
+  "EXP-T2": {
+    "summary": "Sound controls for EXP-T1. This track passes the mono voice on to a neighbour effect and holds motifs 9–16 and the clipboard.",
+    "setup": "Place immediately to the right of EXP-T1. Trigger on step 1. Set track LEVEL to 0 to avoid doubling. Select TONAL in KIT → EDIT. Load WTB-03 packs into UW ROM1–8.",
+    "controls": {
+      "ROOT": "Set the pitch centre. Raw 22 gives C2 in TONAL. Use TONAL−1 or TONAL+1 in the kit for octave shifts.",
+      "QNTZ": "Choose one of 12 scales, from chromatic to octaves. Stored pitch steps follow the new scale.",
+      "WAVE": "Choose a base table. 0–7 use ROM1, 8–15 use ROM2 and so on. Empty entries are silent.",
+      "POS": "Scan through the table. Each hit adds its own position offset to this setting.",
+      "DEC": "Set the decay of the voice and low-pass gate. At 127, OPEN holds the sound and ignores stored decay offsets.",
+      "LPG": "Control how far the resonant low-pass filter opens on each hit. 0 bypasses the gate.",
+      "SPAN": "Limit pitch to this many semitones above and below ROOT. Set 0 for one pitch with changing timbres.",
+      "LEN": "Set the loop length. Shortening it hides later steps. Try 15 against a 16-step drum pattern."
+    },
+    "cycleNote": "T2 only. All three fields report the MKI mean. Add the EXP-T1 load when planning the kit."
+  },
   "LPG-01": {
     "summary": "Filter cutoff and volume decay together. Use STRK for the attack and TIMB and SHPE to color the sound. DEC at 127 holds the gate open.",
     "setup": "Place the gate after the source. Set the source LEVEL to 0 and trigger both tracks together.",
