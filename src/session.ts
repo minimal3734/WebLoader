@@ -9,7 +9,10 @@ export interface Commit { generation: number; contentPrefix: string; slot: numbe
 // A receiver armed in MACHINE MGR can redirect a dump. The ACK identifies
 // the file's wire address only, so never expose it as an installed slot.
 export type ManualCommit = Omit<Commit, 'slot'> & { wireSlot: number };
-export class TimeoutError extends Error { constructor() { super('Timed out waiting for a matching MIDI reply.'); } }
+export class TimeoutError extends Error { constructor(message = 'Timed out waiting for a matching MIDI reply.') { super(message); } }
+export class SlotBusyError extends TimeoutError {
+  constructor() { super('Machinedrum is still busy. Try again when it is idle.'); }
+}
 export class Rejected extends Error {
   reply: Packet; reason: number; detail: number; reference: number;
   constructor(p: Packet) {
@@ -118,9 +121,10 @@ export class Session {
     this.state = { revision, enhancedGui, caps: { slots: 0, maxBytes: 0, maxWords: 0, maxPacket: 0, codec: 0, source: 'device' } };
     this.state.caps = await this.probeCaps(signal); return this.state;
   }); }
-  async readSlot(slot: number, signal?: AbortSignal): Promise<SlotState & { bytes?: Uint8Array; data?: Uint8Array }> {
+  async readSlot(slot: number, signal?: AbortSignal, onProgress?: (p: Progress) => void): Promise<SlotState & { bytes?: Uint8Array; data?: Uint8Array }> {
     check(slot >= 1 && slot <= Math.min(this.state?.caps.slots ?? 0, 16), 'This slot is not supported in version 0.1.');
-    const box = new Inbox(this.link), deadline = Date.now() + this.timing.read, frames: Uint8Array[] = [];
+    const box = new Inbox(this.link), frames: Uint8Array[] = [];
+    let deadline = Date.now() + this.timing.read;
     const request = () => {
       aborted(signal);
       const id = this.nextId();
@@ -128,32 +132,41 @@ export class Session {
       return id;
     };
     try {
-      let id = request(), retryAt = deadline, retries = 0;
+      let id = request(), retryAt: number | undefined, busyCount = 0;
       while (true) {
         let p: Packet;
-        try { p = await this.nextPacket(box, retryAt, signal); }
+        try { p = await this.nextPacket(box, retryAt ?? deadline, signal); }
         catch (error) {
-          if (!(error instanceof TimeoutError) || retryAt === deadline || Date.now() >= deadline) throw error;
-          check(retries < 3, 'Machinedrum is still busy. Refresh slots and try again.');
-          retries++; retryAt = deadline;
+          if (!(error instanceof TimeoutError) || retryAt === undefined) throw error;
+          if (retryAt >= deadline || Date.now() >= deadline) throw new SlotBusyError();
+          retryAt = undefined;
           id = request(); continue;
         }
         if (p.transaction !== id || p.slot !== slot - 1) continue;
         // X.20-C/D can answer the next dump request with WAIT/Busy after a
         // commit, then stay silent. Allow a late response before issuing a
-        // fresh read. Never restart a dump in progress or extend its deadline.
-        if (!frames.length && p.command === CMD.WAIT && p.sequence === 127 &&
+        // fresh read. Repeated WAITs for one request cannot postpone the retry.
+        if (!frames.length && retryAt === undefined && p.command === CMD.WAIT && p.sequence === 127 &&
             p.body.length === 2 && p.body[0] === CMD.REQUEST && p.body[1] === 11) {
-          retryAt = Math.min(retryAt, Date.now() + this.timing.readBusy * 2 ** retries);
+          const delay = Math.min(this.timing.readBusy * 2 ** busyCount, 2000);
+          retryAt = Math.min(deadline, Date.now() + delay);
+          busyCount++;
+          onProgress?.({ stage: 'Machinedrum busy · waiting (' + busyCount + ')', fraction: 0 });
           continue;
         }
         if ((p.command === CMD.NAK || p.command === CMD.CANCEL) && p.sequence === 127 && p.body[0] === CMD.REQUEST && p.body.length === (p.command === CMD.NAK ? 4 : 2)) {
           const error = new Rejected(p);
-          if (this.compatibility && this.state?.revision === 'X20' && p.command === CMD.NAK && error.reason === 12 && error.detail === 0) return { slot, status: 'empty', source: 'NAK 12 / X.20-C rule', checkedAt: new Date().toISOString() };
+          if (!frames.length && this.compatibility && this.state?.revision === 'X20' && p.command === CMD.NAK && error.reason === 12 && error.detail === 0) return { slot, status: 'empty', source: 'NAK 12 / X.20-C rule', checkedAt: new Date().toISOString() };
           throw error;
         }
         if (![CMD.HEADER, CMD.DATA, CMD.END].includes(p.command as 1)) continue;
-        retryAt = deadline;
+        // A large occupied slot can take most of a read window on DIN MIDI.
+        // Give a late header one full window, never restart an active dump.
+        if (!frames.length && busyCount && p.command === CMD.HEADER) {
+          deadline = Date.now() + this.timing.read;
+          onProgress?.({ stage: 'Reading target', fraction: 0 });
+        }
+        retryAt = undefined;
         frames.push(encodePacket(p)); check(frames.length <= 129, 'MDS dump exceeds the maximum size.');
         if (p.command !== CMD.END) continue;
         const bytes = concat(...frames), dump = await decodeDump(bytes);
@@ -248,7 +261,7 @@ export class Session {
       check(target.status !== 'unknown', 'Refresh the target slot before loading.');
       const info = await inspectPackage(data); onProgress({ stage: 'Checking target', fraction: 0 });
       const revision = await this.identity(signal); check(revision === 'X20', 'Device changed. Reconnect MIDI.');
-      const prior = await this.readSlot(target.slot, signal);
+      const prior = await this.readSlot(target.slot, signal, onProgress);
       check(prior.status === target.status && (prior.status !== 'occupied' || prior.info?.sha256 === target.info?.sha256), 'Target contents changed. Refresh slots and add the transfer again.');
       check(await this.mdx(signal), 'Enhanced GUI is unavailable.');
       onProgress({ stage: 'Preparing receiver', fraction: 0.06 }); await this.prepare(signal);

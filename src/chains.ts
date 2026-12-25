@@ -62,6 +62,7 @@ export function planPlacement(group: Machine[], start: number, slots: SlotState[
 // the device separately for every transfer.
 export function queueIssue(jobs: Transfer[], slots: SlotState[]) {
   for (const { status, target } of jobs) {
+    if (status === 'error') return 'Review and remove the failed transfer for ' + slotName(target.slot) + ' before continuing.';
     if (status !== 'queued') continue;
     const current = slots[target.slot - 1];
     if (!current || current.status === 'unknown') return 'Refresh slots to check ' + slotName(target.slot) + '.';

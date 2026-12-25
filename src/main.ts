@@ -5,7 +5,7 @@ import { waveBrowser } from './waves.ts';
 import { decodeDump, sha256 } from './protocol.ts';
 import { filterMachines, machineLabel, type Machine } from './library.ts';
 import { indexChains, planPlacement, queueIssue, slotName, slotRange } from './chains.ts';
-import { Session } from './session.ts';
+import { Session, SlotBusyError } from './session.ts';
 import type { SlotState, Commit, ManualCommit } from './session.ts';
 import { WebMidiLink } from './webmidi.ts';
 import { download } from './download.ts';
@@ -611,8 +611,15 @@ function events() {
         slots[job.target.slot - 1] = result; job.status = 'done'; job.message = 'Loaded';
         renderSlots(); renderStats(); renderQueue();
       } catch (error) {
-        job.status = job.commit ? 'done' : 'error'; job.message = (job.commit ? 'Loaded · completion error: ' : '') + (error instanceof Error ? error.message : String(error));
-        if (!job.commit) slots[job.target.slot - 1] = { slot: job.target.slot, status: 'unknown' };
+        if (error instanceof SlotBusyError && !job.commit) {
+          // No write started. Keep the reviewed snapshot and retry this slot first.
+          job.status = 'queued';
+          job.message = 'Still busy · choose Load machines to resume';
+        } else {
+          job.status = job.commit ? 'done' : 'error';
+          job.message = (job.commit ? 'Loaded · completion error: ' : '') + (error instanceof Error ? error.message : String(error));
+          if (!job.commit) slots[job.target.slot - 1] = { slot: job.target.slot, status: 'unknown' };
+        }
         renderSlots(); renderStats(); renderQueue(); throw error;
       }
     }

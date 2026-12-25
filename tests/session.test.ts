@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { DemoLink, demoKit } from '../src/demo.ts';
-import { Session, Rejected, TimeoutError } from '../src/session.ts';
+import { Session, Rejected, TimeoutError, SlotBusyError } from '../src/session.ts';
 import type { Commit } from '../src/session.ts';
 import { CMD, packet, decodePacket, encodePacket, decodeDump, encodeDump, concat, equal } from '../src/protocol.ts';
 import type { Packet } from '../src/protocol.ts';
@@ -85,6 +85,39 @@ test('Queued installs retry only the busy slot read after each commit', async ()
   assert.equal(link.listeners.size, 0);
 });
 
+test('RVB-X loads U01–U06 in order through repeated WAIT/Busy after each commit', async () => {
+  const { session, link } = await setup();
+  session.timing.read = 1000;
+  session.timing.readBusy = 2;
+  session.timing.total = 2000;
+  const slots = [1, 2, 3, 4, 5, 6];
+  const commits: number[] = [];
+  const attempts = new Map<number, number>();
+  link.onRead = p => {
+    const n = (attempts.get(p.slot) ?? 0) + 1;
+    attempts.set(p.slot, n);
+    if (!p.slot || n > 5) return false;
+    link.reply(busyRead(p));
+    return true;
+  };
+  const stages: string[] = [];
+  for (const slot of slots) {
+    const file = new URL('../machines/minimal/RVB-X' + slot + '.syx', import.meta.url);
+    const { data } = await decodeDump(new Uint8Array(await readFile(file)));
+    await session.install(data, { slot, status: 'empty' }, p => stages.push(p.stage), c => commits.push(c.slot));
+    assert.deepEqual(link.memory.get(slot), data);
+  }
+  assert.deepEqual(commits, slots);
+  assert.deepEqual([...attempts.values()], [1, 6, 6, 6, 6, 6]);
+  const reads = link.commands().filter(p => p.command === CMD.REQUEST);
+  assert.equal(new Set(reads.map(p => p.transaction)).size, reads.length);
+  for (const command of [CMD.HEADER, CMD.END]) {
+    assert.deepEqual(link.commands().filter(p => p.command === command).map(p => p.slot + 1), slots);
+  }
+  assert.ok(stages.some(s => /busy/i.test(s)));
+  assert.equal(link.listeners.size, 0);
+});
+
 test('A stale empty reply after Busy cannot authorize overwriting a changed target', async () => {
   const { session, link } = await setup();
   const target = await session.readSlot(2);
@@ -129,20 +162,74 @@ test('Only a matching, intact WAIT/Busy for Dump Request schedules a retry', asy
   assert.equal(link.commands().filter(p => p.command === CMD.REQUEST).length, 1);
 });
 
-test('Busy retries stop at the retry limit, the original read deadline or cancellation', async () => {
-  for (const mode of ['limit', 'deadline', 'abort']) {
+const flush = () => new Promise<void>(resolve => setImmediate(resolve));
+
+test('Continuous Busy backs off to 2 s and stops at 30 s without writing', async t => {
+  const link = new Device(), session = new Session(link);
+  await session.connect();
+  t.mock.timers.enable({ apis: ['Date', 'setTimeout'], now: 0 });
+  const reads: number[] = [];
+  link.onRead = p => {
+    reads.push(Date.now());
+    link.reply(busyRead(p));
+    link.reply(busyRead(p));
+    return true;
+  };
+  const stopped = assert.rejects(session.readSlot(1), SlotBusyError);
+  await flush();
+  for (let ms = 0; ms < 30000; ms += 250) {
+    t.mock.timers.tick(250);
+    await flush();
+  }
+  await stopped;
+  assert.deepEqual(reads, [0, 250, 750, 1750, ...Array.from({ length: 14 }, (_, i) => 3750 + 2000 * i)]);
+  assert.ok(link.commands().every(p => p.command === CMD.CAP_REQUEST || p.command === CMD.REQUEST));
+  assert.equal(link.listeners.size, 0);
+});
+
+test('A late header after Busy has time for the dump without another request', async t => {
+  const { session, link } = await setup();
+  const frames = await encodeDump(sample.data, 1, 1);
+  t.mock.timers.enable({ apis: ['Date', 'setTimeout'] });
+  session.timing.readBusy = 90;
+  let attempt = 0;
+  link.onRead = p => {
+    if (++attempt === 1) link.reply(busyRead(p));
+    else {
+      const reply = (frame: Packet) => link.reply({ ...frame, transaction: p.transaction });
+      reply(frames[0]);
+      setTimeout(() => frames.slice(1).forEach(reply), 80);
+    }
+    return true;
+  };
+  const result = session.readSlot(1);
+  await flush();
+  t.mock.timers.tick(90);
+  await flush();
+  t.mock.timers.tick(80);
+  assert.equal((await result).info?.sha256, sample.info.sha256);
+  assert.equal(attempt, 2);
+});
+
+test('Busy wait can be canceled and does not retry silence, NAK or a partial dump', async () => {
+  const [header] = await encodeDump(sample.data, 1, 1);
+  for (const mode of ['abort', 'silent', 'reject', 'partial']) {
     const { session, link } = await setup();
     const controller = new AbortController();
-    session.timing.read = mode === 'deadline' ? 20 : 1000;
-    if (mode !== 'limit') session.timing.readBusy = 100;
+    let attempts = 0;
     link.onRead = p => {
-      link.reply(busyRead(p));
-      if (mode === 'abort') setTimeout(() => controller.abort(), 1);
+      if (++attempts === 1) {
+        link.reply(busyRead(p));
+        if (mode === 'abort') controller.abort();
+      } else if (mode !== 'silent') {
+        if (mode === 'partial') link.reply({ ...header, transaction: p.transaction });
+        link.reply(packet(CMD.NAK, p.transaction, p.slot, 127, Uint8Array.of(CMD.REQUEST, mode === 'partial' ? 12 : 11, 0, 0)));
+      }
       return true;
     };
-    await assert.rejects(session.readSlot(1, controller.signal),
-      mode === 'limit' ? /still busy/ : mode === 'deadline' ? TimeoutError : { name: 'AbortError' });
-    assert.equal(link.commands().filter(p => p.command === CMD.REQUEST).length, mode === 'limit' ? 4 : 1);
+    await assert.rejects(session.readSlot(1, controller.signal), mode === 'abort' ? { name: 'AbortError' } :
+      mode === 'silent' ? (e: unknown) => e instanceof TimeoutError && !(e instanceof SlotBusyError) : Rejected);
+    assert.equal(attempts, mode === 'abort' ? 1 : 2);
     assert.equal(link.listeners.size, 0);
   }
 });

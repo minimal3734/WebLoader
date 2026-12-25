@@ -74,6 +74,17 @@ test('Occupied targets retain their own snapshots for review and completed trans
   assert.equal(plan.items[1].target.info?.sha256, group('OTT-01')[0].sha256);
 });
 
+test('A failed chain member cannot be silently skipped on the next load', () => {
+  const scanned = slots.map(s => ({ ...s, status: 'empty' as const }));
+  const jobs = ['done', 'error', 'queued'].map((status, i) => ({ status, target: scanned[i] }));
+  assert.match(queueIssue(jobs, scanned)!, /failed transfer.*U02/);
+  jobs[1].status = 'queued';
+  assert.equal(queueIssue(jobs, scanned), undefined);
+  const changed: SlotState[] = [...scanned];
+  changed[1] = { slot: 2, status: 'occupied', info: group('OTT-01')[0] };
+  assert.match(queueIssue(jobs, changed)!, /U02 has changed/);
+});
+
 test('An offline chain with a newly discovered conflict is blocked before the first transfer', () => {
   const plan = planPlacement(group('RVB-Y1'), 4, slots, []);
   assert.ok(plan.ok);

@@ -52,8 +52,12 @@ stops. Enhanced GUI must be available. The loader sends four NO key presses
 to leave an open MACHINE MGR. Retargeting preserves the MDS payload bytes.
 
 The queue clears automatically once the device confirms every machine.
-Completed transfers remain in the session log. If a transfer fails or you
-cancel, the queue stays visible so you can review each slot.
+Completed transfers remain in the session log. When the device reports Busy
+while checking a slot, WebLoader retries the read for up to 30 seconds.
+If the device stays busy, leave the same bank selected and choose **Load
+machines** when it is idle. The queue checks the same slot again and skips
+machines already confirmed in this queue. If a transfer fails or you
+cancel, review and remove any failed entry before continuing.
 
 For a User Machine, **Loaded** means the device returned the final commit ACK.
 Machine transfers have no automatic backup or readback comparison. If a commit is unconfirmed, refresh
