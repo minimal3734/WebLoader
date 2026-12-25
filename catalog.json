@@ -10843,7 +10843,7 @@
           "max": 127
         }
       ],
-      "title": "MIX-03 Four-Channel Stereo Ducking Mixer – Master / Left",
+      "title": "Four-Channel Stereo Ducking Mixer – Master / Left",
       "type": "Mixer",
       "keywords": [
         "MIX-03",
@@ -10969,7 +10969,7 @@
           "max": 127
         }
       ],
-      "title": "MIX-03 Four-Channel Stereo Ducking Mixer – Ducking Controls / Right",
+      "title": "Four-Channel Stereo Ducking Mixer – Ducking Controls / Right",
       "type": "Parameter bank",
       "keywords": [
         "MIX-03",

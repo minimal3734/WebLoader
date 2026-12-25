@@ -88,7 +88,7 @@ code even when the other members are hidden by your search.
 | Master by minimal | Machines queued in order |
 | --- | --- |
 | EXP-T1 | EXP-T1 → EXP-T2 |
-| [MIX-S1](machines/minimal/README.md#mix-03-stereo-ducking-mixer) | MIX-S1 → MIX-S2 |
+| [MIX-S1](machines/minimal/README.md#four-channel-stereo-ducking-mixer) | MIX-S1 → MIX-S2 |
 | NOI-H1 | NOI-H1 → NOI-H2 |
 | NOI-T1 | NOI-T1 → NOI-T2 |
 | RVB-D1 | RVB-D1 → RVB-D2 |

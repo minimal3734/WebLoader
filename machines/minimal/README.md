@@ -20,7 +20,7 @@ independent. Select a different free slot for each machine you intend to use.
 | Family | Track order |
 | --- | --- |
 | Exploratory Transformations | EXP-T1 sequencer and voice → EXP-T2 controls |
-| MIX-03 Stereo Ducking Mixer | Four sources → MIX-S1 left → MIX-S2 right |
+| Four-Channel Stereo Ducking Mixer | Four sources → MIX-S1 left → MIX-S2 right |
 | Hikari Monos CV | NOI-H1 voice → NOI-H2 filter controls |
 | Noise Texture Synth | NOI-T1 voice → NOI-T2 controls |
 | el-visio Dattorro Stereo Plate | Source → RVB-D1 left → RVB-D2 right |
@@ -74,9 +74,9 @@ samples in UW ROM slots. Open [Wavetables](../../README.md#wavetables-for-wtb-03
 to audition and load a single table or all eight members of a pack.
 Loading the machine itself leaves the samples unchanged.
 
-### MIX-03 Stereo Ducking Mixer
+### Four-Channel Stereo Ducking Mixer
 
-Search for **MIX-03** and select **MIX-S1** to queue the pair. Both r0001
+Search for **MIX-S1** and select **Queue 2 machines** to add the pair. Both r0001
 files are Quick builds. Their original targets are U01 and U02. They use
 track memory and leave both UW recording slots free.
 

@@ -130,9 +130,13 @@ test('All reverb cards explain the return and the matching stereo setup', () => 
   }
 });
 
-test('MIX-03 finds both stereo mixer tracks with levels on the master and ducking on the right', () => {
+test('MIX-S titles omit the old search alias and the master queues both mixer tracks', () => {
   const pair = filterMachines(machines, { query: 'MIX-03' });
   assert.deepEqual(pair.map(m => m.code), ['MIX-S1', 'MIX-S2']);
+  assert.deepEqual(pair.map(m => m.title), [
+    'Four-Channel Stereo Ducking Mixer – Master / Left',
+    'Four-Channel Stereo Ducking Mixer – Ducking Controls / Right',
+  ]);
   assert.deepEqual(indexChains(machines).get(pair[0].key), pair);
   assert.deepEqual(pair.map(m => m.originalSlot), [1, 2]);
   assert.deepEqual(pair.map(m => m.parameters.map(p => p.name)), [

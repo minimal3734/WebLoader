@@ -213,7 +213,7 @@
     },
     "metadata": {
       "path": "machines/minimal/library.json",
-      "sha256": "fd67bbff4579801c109248a827443eda64fca7fe6f2dee23248d30b74f79ec2f"
+      "sha256": "2e6770aac581bbeb8f0a7d05a92466d9eb532fe908b772b9139e77a4ca4ae002"
     },
     "guides": {
       "path": "scripts/data/minimal-guides.json",
