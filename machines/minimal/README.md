@@ -31,10 +31,10 @@ independent. Select a different free slot for each machine you intend to use.
 
 **EXP-T** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-T.html) · [Print PDF](EXP-T.pdf) · [EXP-T1 card](EXP-T1.png) · [EXP-T2 card](EXP-T2.png)
 
-Load a WTB-03 pack into UW ROM1. Use T1 r0029 with T2 r0011 on the
+Load a WTB-03 pack into UW ROM1. Use T1 r0030 with T2 r0011 on the
 next track. Put normal trigs on every step of T1, trigger T2 on step 1
 and set its LEVEL to zero. Set TONAL on T2. Try TRIG · RAND · AMT 13 · SIZE 5
-and turn minus. Both machines are Quick development builds. The HTML
+and turn minus. Try EXPR · RAND to vary accents, decay and timbre while keeping the same notes and rhythm. Both machines are Quick development builds. The HTML
 guide includes three dry voice excerpts from the emulated EXP-T pair
 using Shrub wavetables. No sample pack is included in either machine.
 

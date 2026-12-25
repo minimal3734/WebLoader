@@ -27,12 +27,12 @@
     }
   },
   "EXP-T1": {
-    "summary": "Monophonic wavetable sequencer. Shape up to 16 steps with 24 rhythm profiles, then change pitch, accents, decay or timbre independently.",
+    "summary": "Monophonic wavetable sequencer with 24 rhythm profiles. Try EXPR · RAND to vary level, decay and timbre while keeping the notes and rhythm.",
     "setup": "Put EXP-T2 on the next track and trigger it on step 1. Set a normal trig on every step of EXP-T1. Load a WTB-03 pack in UW ROM1. Try TRIG · RAND · AMT 13 · SIZE 5, then move −.",
     "controls": {
       "-": "Turn either way for the minus action. With TRIG RAND, recall the basic rhythm and its accents.",
       "+": "Turn either way for the plus action. With TRIG RAND, make a variation with the same hit count.",
-      "DIM": "Choose TRIG, PTCH, LEVL, DEC, POS, WAVE or ALL. PTCH is the default.",
+      "DIM": "Choose TRIG, PTCH, LEVL, DEC, POS, WAVE, EXPR or ALL. EXPR edits expression and keeps pitch in place. ALL includes pitch.",
       "FUNC": "Choose a transformation, SAVE or CLIP. Start with RAND. SHFT rotates by one position.",
       "AMT": "TRIG RAND selects a rhythm. For other rows, RAND + at 16 uses the full range. 17–24 distribute one to eight sets.",
       "SIZE": "Limit the selection. With TRIG RAND, set the number of hits in LEN. With CLIP +, set paste length.",

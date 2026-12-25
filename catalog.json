@@ -10148,13 +10148,13 @@
     },
     {
       "name": "DEV EXP-T1",
-      "id": "dev.28dcce474f03bf9750b0fd055d5",
+      "id": "dev.32a502bf3a8780fe8a043455df6",
       "category": "EXP",
       "label": "T1",
       "version": "0.1",
       "mdsVersion": "1.1",
-      "bytes": 19088,
-      "programWords": 5920,
+      "bytes": 19104,
+      "programWords": 5921,
       "imports": 13,
       "xWords": 64,
       "yWords": 64,
@@ -10163,8 +10163,8 @@
         "mkiDram": 2439,
         "mkiSram": 2439
       },
-      "contentId": "c67efefa9c307db33bdc964d82279ce4a7e670d8b81db2ae8780376f483d0cb4",
-      "sha256": "22b82e503d95c9e4982dfa0cdae9370e5942d7adcc293990fc67b7b5fd95060c",
+      "contentId": "f3f2c3e1491f4c9099c89bd9d5705cfb60f945cdc0dff83d23bc8374618d36af",
+      "sha256": "6794bf96057e7c67cfe0fcc97e1e037ea4748454bacc22641c5cb40cc887b93b",
       "sprite": [
         0,
         0,
@@ -10216,7 +10216,7 @@
           "name": "DIM",
           "default": 1,
           "min": 0,
-          "max": 6
+          "max": 7
         },
         {
           "name": "FUNC",
@@ -10270,7 +10270,7 @@
       "fileVersion": "",
       "file": "machines/minimal/EXP-T1.syx",
       "image": "machines/minimal/EXP-T1.png",
-      "fileHash": "260c791e477f8bf330d2ba95909c13a90ddd7d4e8b9bf30d96b1956b641e1db1",
+      "fileHash": "eedbcb27850b1dcaec6ec48cb184b999b9b163e04fdaa28da6ad59bad02acde8",
       "originalSlot": 7
     },
     {
