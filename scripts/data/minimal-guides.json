@@ -26,6 +26,36 @@
       "RATE": "Sets the speed of the sine sweep from 0.05 to 5 Hz. Turn up DPTH to hear it."
     }
   },
+  "EXP-G1": {
+    "summary": "Turn a sustained sound into stereo pulses. Pick a rhythm, then move its accents, lengths or pan positions independently.",
+    "setup": "Use three adjacent tracks with cooperative memory. Put the source on the left at LEVEL 0. Pan G1 hard left and G2 hard right at equal levels. Trigger G1 on every step and G2 on step 1.",
+    "controls": {
+      "-": "Turn either way for the minus action. With TRIG RAND, recall the basic rhythm and its accents.",
+      "+": "Turn either way for the plus action. With TRIG RAND, make a variation with the same hit count.",
+      "DIM": "Choose TRIG, LEVL, ATK, HOLD, DEC, LPG or PAN. EXPR groups the six values. ALL can also move rests.",
+      "FUNC": "Start with RAND. Try TRIG · RAND · AMT 13 · SIZE 5 and turn − for a five-hit funk rhythm.",
+      "AMT": "Pick one of 24 rhythms for TRIG RAND. On value rows, RAND + at 16 uses the full range. 17–24 distribute one to eight sets.",
+      "SIZE": "Limit the selection. With TRIG RAND, set the number of hits in LEN. With CLIP +, set paste length.",
+      "FROM": "Start the selection at this step. TRIG RAND uses the entire loop. CLIP remembers the source start on −.",
+      "MOTF": "Switch between 16 volatile drafts. In SAVE, select a target. Use + to store or − to recall. Reinitializing clears all drafts and saves."
+    },
+    "cycleNote": "G1 only. All fields show the MKI mean with LPG and SLEW off. Add G2 and the source. Leave headroom for group edits."
+  },
+  "EXP-G2": {
+    "summary": "Right output and live controls for EXP-G1. Adjust FEEL to bring out the accents, or set DPTH to 0 and use the pair as an auto-panner.",
+    "setup": "Place directly after G1. Trigger G2 on step 1. Pan G1 hard left and G2 hard right at equal levels. Keep the source active immediately before G1. Set its LEVEL to 0 for the gated signal alone.",
+    "controls": {
+      "ATK": "Set the rise time to the peak, from one DSP block to about 500 ms. Each active hit starts a new attack.",
+      "DEC": "Set the exponential decay after HOLD. 0 gives a short tail. 127 takes about four seconds to fall by 60 dB.",
+      "LPG": "Set how strongly the low-pass filter closes as the gate decays. An effective value of 0 bypasses the filter.",
+      "DPTH": "Choose how far the gate closes. 127 closes fully. 64 leaves about half the signal. 0 bypasses gain and filter modulation.",
+      "FEEL": "Scale LEVL and DEC offsets during playback. 0 evens them out, 64 plays them as written and 127 nearly doubles them.",
+      "SLEW": "Smooth PAN moves. At 127 a full left-to-right sweep takes about one second. Set the positions with DIM PAN on G1.",
+      "HOLD": "Keep the gate at its peak before decay. 64 holds for about 127 ms. The next hit can cut the hold short.",
+      "LEN": "Count G1 trigs per loop. With a normal trig on every step, try 15 against a 16-step drum pattern."
+    },
+    "cycleNote": "G2 only. All fields show the MKI mean. Count G1 and the source separately."
+  },
   "EXP-T1": {
     "summary": "Monophonic wavetable sequencer with 24 rhythm profiles. Try EXPR · RAND to vary level, decay and timbre while keeping the notes and rhythm.",
     "setup": "Put EXP-T2 on the next track and trigger it on step 1. Set a normal trig on every step of EXP-T1. Load a WTB-03 pack in UW ROM1. Try TRIG · RAND · AMT 13 · SIZE 5, then move −.",

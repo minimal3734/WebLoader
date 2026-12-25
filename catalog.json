@@ -10147,6 +10147,256 @@
       "originalSlot": 1
     },
     {
+      "name": "DEV EXP-G1",
+      "id": "dev.e1ed7c65e063e99d7425d94083d",
+      "category": "EXP",
+      "label": "G1",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 16624,
+      "programWords": 5135,
+      "imports": 5,
+      "xWords": 64,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 2901,
+        "mkiDram": 2901,
+        "mkiSram": 2901
+      },
+      "contentId": "20f918874894cd792bde16d1081a9b24575ae8ffa0c9c90603950ca3baf4e615",
+      "sha256": "535251dcdc06171bd421af6ce3a80f47d85d888ba3e50bdde855a9a2a7f47a4e",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "-",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "+",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DIM",
+          "default": 1,
+          "min": 0,
+          "max": 8
+        },
+        {
+          "name": "FUNC",
+          "default": 0,
+          "min": 0,
+          "max": 11
+        },
+        {
+          "name": "AMT",
+          "default": 2,
+          "min": 1,
+          "max": 24
+        },
+        {
+          "name": "SIZE",
+          "default": 16,
+          "min": 1,
+          "max": 16
+        },
+        {
+          "name": "FROM",
+          "default": 1,
+          "min": 1,
+          "max": 16
+        },
+        {
+          "name": "MOTF",
+          "default": 1,
+          "min": 1,
+          "max": 16
+        }
+      ],
+      "title": "Exploratory Rhythm Gate – Sequencer and Left Output",
+      "type": "Neighbour effect",
+      "keywords": [
+        "Sequencer",
+        "Gate",
+        "PAN",
+        "Stereo",
+        "LPG",
+        "Rhythm",
+        "Random",
+        "Neighbour",
+        "EXP-G2"
+      ],
+      "code": "EXP-G1",
+      "key": "minimal/EXP-G1.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/EXP-G1.syx",
+      "image": "machines/minimal/EXP-G1.png",
+      "fileHash": "62db996f95d927e57303aaddd900f7422ae593926ff54bb9e02eb819891d5f88",
+      "originalSlot": 3
+    },
+    {
+      "name": "DEV EXP-G2",
+      "id": "dev.7c96125fff628363a0a045bd86c",
+      "category": "EXP",
+      "label": "G2",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 800,
+      "programWords": 123,
+      "imports": 1,
+      "xWords": 16,
+      "yWords": 9,
+      "cycles": {
+        "mkii": 898,
+        "mkiDram": 898,
+        "mkiSram": 898
+      },
+      "contentId": "5d5a15b32d94e9ccf0dbbcea245f05176c64782586836446cae2ec3ebcf0d797",
+      "sha256": "a41359171675277dd63975a02130c471a7c0b4427876385323ff6569ae732c63",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "ATK",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DEC",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LPG",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DPTH",
+          "default": 127,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FEEL",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SLEW",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "HOLD",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LEN",
+          "default": 16,
+          "min": 1,
+          "max": 16
+        }
+      ],
+      "title": "Exploratory Rhythm Gate – Gate Controls and Right Output",
+      "type": "Parameter bank",
+      "keywords": [
+        "Sequencer",
+        "Gate",
+        "PAN",
+        "Stereo",
+        "LPG",
+        "Rhythm",
+        "Random",
+        "Neighbour",
+        "EXP-G1"
+      ],
+      "code": "EXP-G2",
+      "key": "minimal/EXP-G2.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/EXP-G2.syx",
+      "image": "machines/minimal/EXP-G2.png",
+      "fileHash": "e83b8e830d0c3800194f9eaff8a78e456f98c51b9305ee07dba37e7f7d74ee54",
+      "originalSlot": 4
+    },
+    {
       "name": "DEV EXP-T1",
       "id": "dev.32a502bf3a8780fe8a043455df6",
       "category": "EXP",

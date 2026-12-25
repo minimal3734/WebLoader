@@ -1,6 +1,6 @@
 # minimal · MDLab
 
-This set contains 43 MDS 1.1 User Machines for MDX X.20-C. Choose
+This set contains 45 MDS 1.1 User Machines for MDX X.20-C. Choose
 **minimal** under **Author** or search by title, original module, keyword
 or MD code. Open a card for setup and a row for each knob. The small
 numbers below the knob name give its raw range. **Start** shows the raw
@@ -19,6 +19,7 @@ independent. Select a different free slot for each machine you intend to use.
 
 | Family | Track order |
 | --- | --- |
+| Exploratory Rhythm Gate | Audio source → EXP-G1 left → EXP-G2 right |
 | Exploratory Transformations | EXP-T1 sequencer and voice → EXP-T2 controls |
 | Exploratory Harmony | EXP-U1 chord sequencer and voice → EXP-U2 harmony and voice controls |
 | Four-Channel Stereo Ducking Mixer | Four sources → MIX-S1 left → MIX-S2 right |
@@ -28,6 +29,17 @@ independent. Select a different free slot for each machine you intend to use.
 | Moritz Klein Triple Pair Reverb | Source → RVB-K1 left → RVB-K2 right |
 | Alesis MIDIVerb I P41 Large Dark | Source → RVB-M1 left → RVB-M2 right |
 | Resonant Loop Reverb | Source → RVB-Y1 mono → RVB-Y2 left → RVB-Y3 right |
+
+**EXP-G** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-G.html) · [Print PDF](EXP-G.pdf) · [EXP-G1 card](EXP-G1.png) · [EXP-G2 card](EXP-G2.png)
+
+Place G1 r0011 and G2 r0006 on adjacent tracks with cooperative memory.
+Run a sustained sound on the track immediately to their left. Set the
+source LEVEL to zero for a wet mix. Pan G1 hard left and G2 hard right
+with equal LEVEL. Put normal trigs on all 16 steps of G1 and step 1 of G2.
+Try TRIG · RAND with AMT 13 and SIZE 5. Turn the minus encoder
+one step to recall the figure, then sweep FEEL through 64.
+The guide includes 24 rhythm profiles, an envelope display and three
+DSP recordings. Both machines are Quick builds.
 
 **EXP-T** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-T.html) · [Print PDF](EXP-T.pdf) · [EXP-T1 card](EXP-T1.png) · [EXP-T2 card](EXP-T2.png)
 
@@ -106,8 +118,8 @@ track memory and leave both UW recording slots free.
 
 These are development builds. The current NOI-03 is the r0007
 noise gate test. NOI-04 r0005 passed MDLab DSP certification. The other
-42 entries are Quick builds. DSP checks do not establish firmware or
-hardware compatibility. For 41 machines, MDLab reports the measured
+44 entries are Quick builds. DSP checks do not establish firmware or
+hardware compatibility. For 43 machines, MDLab reports the measured
 MKI mean in all three cycle fields. Peak load can be higher, especially
 with additional voices and effects. NOI-03 and NOI-04 retain their separate
 cycle fields. Back up affected slots before testing on hardware.

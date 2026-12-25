@@ -14,7 +14,7 @@ const group = (code: string) => {
 const slots: SlotState[] = Array.from({ length: 48 }, (_, i) => ({ slot: i + 1, status: 'unknown' }));
 
 test('Only declared MDLab masters expand, independently of catalog order and search', () => {
-  const expected = { 'EXP-T1': 2, 'EXP-U1': 2, 'MIX-S1': 2, 'NOI-H1': 2, 'NOI-T1': 2, 'RVB-D1': 2, 'RVB-K1': 2, 'RVB-M1': 2, 'RVB-Y1': 3 };
+  const expected = { 'EXP-G1': 2, 'EXP-T1': 2, 'EXP-U1': 2, 'MIX-S1': 2, 'NOI-H1': 2, 'NOI-T1': 2, 'RVB-D1': 2, 'RVB-K1': 2, 'RVB-M1': 2, 'RVB-Y1': 3 };
   assert.equal(chains.size, Object.keys(expected).length);
   for (const [master, length] of Object.entries(expected)) {
     const codes = Array.from({ length }, (_, i) => master.slice(0, -1) + (i + 1));

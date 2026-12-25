@@ -449,6 +449,16 @@
     "contentId": "dcf831eebad849f20e1fc8b5c030ba44c2213ad90e26860671967e8680565942",
     "words": 168
   },
+  "minimal/EXP-G1.syx": {
+    "hash": "535251dcdc06171bd421af6ce3a80f47d85d888ba3e50bdde855a9a2a7f47a4e",
+    "contentId": "20f918874894cd792bde16d1081a9b24575ae8ffa0c9c90603950ca3baf4e615",
+    "words": 5135
+  },
+  "minimal/EXP-G2.syx": {
+    "hash": "a41359171675277dd63975a02130c471a7c0b4427876385323ff6569ae732c63",
+    "contentId": "5d5a15b32d94e9ccf0dbbcea245f05176c64782586836446cae2ec3ebcf0d797",
+    "words": 123
+  },
   "minimal/EXP-T1.syx": {
     "hash": "6794bf96057e7c67cfe0fcc97e1e037ea4748454bacc22641c5cb40cc887b93b",
     "contentId": "f3f2c3e1491f4c9099c89bd9d5705cfb60f945cdc0dff83d23bc8374618d36af",

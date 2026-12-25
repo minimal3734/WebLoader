@@ -4,6 +4,7 @@ import type { SlotState } from './session.ts';
 // Only declared masters expand. Other authors also use letter/digit suffixes
 // for unrelated voices, and RVB-01 through RVB-08 are independent reverbs.
 const fixedChains = [
+  ['minimal', 'EXP-G1', 'EXP-G2'],
   ['minimal', 'EXP-T1', 'EXP-T2'],
   ['minimal', 'EXP-U1', 'EXP-U2'],
   ['minimal', 'MIX-S1', 'MIX-S2'],

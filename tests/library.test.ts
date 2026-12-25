@@ -45,7 +45,7 @@ test('The minimal catalog contains the active MDLab snapshot with its original d
   const local = filterMachines(machines, { manufacturer: 'minimal' });
   const snapshots = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
   const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
-  assert.equal(local.length, 43);
+  assert.equal(local.length, 45);
   assert.ok(!local.some(m => /^RVB-X[1-6]$/.test(m.code)));
   assert.deepEqual(codes('Modular Reverb'), []);
   assert.deepEqual(local.map(m => m.code), Object.keys(snapshots).sort());
@@ -192,6 +192,7 @@ test('All three RVB-Y guides describe the matching stereo revision set', async (
 });
 
 test('MDLab adaptations can be found by original name, alias or chain', () => {
+  assert.deepEqual(codes('exploratory rhythm gate'), ['EXP-G1', 'EXP-G2']);
   assert.deepEqual(codes('exploratory transformations'), ['EXP-T1', 'EXP-T2']);
   assert.deepEqual(codes('exploratory harmony'), ['EXP-U1', 'EXP-U2']);
   assert.deepEqual(codes('hikari monos'), ['NOI-H1', 'NOI-H2']);

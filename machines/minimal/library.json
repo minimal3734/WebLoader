@@ -34,6 +34,36 @@
       "modulierte verzögerung"
     ]
   },
+  "EXP-G1": {
+    "title": "Exploratory Rhythm Gate – Sequencer and Left Output",
+    "type": "Neighbour effect",
+    "keywords": [
+      "Sequencer",
+      "Gate",
+      "PAN",
+      "Stereo",
+      "LPG",
+      "Rhythm",
+      "Random",
+      "Neighbour",
+      "EXP-G2"
+    ]
+  },
+  "EXP-G2": {
+    "title": "Exploratory Rhythm Gate – Gate Controls and Right Output",
+    "type": "Parameter bank",
+    "keywords": [
+      "Sequencer",
+      "Gate",
+      "PAN",
+      "Stereo",
+      "LPG",
+      "Rhythm",
+      "Random",
+      "Neighbour",
+      "EXP-G1"
+    ]
+  },
   "EXP-T1": {
     "title": "Exploratory Transformations – Sequencer and Voice",
     "type": "Sequencer",

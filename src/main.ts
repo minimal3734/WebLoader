@@ -210,13 +210,13 @@ function renderDetail() {
     preview.setAttribute('aria-label', 'Open description, parameters and DSP cycles');
     preview.querySelector('span')!.textContent = 'Open parameters and DSP cycles';
   }
-  const expGuide = m.manufacturer === 'minimal' && /^EXP-[TU][12]$/.test(m.code) ? m.code.slice(0, -1) : undefined;
+  const expGuide = m.manufacturer === 'minimal' && /^EXP-[GTU][12]$/.test(m.code) ? m.code.slice(0, -1) : undefined;
   if (expGuide) {
     $('show-image').insertAdjacentHTML('beforebegin',
       '<div class="exp-guides"><a href="machines/minimal/' + expGuide + '.html" target="_blank" rel="noopener">Interactive guide ↗</a>' +
       '<a href="machines/minimal/' + expGuide + '.pdf" target="_blank" rel="noopener">PDF ↗</a></div>');
   }
-  if (expGuide || (m.manufacturer === 'minimal' && ['WTB-03', 'WTB-04'].includes(m.code))) {
+  if (expGuide === 'EXP-T' || expGuide === 'EXP-U' || (m.manufacturer === 'minimal' && ['WTB-03', 'WTB-04'].includes(m.code))) {
     $('show-image').insertAdjacentHTML('beforebegin', '<button id="wave-shortcut">Browse wavetables →</button>');
     $('wave-shortcut').onclick = () => $('view-waves').click();
   }
