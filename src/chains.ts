@@ -5,6 +5,7 @@ import type { SlotState } from './session.ts';
 // for unrelated voices, and RVB-01 through RVB-08 are independent reverbs.
 const fixedChains = [
   ['minimal', 'EXP-T1', 'EXP-T2'],
+  ['minimal', 'MIX-S1', 'MIX-S2'],
   ['minimal', 'NOI-H1', 'NOI-H2'],
   ['minimal', 'NOI-T1', 'NOI-T2'],
   ['minimal', 'RVB-D1', 'RVB-D2'],

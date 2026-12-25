@@ -95,6 +95,36 @@
       "FORM": "Shapes the dip from a sharp snap through a linear recovery at 64 to a long suction effect at 127."
     }
   },
+  "MIX-S1": {
+    "summary": "Mix four mono tracks in stereo. MIX-S1 sets each level and pan and plays the left channel. MIX-S2 plays the right channel and ducks both sides together.",
+    "trackMemoryNote": "The pair uses its own track memory. R1 and R2 stay free.",
+    "setup": "Keep T1–T4 active with track LEVEL at 0. Put MIX-S1 on T5 and MIX-S2 on T6. Pan T5 hard left and T6 hard right at equal levels. Trigger both once, then place ducking trigs on MIX-S2.",
+    "controls": {
+      "MIX1": "Level of the first input, four tracks back (T1). 0 cuts the input and 127 gives full level.",
+      "MIX2": "Level of T2, three tracks back. The mixer takes each input before its track effects.",
+      "MIX3": "Level of T3, two tracks back. Lower the MIX knobs if the sum distorts.",
+      "MIX4": "Level of T4, the track immediately to the left of MIX-S1.",
+      "PAN1": "Place T1 from hard left (0) through center (64) to hard right (127).",
+      "PAN2": "Pan T2. Try 40 for a position left of center.",
+      "PAN3": "Pan T3. Try 88 to mirror T2 at 40.",
+      "PAN4": "Pan T4. Keep both output tracks panned apart even when all four inputs are centered."
+    }
+  },
+  "MIX-S2": {
+    "summary": "Each MIX-S2 trig ducks the four inputs together. Set a different depth for each input. A new trig starts from the current level.",
+    "trackMemoryNote": "The pair uses its own track memory. R1 and R2 stay free.",
+    "setup": "Set T1–T4 LEVEL to 0 and keep the sources active. Put MIX-S1 on T5 hard left and MIX-S2 on T6 hard right at equal levels. Trigger both once. For pumping, place MIX-S2 trigs on the kick steps.",
+    "controls": {
+      "DEP1": "Depth for T1. 0 leaves it unchanged, 64 cuts about 6 dB, 96 cuts 12 dB and 127 dips to silence.",
+      "DEP2": "Depth for T2. Try 96 for a pad that makes room for the kick.",
+      "DEP3": "Depth for T3. Try 32 for a light dip on hi-hats.",
+      "DEP4": "Depth for T4, the input closest to MIX-S1. Use 0 to keep a kick at full level.",
+      "ATK": "Time to reach full depth. 0 takes 0.73 ms, 16 takes 2.2 ms and 127 takes 92 ms.",
+      "DEC": "Recovery time after HOLD. 79 gives about 474 ms and 127 gives 1.95 s. Set 0 to skip ducking on this trig.",
+      "FORM": "Shape the recovery. 0 opens quickly, 64 rises linearly and 127 stays low until late in the rise. DEC keeps the same duration.",
+      "HOLD": "Time at full depth before recovery. 0 skips the hold, 32 gives 46 ms and 127 gives 731 ms."
+    }
+  },
   "NOI-03": {
     "summary": "Two square oscillators produce radio noise or process an external signal. This test revision adds a noise gate to patches that use the S input.",
     "setup": "Trigger with PTCH at --F and MODE at 1 for feedback noise. Use --S for the nearest track to the left. Lower the level before switching to ER.",

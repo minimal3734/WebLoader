@@ -1,6 +1,6 @@
 # minimal · MDLab
 
-This set contains 45 MDS 1.1 User Machines for MDX X.20-C. Choose
+This set contains 47 MDS 1.1 User Machines for MDX X.20-C. Choose
 **minimal** under **Author** or search by title, original module, keyword
 or MD code. Open a card for setup and a row for each knob. The small
 numbers below the knob name give its raw range. **Start** shows the raw
@@ -20,6 +20,7 @@ independent. Select a different free slot for each machine you intend to use.
 | Family | Track order |
 | --- | --- |
 | Exploratory Transformations | EXP-T1 sequencer and voice → EXP-T2 controls |
+| MIX-03 Stereo Ducking Mixer | Four sources → MIX-S1 left → MIX-S2 right |
 | Hikari Monos CV | NOI-H1 voice → NOI-H2 filter controls |
 | Noise Texture Synth | NOI-T1 voice → NOI-T2 controls |
 | el-visio Dattorro Stereo Plate | Source → RVB-D1 left → RVB-D2 right |
@@ -73,12 +74,30 @@ samples in UW ROM slots. Open [Wavetables](../../README.md#wavetables-for-wtb-03
 to audition and load a single table or all eight members of a pack.
 Loading the machine itself leaves the samples unchanged.
 
+### MIX-03 Stereo Ducking Mixer
+
+Search for **MIX-03** and select **MIX-S1** to queue the pair. Both r0001
+files are Quick builds. Their original targets are U01 and U02. They use
+track memory and leave both UW recording slots free.
+
+1. Keep four adjacent source tracks active. Set their track LEVEL to 0
+   to hear only the stereo mix. For example, put bass, pad, hats and kick
+   on T1–T4.
+2. Put [MIX-S1](MIX-S1.png) on T5 and [MIX-S2](MIX-S2.png) on T6.
+   Pan T5 hard left and T6 hard right at equal levels. Trigger both once.
+3. Use MIX1–MIX4 and PAN1–PAN4 on S1 to mix the sources in track order.
+   Try PAN values of 64, 40, 88 and 64.
+4. Place trigs on S2 wherever the mix should duck. Try DEP values of 112,
+   96, 32 and 0 to leave the kick at full level. ATK sets the time to
+   full depth, HOLD keeps it there and DEC sets the recovery time.
+   FORM opens the mix early at 0, linearly at 64 or late at 127.
+
 ## Development status
 
 These are development builds. The current NOI-03 is the r0007
 noise gate test. NOI-04 r0005 passed MDLab DSP certification. The other
-44 entries are Quick builds. DSP checks do not establish firmware or
-hardware compatibility. For 41 machines, MDLab reports the measured
+46 entries are Quick builds. DSP checks do not establish firmware or
+hardware compatibility. For 45 machines, MDLab reports the measured
 MKI mean in all three cycle fields. Peak load can be higher, especially
 with additional voices and effects. NOI-03 and NOI-04 retain their separate
 cycle fields. Back up affected slots before testing on hardware.

@@ -102,6 +102,38 @@
       "mischer"
     ]
   },
+  "MIX-S1": {
+    "title": "MIX-03 Four-Channel Stereo Ducking Mixer – Master / Left",
+    "type": "Mixer",
+    "keywords": [
+      "MIX-03",
+      "MIX-02",
+      "MIX-S2",
+      "stereo mixer",
+      "four tracks",
+      "pan",
+      "sidechain",
+      "triggered ducking",
+      "Stereomischer",
+      "Absenkung"
+    ]
+  },
+  "MIX-S2": {
+    "title": "MIX-03 Four-Channel Stereo Ducking Mixer – Ducking Controls / Right",
+    "type": "Parameter bank",
+    "keywords": [
+      "MIX-03",
+      "MIX-02",
+      "MIX-S1",
+      "stereo mixer",
+      "four tracks",
+      "pan",
+      "sidechain",
+      "triggered ducking",
+      "Stereomischer",
+      "Absenkung"
+    ]
+  },
   "NOI-03": {
     "title": "Schlappi Interstellar Radio",
     "type": "Synth",

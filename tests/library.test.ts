@@ -45,7 +45,7 @@ test('The minimal catalog contains the active MDLab snapshot with its original d
   const local = filterMachines(machines, { manufacturer: 'minimal' });
   const snapshots = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
   const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
-  assert.equal(local.length, 45);
+  assert.equal(local.length, 47);
   assert.deepEqual(local.map(m => m.code), Object.keys(snapshots).sort());
   assert.deepEqual(Object.keys(guides).sort(), Object.keys(snapshots).sort());
   for (const code of ['NOI-05', 'NFX-DC', 'NFX-OT', 'RVB-MR', 'RVB-XA', 'RVB-XB']) {
@@ -128,6 +128,17 @@ test('All reverb cards explain the return and the matching stereo setup', () => 
       if (m.code.startsWith('RVB-X')) assert.match(text, /after X6/i, m.key);
     }
   }
+});
+
+test('MIX-03 finds both stereo mixer tracks with levels on the master and ducking on the right', () => {
+  const pair = filterMachines(machines, { query: 'MIX-03' });
+  assert.deepEqual(pair.map(m => m.code), ['MIX-S1', 'MIX-S2']);
+  assert.deepEqual(indexChains(machines).get(pair[0].key), pair);
+  assert.deepEqual(pair.map(m => m.originalSlot), [1, 2]);
+  assert.deepEqual(pair.map(m => m.parameters.map(p => p.name)), [
+    ['MIX1', 'MIX2', 'MIX3', 'MIX4', 'PAN1', 'PAN2', 'PAN3', 'PAN4'],
+    ['DEP1', 'DEP2', 'DEP3', 'DEP4', 'ATK', 'DEC', 'FORM', 'HOLD'],
+  ]);
 });
 
 test('RVB-K ships the matching stereo pair with optional delay modulation', async () => {

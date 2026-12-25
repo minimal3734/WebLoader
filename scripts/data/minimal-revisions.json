@@ -47,6 +47,18 @@
     "certified": false,
     "sysex_sha256": "cad9a6e75e3c3afbfd41bc7414d26d5d2abde93cfba6dbced11a9405abc14cfb"
   },
+  "MIX-S1": {
+    "revision": "r0001",
+    "slot": 1,
+    "certified": false,
+    "sysex_sha256": "2441e5617c5cad1cbc0e1c8d56890ffa098bd648e3f232da692d2922352b1cf6"
+  },
+  "MIX-S2": {
+    "revision": "r0001",
+    "slot": 2,
+    "certified": false,
+    "sysex_sha256": "9ea39b970fdc8d45ed736426c0996bfe80a6762fd4eaf288ea37427a04ce7194"
+  },
   "NOI-03": {
     "revision": "r0007",
     "slot": 1,
