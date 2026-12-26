@@ -10148,23 +10148,23 @@
     },
     {
       "name": "DEV EXP-G1",
-      "id": "dev.e1ed7c65e063e99d7425d94083d",
+      "id": "dev.88ebe3bb2c02b41f7124bd3332e",
       "category": "EXP",
       "label": "G1",
       "version": "0.1",
       "mdsVersion": "1.1",
-      "bytes": 16624,
-      "programWords": 5135,
+      "bytes": 19924,
+      "programWords": 6191,
       "imports": 5,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 2901,
-        "mkiDram": 2901,
-        "mkiSram": 2901
+        "mkii": 3053,
+        "mkiDram": 3053,
+        "mkiSram": 3053
       },
-      "contentId": "20f918874894cd792bde16d1081a9b24575ae8ffa0c9c90603950ca3baf4e615",
-      "sha256": "535251dcdc06171bd421af6ce3a80f47d85d888ba3e50bdde855a9a2a7f47a4e",
+      "contentId": "fc53fe52e95b53527fa808ab5c91a5db80c22c80ce4a5f791977b4563cd53e18",
+      "sha256": "cb889ad94b2d5f766367bc47365824ae3a9a4ade4fad746a029795efef14a2d7",
       "sprite": [
         0,
         0,
@@ -10214,25 +10214,25 @@
         },
         {
           "name": "DIM",
-          "default": 1,
+          "default": 0,
           "min": 0,
-          "max": 8
+          "max": 9
         },
         {
           "name": "FUNC",
           "default": 0,
           "min": 0,
-          "max": 11
+          "max": 10
         },
         {
           "name": "AMT",
-          "default": 2,
+          "default": 13,
           "min": 1,
           "max": 24
         },
         {
           "name": "SIZE",
-          "default": 16,
+          "default": 5,
           "min": 1,
           "max": 16
         },
@@ -10260,7 +10260,12 @@
         "Rhythm",
         "Random",
         "Neighbour",
-        "EXP-G2"
+        "EXP-G2",
+        "FEEL",
+        "GROV",
+        "TRPL",
+        "Groove",
+        "Triplets"
       ],
       "code": "EXP-G1",
       "key": "minimal/EXP-G1.syx",
@@ -10268,7 +10273,7 @@
       "fileVersion": "",
       "file": "machines/minimal/EXP-G1.syx",
       "image": "machines/minimal/EXP-G1.png",
-      "fileHash": "62db996f95d927e57303aaddd900f7422ae593926ff54bb9e02eb819891d5f88",
+      "fileHash": "47eaff8b4d7f530e2abe7feed3e3b73c18fb5b6e453978470741ba1db62ee409",
       "originalSlot": 3
     },
     {
@@ -10385,7 +10390,12 @@
         "Rhythm",
         "Random",
         "Neighbour",
-        "EXP-G1"
+        "EXP-G1",
+        "FEEL",
+        "GROV",
+        "TRPL",
+        "Groove",
+        "Triplets"
       ],
       "code": "EXP-G2",
       "key": "minimal/EXP-G2.syx",
@@ -10398,23 +10408,23 @@
     },
     {
       "name": "DEV EXP-T1",
-      "id": "dev.5092384f17966e381275e1ca980",
+      "id": "dev.639cb0d0b8f901981f203d140a0",
       "category": "EXP",
       "label": "T1",
       "version": "0.1",
       "mdsVersion": "1.1",
-      "bytes": 19232,
-      "programWords": 5959,
+      "bytes": 24516,
+      "programWords": 7643,
       "imports": 13,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 2451,
-        "mkiDram": 2451,
-        "mkiSram": 2451
+        "mkii": 2657,
+        "mkiDram": 2657,
+        "mkiSram": 2657
       },
-      "contentId": "20fde291d5d25635d71624017a4e867eafc9d57ba7e87a77a8d86cad151f7ecd",
-      "sha256": "9b6f148b71aa55bfbbc61df12d612721be9ab42873e43642dcbbaf7963cad508",
+      "contentId": "04802dfc2e8506fb1847e4b75b11460156e84561310f549fe6f7cab2d112d8f3",
+      "sha256": "2d39707e8c0057dde87912fe9bc41d985e6f09f2c0e460a422445571fe8b7c1f",
       "sprite": [
         0,
         0,
@@ -10464,33 +10474,33 @@
         },
         {
           "name": "DIM",
-          "default": 1,
+          "default": 0,
           "min": 0,
-          "max": 7
+          "max": 10
         },
         {
           "name": "FUNC",
           "default": 0,
           "min": 0,
-          "max": 12
+          "max": 11
         },
         {
           "name": "AMT",
-          "default": 2,
+          "default": 13,
           "min": 1,
-          "max": 24
+          "max": 32
         },
         {
           "name": "SIZE",
-          "default": 16,
+          "default": 5,
           "min": 1,
           "max": 16
         },
         {
-          "name": "FROM",
+          "name": "SEL",
           "default": 1,
           "min": 1,
-          "max": 16
+          "max": 32
         },
         {
           "name": "MOTF",
@@ -10513,7 +10523,16 @@
         "Selektion",
         "Neighbour",
         "EXP-T2",
-        "FEEL"
+        "FEEL",
+        "GROV",
+        "TRPL",
+        "Groove",
+        "Triplets",
+        "ARTI",
+        "TMBR",
+        "SEL",
+        "Masks",
+        "BEAT"
       ],
       "code": "EXP-T1",
       "key": "minimal/EXP-T1.syx",
@@ -10521,12 +10540,12 @@
       "fileVersion": "",
       "file": "machines/minimal/EXP-T1.syx",
       "image": "machines/minimal/EXP-T1.png",
-      "fileHash": "e3cf8f1b7c163ae18ab4ac3f6697f8074fdafe4b02375e49d6c972b09f3fe7b0",
+      "fileHash": "3df7874e76c8bae2b5a51303402181e848a1e96064542969e511a3a77949f3e6",
       "originalSlot": 7
     },
     {
       "name": "DEV EXP-T2",
-      "id": "dev.f354902e73061cfd53615129bcd",
+      "id": "dev.2deca7cd54412f0e7e00cec40d6",
       "category": "EXP",
       "label": "T2",
       "version": "0.1",
@@ -10541,8 +10560,8 @@
         "mkiDram": 479,
         "mkiSram": 479
       },
-      "contentId": "7ebe3c76628bda6aa9895861953c87d5c747030b63ef23983862babf9f28a2ff",
-      "sha256": "10c987a251dec049d35ff916c03a5372fcfc12677aa42d19b505e7fe52a84bb5",
+      "contentId": "25945d5543b967a1246e5ac14989bc65746628ed3bf8b0d822c7d27d73bd06d8",
+      "sha256": "15f14613ee7c50ea2673010773a24a1b31da00c57076066ad960a3b585b9eab4",
       "sprite": [
         0,
         0,
@@ -10586,7 +10605,7 @@
         },
         {
           "name": "QNTZ",
-          "default": 0,
+          "default": 2,
           "min": 0,
           "max": 11
         },
@@ -10640,7 +10659,14 @@
         "Zufall",
         "Selektion",
         "Neighbour",
-        "EXP-T1"
+        "EXP-T1",
+        "FEEL",
+        "GROV",
+        "TRPL",
+        "Groove",
+        "Triplets",
+        "MIN",
+        "Natural minor"
       ],
       "code": "EXP-T2",
       "key": "minimal/EXP-T2.syx",
@@ -10648,28 +10674,28 @@
       "fileVersion": "",
       "file": "machines/minimal/EXP-T2.syx",
       "image": "machines/minimal/EXP-T2.png",
-      "fileHash": "41709c30e979d6be69134840bb881cb7ca3ab7aa2345ceb1f54f2a66d0a3daed",
+      "fileHash": "0c66264ceb2bea70db474ef5e415207e244aa2e47f9c63c8a964d978413012be",
       "originalSlot": 8
     },
     {
       "name": "DEV EXP-U1",
-      "id": "dev.559d920e9c2683d8f5cdedf9248",
+      "id": "dev.6779e40ed0aed7de826a0a1bef6",
       "category": "EXP",
       "label": "U1",
       "version": "0.1",
       "mdsVersion": "1.1",
-      "bytes": 22892,
-      "programWords": 7123,
+      "bytes": 26060,
+      "programWords": 8131,
       "imports": 13,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 2724,
-        "mkiDram": 2724,
-        "mkiSram": 2724
+        "mkii": 2915,
+        "mkiDram": 2915,
+        "mkiSram": 2915
       },
-      "contentId": "daf7a9f15f776397e63f72181e4b2d9ea0c6173eec32f7a2dd5f9077b4812948",
-      "sha256": "675145e1dcf76b3f0c34c75649aa709336c5f4b728169d460c376b33944ec830",
+      "contentId": "82a4e8e9f01446e7af54dabf6f05d86d48be9afd800f0e67902d76e7cec7abff",
+      "sha256": "5fd63a4005eb9a33ba706f1cbdc0cfb79a5e1ef53020be82f2fa2bbbb64bc7b7",
       "sprite": [
         0,
         0,
@@ -10719,25 +10745,25 @@
         },
         {
           "name": "DIM",
-          "default": 1,
+          "default": 0,
           "min": 0,
-          "max": 10
+          "max": 13
         },
         {
           "name": "FUNC",
           "default": 0,
           "min": 0,
-          "max": 12
+          "max": 11
         },
         {
           "name": "AMT",
-          "default": 2,
+          "default": 13,
           "min": 1,
           "max": 24
         },
         {
           "name": "SIZE",
-          "default": 16,
+          "default": 5,
           "min": 1,
           "max": 16
         },
@@ -10773,7 +10799,15 @@
         "Paraphonic",
         "Akkorde",
         "Voicing",
-        "FEEL"
+        "FEEL",
+        "GROV",
+        "TRPL",
+        "Groove",
+        "Triplets",
+        "ARTI",
+        "TMBR",
+        "HARM",
+        "VOIC"
       ],
       "code": "EXP-U1",
       "key": "minimal/EXP-U1.syx",
@@ -10781,12 +10815,12 @@
       "fileVersion": "",
       "file": "machines/minimal/EXP-U1.syx",
       "image": "machines/minimal/EXP-U1.png",
-      "fileHash": "1621208c0c1ac59435eb1d564e03ad2b03e673d23da596fb317fbb97a6b16806",
+      "fileHash": "b1d5de3d9121a5b18352f2ac00fba6872755820347c1df97bbcec622378cf418",
       "originalSlot": 10
     },
     {
       "name": "DEV EXP-U2",
-      "id": "dev.d0b02550796794f1694e1351de6",
+      "id": "dev.ff39483fa49927224d08db1ca25",
       "category": "EXP",
       "label": "U2",
       "version": "0.1",
@@ -10801,8 +10835,8 @@
         "mkiDram": 479,
         "mkiSram": 479
       },
-      "contentId": "e8e02c8ec929b4b77116569d0a00c8c8a4271ba7f0d9e938372e43acefe90964",
-      "sha256": "bfb6a7a3123f85a5f7c2b2693213e9089b2b18b14effb72bf81faed88168fa58",
+      "contentId": "681033d2279f2de0346030260718f8509a20ffeadb31cd7c519165b4771c11ff",
+      "sha256": "bad752dcf8bc8f568839bfefdf002ce78a3b4186fa5e98168838a14f50ac850d",
       "sprite": [
         0,
         0,
@@ -10846,7 +10880,7 @@
         },
         {
           "name": "QNTZ",
-          "default": 1,
+          "default": 2,
           "min": 0,
           "max": 11
         },
@@ -10905,7 +10939,14 @@
         "Chords",
         "Paraphonic",
         "Akkorde",
-        "Voicing"
+        "Voicing",
+        "FEEL",
+        "GROV",
+        "TRPL",
+        "Groove",
+        "Triplets",
+        "MIN",
+        "Natural minor"
       ],
       "code": "EXP-U2",
       "key": "minimal/EXP-U2.syx",
@@ -10913,7 +10954,7 @@
       "fileVersion": "",
       "file": "machines/minimal/EXP-U2.syx",
       "image": "machines/minimal/EXP-U2.png",
-      "fileHash": "f15a68e5b59d5e4a0e4a9623a12746ec8fc3d320976110b40086dafe9e4ac94b",
+      "fileHash": "985b3f9b4e07cf8cbdf4887e8d7f5080f2fcf5e52c77977f52dc62874ade6d16",
       "originalSlot": 11
     },
     {

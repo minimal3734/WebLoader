@@ -66,7 +66,7 @@
   },
   "browser_reference_fixture": {
     "path": "tests/fixtures/catalog-reference.json",
-    "sha256": "5c04e2a37d05467a6f450f87a969035ed664d2de29fe1e1d0154aa18f7e95df6",
+    "sha256": "55a8d8d17ffa034421f0e13f34a11fc6e96a2ce6f925548f8ee3b4644b93e9a8",
     "source": "Python mdlab.protocol reference hashes, content IDs and word counts for 219 machines"
   },
   "github_pages": {
@@ -209,15 +209,15 @@
     "machine_count": 45,
     "source_pins": {
       "path": "scripts/data/minimal-revisions.json",
-      "sha256": "35485f29a2a4fcf9d168bb1c51561f766a459f10830c116084903a7d25dc77f2"
+      "sha256": "1ccc47ea5e419fc62562eb5e7b911b7e04cb9b037c24a5051921bbdbbde8629c"
     },
     "metadata": {
       "path": "machines/minimal/library.json",
-      "sha256": "afa3cc693f88da0b5577d49d175e19cffa4439a8ecad6bb718804f1f0758db21"
+      "sha256": "0c7bafa378c2501582de3f6e9b538fbcbbcd91cc5d9fbf440842340a4042836d"
     },
     "guides": {
       "path": "scripts/data/minimal-guides.json",
-      "sha256": "ffa119346bee237998474a63216ad16cdf45f07847beb72759453219c10fb554"
+      "sha256": "e69b7bf013d3273b939a94b29198a2b0b0864fcb46546392aa8f08c7b4f54ba7"
     },
     "license": {
       "path": "machines/minimal/RVB-05.LICENSE.txt",

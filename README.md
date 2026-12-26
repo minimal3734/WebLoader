@@ -4,11 +4,11 @@ Browse 219 MDS User Machines by seven authors, view their descriptions, and load
 **MDX X.20** over WebMIDI. The **Wavetables** view supports
 individual tables and original sample packs for WTB-03, WTB-04, EXP-T and EXP-U.
 
-**Exploratory Rhythm Gate** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-G.html) · [PDF](machines/minimal/EXP-G.pdf)
+**Exploratory Rhythm Gate** · [Function reference](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-G.html) · [PDF](machines/minimal/EXP-G.pdf)
 
-**Exploratory Transformations** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-T.html) · [PDF](machines/minimal/EXP-T.pdf)
+**Exploratory Transformations** · [Function reference](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-T.html) · [PDF](machines/minimal/EXP-T.pdf)
 
-**Exploratory Harmony** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-U.html) · [PDF](machines/minimal/EXP-U.pdf)
+**Exploratory Harmony** · [Function reference](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-U.html) · [PDF](machines/minimal/EXP-U.pdf)
 
 **[Open WebLoader](https://minimal3734.github.io/WebLoader/)**
 

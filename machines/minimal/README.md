@@ -30,39 +30,33 @@ independent. Select a different free slot for each machine you intend to use.
 | Alesis MIDIVerb I P41 Large Dark | Source → RVB-M1 left → RVB-M2 right |
 | Resonant Loop Reverb | Source → RVB-Y1 mono → RVB-Y2 left → RVB-Y3 right |
 
-**EXP-G** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-G.html) · [Print PDF](EXP-G.pdf) · [EXP-G1 card](EXP-G1.png) · [EXP-G2 card](EXP-G2.png)
+**EXP-G** · [Function reference](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-G.html) · [Print PDF](EXP-G.pdf) · [EXP-G1 card](EXP-G1.png) · [EXP-G2 card](EXP-G2.png)
 
-Place G1 r0011 and G2 r0006 on adjacent tracks with cooperative memory.
-Run a sustained sound on the track immediately to their left. Set the
-source LEVEL to zero for a wet mix. Pan G1 hard left and G2 hard right
-with equal LEVEL. Put normal trigs on all 16 steps of G1 and step 1 of G2.
-Try TRIG · RAND with AMT 13 and SIZE 5. Turn the minus encoder
-one step to recall the figure, then sweep FEEL through 64.
-The guide includes 24 rhythm profiles, an envelope display and three
-DSP recordings. Both machines are Quick builds.
+G1 r0013 gates the track on its left. G2 r0006 provides the right output.
+The pair requires cooperative memory and equal track levels, with G1 panned
+hard left and G2 hard right. G2 FEEL scales timing, level and decay together.
+The reference covers 24 profiles and per-step PAN, HOLD and GROV.
 
-**EXP-T** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-T.html) · [Print PDF](EXP-T.pdf) · [EXP-T1 card](EXP-T1.png) · [EXP-T2 card](EXP-T2.png)
+**EXP-T** · [Function reference](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-T.html) · [Print PDF](EXP-T.pdf) · [EXP-T1 card](EXP-T1.png) · [EXP-T2 card](EXP-T2.png)
 
-Load a WTB-03 pack into UW ROM1. Use T1 r0031 with T2 r0011 on the
-next track. Put normal trigs on every step of T1, trigger T2 on step 1
-and set its LEVEL to zero. Set TONAL on T2. Try TRIG · RAND · AMT 13 · SIZE 5
-and turn minus. Choose FUNC FEEL and turn + from 0 through 64 to 127 to
-bring out the accents without changing the melody. Use EXPR · RAND to
-vary articulation and timbre. Both machines are Quick builds. The HTML
-guide includes three dry voice excerpts from the emulated EXP-T pair
-using Shrub wavetables. No sample pack is included in either machine.
+T1 r0040 and T2 r0012 combine a monophonic wavetable voice with 32 rhythm
+profiles and 16 selection masks. T1 advances on normal track trigs. T2 belongs
+immediately to its right. The reference covers each SEL mask, the DIM matrix
+and the separate timing and accent controls in FEEL.
 
-**EXP-U** · [Interactive playing guide](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-U.html) · [Print PDF](EXP-U.pdf) · [EXP-U1 card](EXP-U1.png) · [EXP-U2 card](EXP-U2.png)
+**EXP-U** · [Function reference](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-U.html) · [Print PDF](EXP-U.pdf) · [EXP-U1 card](EXP-U1.png) · [EXP-U2 card](EXP-U2.png)
 
-Use U1 r0006 with U2 r0002 on adjacent tracks with cooperative memory.
-Load a WTB-03 pack in UW ROM1, enable TONAL on U2 and set its LEVEL to zero.
-Try C2 · MIN · 9TH. Put normal trigs on both tracks on steps 1, 5, 9 and 13
-and set LEN to 4. Lock ROOT, QNTZ and CHRD on U2 to write a progression.
-Try EXPR · RAND on U1 to change its articulation. Choose FUNC FEEL and
-turn + to scale level and decay together across all motifs. Return to 64
-to hear the original accents. The guide includes a
-chord comparison, 24 rhythm profiles and three dry DSP recordings.
-Both machines are Quick builds. Leave headroom for up to five voices.
+U1 r0009 and U2 r0003 play up to five voices with a shared filter and
+envelope. U2 locks on matching trigs control ROOT, QNTZ and CHRD.
+The reference covers 24 rhythm profiles, diatonic and parallel chords,
+voicing, microtiming and parameter locks.
+
+All three EXP pairs are Quick builds with volatile motif memory. A new kit
+starts at TRIG · RAND, AMT 13 and SIZE 5. The first + generates a five-hit
+variation. EXP-T and EXP-U default to natural minor and require cooperative
+memory and WTB-03 packs in UW ROM1–8. The machines contain no samples.
+Existing kits and parameter locks retain numeric values. Check DIM, FUNC
+and the selection controls when changing versions.
 
 **RVB-D stereo** uses [D1 r0007](RVB-D1.png) with [D2 r0006](RVB-D2.png).
 If both machines are at r0006, only D1 needs updating. DECY 0–124 is unchanged.

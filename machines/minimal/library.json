@@ -46,7 +46,12 @@
       "Rhythm",
       "Random",
       "Neighbour",
-      "EXP-G2"
+      "EXP-G2",
+      "FEEL",
+      "GROV",
+      "TRPL",
+      "Groove",
+      "Triplets"
     ]
   },
   "EXP-G2": {
@@ -61,7 +66,12 @@
       "Rhythm",
       "Random",
       "Neighbour",
-      "EXP-G1"
+      "EXP-G1",
+      "FEEL",
+      "GROV",
+      "TRPL",
+      "Groove",
+      "Triplets"
     ]
   },
   "EXP-T1": {
@@ -79,7 +89,16 @@
       "Selektion",
       "Neighbour",
       "EXP-T2",
-      "FEEL"
+      "FEEL",
+      "GROV",
+      "TRPL",
+      "Groove",
+      "Triplets",
+      "ARTI",
+      "TMBR",
+      "SEL",
+      "Masks",
+      "BEAT"
     ]
   },
   "EXP-T2": {
@@ -96,7 +115,14 @@
       "Zufall",
       "Selektion",
       "Neighbour",
-      "EXP-T1"
+      "EXP-T1",
+      "FEEL",
+      "GROV",
+      "TRPL",
+      "Groove",
+      "Triplets",
+      "MIN",
+      "Natural minor"
     ]
   },
   "EXP-U1": {
@@ -119,7 +145,15 @@
       "Paraphonic",
       "Akkorde",
       "Voicing",
-      "FEEL"
+      "FEEL",
+      "GROV",
+      "TRPL",
+      "Groove",
+      "Triplets",
+      "ARTI",
+      "TMBR",
+      "HARM",
+      "VOIC"
     ]
   },
   "EXP-U2": {
@@ -141,7 +175,14 @@
       "Chords",
       "Paraphonic",
       "Akkorde",
-      "Voicing"
+      "Voicing",
+      "FEEL",
+      "GROV",
+      "TRPL",
+      "Groove",
+      "Triplets",
+      "MIN",
+      "Natural minor"
     ]
   },
   "LPG-01": {

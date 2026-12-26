@@ -213,7 +213,7 @@ function renderDetail() {
   const expGuide = m.manufacturer === 'minimal' && /^EXP-[GTU][12]$/.test(m.code) ? m.code.slice(0, -1) : undefined;
   if (expGuide) {
     $('show-image').insertAdjacentHTML('beforebegin',
-      '<div class="exp-guides"><a href="machines/minimal/' + expGuide + '.html" target="_blank" rel="noopener">Interactive guide ↗</a>' +
+      '<div class="exp-guides"><a href="machines/minimal/' + expGuide + '.html" target="_blank" rel="noopener">Function reference ↗</a>' +
       '<a href="machines/minimal/' + expGuide + '.pdf" target="_blank" rel="noopener">PDF ↗</a></div>');
   }
   if (expGuide === 'EXP-T' || expGuide === 'EXP-U' || (m.manufacturer === 'minimal' && ['WTB-03', 'WTB-04'].includes(m.code))) {

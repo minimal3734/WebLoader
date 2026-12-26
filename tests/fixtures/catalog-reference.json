@@ -450,9 +450,9 @@
     "words": 168
   },
   "minimal/EXP-G1.syx": {
-    "hash": "535251dcdc06171bd421af6ce3a80f47d85d888ba3e50bdde855a9a2a7f47a4e",
-    "contentId": "20f918874894cd792bde16d1081a9b24575ae8ffa0c9c90603950ca3baf4e615",
-    "words": 5135
+    "hash": "cb889ad94b2d5f766367bc47365824ae3a9a4ade4fad746a029795efef14a2d7",
+    "contentId": "fc53fe52e95b53527fa808ab5c91a5db80c22c80ce4a5f791977b4563cd53e18",
+    "words": 6191
   },
   "minimal/EXP-G2.syx": {
     "hash": "a41359171675277dd63975a02130c471a7c0b4427876385323ff6569ae732c63",
@@ -460,23 +460,23 @@
     "words": 123
   },
   "minimal/EXP-T1.syx": {
-    "hash": "9b6f148b71aa55bfbbc61df12d612721be9ab42873e43642dcbbaf7963cad508",
-    "contentId": "20fde291d5d25635d71624017a4e867eafc9d57ba7e87a77a8d86cad151f7ecd",
-    "words": 5959
+    "hash": "2d39707e8c0057dde87912fe9bc41d985e6f09f2c0e460a422445571fe8b7c1f",
+    "contentId": "04802dfc2e8506fb1847e4b75b11460156e84561310f549fe6f7cab2d112d8f3",
+    "words": 7643
   },
   "minimal/EXP-T2.syx": {
-    "hash": "10c987a251dec049d35ff916c03a5372fcfc12677aa42d19b505e7fe52a84bb5",
-    "contentId": "7ebe3c76628bda6aa9895861953c87d5c747030b63ef23983862babf9f28a2ff",
+    "hash": "15f14613ee7c50ea2673010773a24a1b31da00c57076066ad960a3b585b9eab4",
+    "contentId": "25945d5543b967a1246e5ac14989bc65746628ed3bf8b0d822c7d27d73bd06d8",
     "words": 77
   },
   "minimal/EXP-U1.syx": {
-    "hash": "675145e1dcf76b3f0c34c75649aa709336c5f4b728169d460c376b33944ec830",
-    "contentId": "daf7a9f15f776397e63f72181e4b2d9ea0c6173eec32f7a2dd5f9077b4812948",
-    "words": 7123
+    "hash": "5fd63a4005eb9a33ba706f1cbdc0cfb79a5e1ef53020be82f2fa2bbbb64bc7b7",
+    "contentId": "82a4e8e9f01446e7af54dabf6f05d86d48be9afd800f0e67902d76e7cec7abff",
+    "words": 8131
   },
   "minimal/EXP-U2.syx": {
-    "hash": "bfb6a7a3123f85a5f7c2b2693213e9089b2b18b14effb72bf81faed88168fa58",
-    "contentId": "e8e02c8ec929b4b77116569d0a00c8c8a4271ba7f0d9e938372e43acefe90964",
+    "hash": "bad752dcf8bc8f568839bfefdf002ce78a3b4186fa5e98168838a14f50ac850d",
+    "contentId": "681033d2279f2de0346030260718f8509a20ffeadb31cd7c519165b4771c11ff",
     "words": 77
   },
   "minimal/LPG-01.syx": {

@@ -146,21 +146,35 @@ test('MIX-S titles omit the old search alias and the master queues both mixer tr
   ]);
 });
 
-test('EXP-T and EXP-U expose FEEL through FUNC and keep their two-machine chains', async () => {
+test('EXP chains ship the matching controls, defaults and rhythm references', async () => {
   const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
   const chains = indexChains(machines);
   const hits = codes('FEEL');
-  for (const [prefix, slot] of [['EXP-T', 7], ['EXP-U', 10]] as const) {
+  for (const [prefix, slot] of [['EXP-G', 3], ['EXP-T', 7], ['EXP-U', 10]] as const) {
     const master = machines.find(m => m.manufacturer === 'minimal' && m.code === prefix + '1')!;
+    const pair = chains.get(master.key)!;
     assert.ok(hits.includes(master.code));
-    assert.deepEqual(chains.get(master.key)?.map(m => [m.code, m.originalSlot]),
+    assert.deepEqual(pair.map(m => [m.code, m.originalSlot]),
       [[prefix + '1', slot], [prefix + '2', slot + 1]]);
-    const [, plus, , func] = master.parameters;
-    assert.deepEqual([func.name, func.max], ['FUNC', 12]);
+    const [, plus, , func, amount, , selection] = master.parameters;
+    const gate = prefix === 'EXP-G';
+    assert.deepEqual([func.name, func.max], ['FUNC', gate ? 10 : 11]);
     assert.deepEqual([plus.name, plus.min, plus.default, plus.max], ['+', 0, 64, 127]);
-    assert.match(guides[master.code].controls.FUNC, /FEEL/);
+    assert.deepEqual(master.parameters.map(p => p.default), [64, 64, 0, 0, 13, 5, 1, 1]);
+    assert.equal(selection.name, prefix === 'EXP-T' ? 'SEL' : 'FROM');
+    assert.equal(amount.max, prefix === 'EXP-T' ? 32 : 24);
+    if (gate) assert.equal(pair[1].parameters[4].name, 'FEEL');
+    else {
+      assert.equal(pair[1].parameters[1].default, 2);
+      assert.match(guides[master.code].controls.FUNC, /FEEL/);
+      assert.match(guides[master.code].controls['-'], /timing/);
+    }
     const html = await readFile(new URL('machines/minimal/' + prefix + '.html', root), 'utf8');
-    assert.ok(html.includes('id="FEEL"') && html.includes('href="' + prefix + '.pdf"'));
+    assert.ok(html.includes('FEEL</h2>') && html.includes('href="' + prefix + '.pdf"'));
+    assert.equal(html.split('class="profile"').length - 1, amount.max);
+    assert.ok(html.includes('class="groups"') && !html.includes('<audio'));
+    assert.equal(html.includes('id="c8c"'), prefix === 'EXP-T');
+    assert.equal(html.includes('class="chords"'), prefix === 'EXP-U');
   }
 });
 

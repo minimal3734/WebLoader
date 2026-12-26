@@ -18,10 +18,10 @@
     "sysex_sha256": "e17a0b45c586c21547b215e3e39b11f4a4ebb22d141cfa3c2ff2978cae8139b5"
   },
   "EXP-G1": {
-    "revision": "r0011",
+    "revision": "r0013",
     "slot": 3,
     "certified": false,
-    "sysex_sha256": "62db996f95d927e57303aaddd900f7422ae593926ff54bb9e02eb819891d5f88"
+    "sysex_sha256": "47eaff8b4d7f530e2abe7feed3e3b73c18fb5b6e453978470741ba1db62ee409"
   },
   "EXP-G2": {
     "revision": "r0006",
@@ -30,28 +30,28 @@
     "sysex_sha256": "e83b8e830d0c3800194f9eaff8a78e456f98c51b9305ee07dba37e7f7d74ee54"
   },
   "EXP-T1": {
-    "revision": "r0031",
+    "revision": "r0040",
     "slot": 7,
     "certified": false,
-    "sysex_sha256": "e3cf8f1b7c163ae18ab4ac3f6697f8074fdafe4b02375e49d6c972b09f3fe7b0"
+    "sysex_sha256": "3df7874e76c8bae2b5a51303402181e848a1e96064542969e511a3a77949f3e6"
   },
   "EXP-T2": {
-    "revision": "r0011",
+    "revision": "r0012",
     "slot": 8,
     "certified": false,
-    "sysex_sha256": "41709c30e979d6be69134840bb881cb7ca3ab7aa2345ceb1f54f2a66d0a3daed"
+    "sysex_sha256": "0c66264ceb2bea70db474ef5e415207e244aa2e47f9c63c8a964d978413012be"
   },
   "EXP-U1": {
-    "revision": "r0006",
+    "revision": "r0009",
     "slot": 10,
     "certified": false,
-    "sysex_sha256": "1621208c0c1ac59435eb1d564e03ad2b03e673d23da596fb317fbb97a6b16806"
+    "sysex_sha256": "b1d5de3d9121a5b18352f2ac00fba6872755820347c1df97bbcec622378cf418"
   },
   "EXP-U2": {
-    "revision": "r0002",
+    "revision": "r0003",
     "slot": 11,
     "certified": false,
-    "sysex_sha256": "f15a68e5b59d5e4a0e4a9623a12746ec8fc3d320976110b40086dafe9e4ac94b"
+    "sysex_sha256": "985b3f9b4e07cf8cbdf4887e8d7f5080f2fcf5e52c77977f52dc62874ade6d16"
   },
   "LPG-01": {
     "revision": "r0005",
