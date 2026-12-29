@@ -1,9 +1,9 @@
 {
   "ALM-G1": {
-    "revision": "r0012",
+    "revision": "r0015",
     "slot": 12,
     "certified": false,
-    "sysex_sha256": "212ac0fb491a98ffa904b000f11bd4d943e422cb40ec56d91f309a40bfd82e51"
+    "sysex_sha256": "6fbdb7c0a55a434d968c53df314508bae4a9bc1ecb8c5909e8d2d399b87e7f14"
   },
   "ALM-G2": {
     "revision": "r0002",
