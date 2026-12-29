@@ -1,4 +1,16 @@
 {
+  "ALM-G1": {
+    "revision": "r0005",
+    "slot": 12,
+    "certified": false,
+    "sysex_sha256": "88fcd76a3e11671d1fc6c9adf056a8977d256a51b77a1a00686775efb40c0d12"
+  },
+  "ALM-G2": {
+    "revision": "r0001",
+    "slot": 13,
+    "certified": false,
+    "sysex_sha256": "c0591885bc7f4046effc5d6c7d5df5b9652304e8a0b7fe566cad5ba7962db13d"
+  },
   "DCR-01": {
     "revision": "r0007",
     "slot": 1,

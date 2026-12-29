@@ -45,7 +45,7 @@ test('The minimal catalog contains the active MDLab snapshot with its original d
   const local = filterMachines(machines, { manufacturer: 'minimal' });
   const snapshots = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
   const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
-  assert.equal(local.length, 45);
+  assert.equal(local.length, 47);
   assert.ok(!local.some(m => /^RVB-X[1-6]$/.test(m.code)));
   assert.deepEqual(codes('Modular Reverb'), []);
   assert.deepEqual(local.map(m => m.code), Object.keys(snapshots).sort());
@@ -144,6 +144,17 @@ test('MIX-S titles omit the old search alias and the master queues both mixer tr
     ['MIX1', 'MIX2', 'MIX3', 'MIX4', 'PAN1', 'PAN2', 'PAN3', 'PAN4'],
     ['DEP1', 'DEP2', 'DEP3', 'DEP4', 'ATK', 'DEC', 'FORM', 'HOLD'],
   ]);
+});
+
+test('ALM-G1 queues the FM bank with matching defaults and original slots', () => {
+  const pair = filterMachines(machines, { query: 'Quaid Gigaslope' });
+  assert.deepEqual(pair.map(m => [m.code, m.originalSlot]), [['ALM-G1', 12], ['ALM-G2', 13]]);
+  assert.deepEqual(indexChains(machines).get(pair[0].key), pair);
+  assert.deepEqual(pair.map(m => m.parameters.map(p => p.name)), [
+    ['-', '+', 'DIM', 'FUNC', 'AMT', 'SIZE', 'FROM', 'MOTF'],
+    ['ROOT', 'QNTZ', 'RATI', 'INDX', 'TIME', 'FDBK', 'CHRD', 'LEN'],
+  ]);
+  assert.deepEqual(pair[1].parameters.map(p => p.default), [22, 2, 72, 20, 64, 8, 3, 16]);
 });
 
 test('EXP chains ship the matching controls, defaults and rhythm references', async () => {

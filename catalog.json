@@ -9872,6 +9872,262 @@
       "originalSlot": 5
     },
     {
+      "name": "DEV ALM-G1",
+      "id": "dev.8986b72638f56c460b213d4658f",
+      "category": "ALM",
+      "label": "G1",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 23464,
+      "programWords": 7296,
+      "imports": 6,
+      "xWords": 64,
+      "yWords": 64,
+      "cycles": {
+        "mkii": 4262,
+        "mkiDram": 4262,
+        "mkiSram": 4262
+      },
+      "contentId": "1c14551c4a180d96b66ee63f2dc0e408c372fb31834ca46159518f0bb5e35796",
+      "sha256": "b92d565ec56f0045e522c7101a1c1e4d1ad3f1214220dc607f05457d2816037d",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "-",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "+",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DIM",
+          "default": 0,
+          "min": 0,
+          "max": 15
+        },
+        {
+          "name": "FUNC",
+          "default": 0,
+          "min": 0,
+          "max": 15
+        },
+        {
+          "name": "AMT",
+          "default": 13,
+          "min": 0,
+          "max": 63
+        },
+        {
+          "name": "SIZE",
+          "default": 5,
+          "min": 1,
+          "max": 16
+        },
+        {
+          "name": "FROM",
+          "default": 1,
+          "min": 1,
+          "max": 16
+        },
+        {
+          "name": "MOTF",
+          "default": 1,
+          "min": 1,
+          "max": 16
+        }
+      ],
+      "title": "ALM-G Paraphonic FM – Slope and Chord Sequencer",
+      "type": "Sequencer",
+      "keywords": [
+        "ALM",
+        "Quaid Gigaslope",
+        "FM",
+        "Sine",
+        "Feedback",
+        "Paraphonic",
+        "Chords",
+        "Akkorde",
+        "Hüllkurve",
+        "Modulation",
+        "Neighbour",
+        "ALM-G2"
+      ],
+      "code": "ALM-G1",
+      "key": "minimal/ALM-G1.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/ALM-G1.syx",
+      "image": "machines/minimal/ALM-G1.png",
+      "fileHash": "88fcd76a3e11671d1fc6c9adf056a8977d256a51b77a1a00686775efb40c0d12",
+      "originalSlot": 12
+    },
+    {
+      "name": "DEV ALM-G2",
+      "id": "dev.e40b9328e06de9d39ca401efd10",
+      "category": "ALM",
+      "label": "G2",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 836,
+      "programWords": 77,
+      "imports": 0,
+      "xWords": 12,
+      "yWords": 9,
+      "cycles": {
+        "mkii": 479,
+        "mkiDram": 479,
+        "mkiSram": 479
+      },
+      "contentId": "a8005ec6bf7d8c7f6cd599c52ad5e454484a2f590bab9f60a34430c142936519",
+      "sha256": "bb2414d32ce6264819306eb48f12776d7acc8c140dea4ddb4538549ca938fa35",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "ROOT",
+          "default": 22,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "QNTZ",
+          "default": 2,
+          "min": 0,
+          "max": 11
+        },
+        {
+          "name": "RATI",
+          "default": 72,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "INDX",
+          "default": 20,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "TIME",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "FDBK",
+          "default": 8,
+          "min": 0,
+          "max": 63
+        },
+        {
+          "name": "CHRD",
+          "default": 3,
+          "min": 0,
+          "max": 27
+        },
+        {
+          "name": "LEN",
+          "default": 16,
+          "min": 1,
+          "max": 16
+        }
+      ],
+      "title": "ALM-G Paraphonic FM – Harmony and FM Controls",
+      "type": "Parameter Bank",
+      "keywords": [
+        "ALM",
+        "Quaid Gigaslope",
+        "FM",
+        "Sine",
+        "Feedback",
+        "Paraphonic",
+        "Chords",
+        "Akkorde",
+        "Hüllkurve",
+        "Modulation",
+        "Neighbour",
+        "ALM-G1"
+      ],
+      "code": "ALM-G2",
+      "key": "minimal/ALM-G2.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/ALM-G2.syx",
+      "image": "machines/minimal/ALM-G2.png",
+      "fileHash": "c0591885bc7f4046effc5d6c7d5df5b9652304e8a0b7fe566cad5ba7962db13d",
+      "originalSlot": 13
+    },
+    {
       "name": "DEV DCR-01 HAAS",
       "id": "dev.495a884e673f6ec084a8c97fa2b",
       "category": "DCR",

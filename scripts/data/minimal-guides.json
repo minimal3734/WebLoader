@@ -1,4 +1,34 @@
 {
+  "ALM-G1": {
+    "summary": "Play up to five sine FM voices with a shared set of four slopes. Each chord restarts all four. A controls level and B shapes the FM index by default.",
+    "setup": "Put ALM-G2 immediately to the right. Use cooperative memory. Trigger G2 on step 1 and G1 on every step. Move + once for a five-hit pattern. No samples required.",
+    "controls": {
+      "-": "Move either way for a negative edit. In SLA–SLD, set a negative depth or restore selected stage values.",
+      "+": "Move either way to apply an edit. Try SLB with INDX and AMT 40, then move + to set the depth.",
+      "DIM": "Choose a motif row or target. SLVL, STIM and CURV edit shared stages. ENV, LOOP and STEP choose playback mode.",
+      "FUNC": "Use RAND to vary a row or MOVE to shift its values. SLA–SLD select a slope. With SAVE, + stores and − recalls.",
+      "AMT": "Sets depth or stage value. Zero clears a route. TRIG RAND uses rhythm profiles 1–24.",
+      "SIZE": "Number of steps or stages. With TRIG RAND, choose how many hits to place.",
+      "FROM": "First step or stage. To loop stages 3–8 on B, choose SLB, LOOP, FROM 3 and SIZE 6, then move +.",
+      "MOTF": "Select one of 16 volatile motifs. Each holds its steps, curves, routing and a SAVE copy. Keep G2 active."
+    },
+    "cycleNote": "These figures use the single-voice MKI average. The pair averaged about 8,901 cycles with five voices in a short DSP test. Try an empty kit first. Untested on hardware."
+  },
+  "ALM-G2": {
+    "summary": "Harmony and two-operator FM controls for ALM-G1. Each voice has its own sine carrier and modulator. The bank passes the left track’s audio through.",
+    "setup": "Queue ALM-G1 to load both machines. Place G2 directly to its right, set G2 to TONAL and trigger it on step 1. Set G2 track LEVEL to 0 when listening to G1 directly.",
+    "controls": {
+      "ROOT": "Key center. Lock ROOT, QNTZ and CHRD on matching G1 and G2 trigs for chord changes.",
+      "QNTZ": "Choose a scale for the root movement and chord tones. Starts in natural minor.",
+      "RATI": "Modulator ratio. 24, 48, 72 and 96 give ½, 1, 2 and 4. In Fixed mode, 69 gives 440 Hz.",
+      "INDX": "Increase phase modulation for more overtones. On G1, route slopes to INDX to animate the sound.",
+      "TIME": "Lengthens all timed stages as you turn it up. For clock sync, choose a slope on G1, select GROV and move +.",
+      "FDBK": "Feeds the modulator back into itself. Raise gradually for brighter, rougher tones.",
+      "CHRD": "Choose MONO for bass or 9TH for five voices. Values 14–27 transpose a fixed shape in parallel.",
+      "LEN": "Length of the internal pattern. The 16 shared stages are independent of this setting."
+    },
+    "cycleNote": "MKI average in all three fields. Allow extra load for G1. On G1 with SLA–SLD, select VOIC and move + for Fixed or − for Ratio. CHRD sets fine tuning in cents via ± AMT."
+  },
   "DCR-01": {
     "summary": "A short delay on one side widens a mono signal. Sweep TIME from 0 to 22 ms to move from a centered sound to a wide stereo image.",
     "setup": "Pan the source hard left and the following effect track hard right at equal levels. Trigger the effect once. Use XOVR to keep the bass centered.",

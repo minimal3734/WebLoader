@@ -1,4 +1,40 @@
 {
+  "ALM-G1": {
+    "title": "ALM-G Paraphonic FM – Slope and Chord Sequencer",
+    "type": "Sequencer",
+    "keywords": [
+      "ALM",
+      "Quaid Gigaslope",
+      "FM",
+      "Sine",
+      "Feedback",
+      "Paraphonic",
+      "Chords",
+      "Akkorde",
+      "Hüllkurve",
+      "Modulation",
+      "Neighbour",
+      "ALM-G2"
+    ]
+  },
+  "ALM-G2": {
+    "title": "ALM-G Paraphonic FM – Harmony and FM Controls",
+    "type": "Parameter Bank",
+    "keywords": [
+      "ALM",
+      "Quaid Gigaslope",
+      "FM",
+      "Sine",
+      "Feedback",
+      "Paraphonic",
+      "Chords",
+      "Akkorde",
+      "Hüllkurve",
+      "Modulation",
+      "Neighbour",
+      "ALM-G1"
+    ]
+  },
   "DCR-01": {
     "title": "Decorrelator / Haas Stereo Delay",
     "type": "Stereo",

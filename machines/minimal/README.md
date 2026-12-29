@@ -1,6 +1,6 @@
 # minimal · MDLab
 
-This set contains 45 MDS 1.1 User Machines for MDX X.20-C. Choose
+This set contains 47 MDS 1.1 User Machines for MDX X.20-C. Choose
 **minimal** under **Author** or search by title, original module, keyword
 or MD code. Open a card for setup and a row for each knob. The small
 numbers below the knob name give its raw range. **Start** shows the raw
@@ -19,6 +19,7 @@ independent. Select a different free slot for each machine you intend to use.
 
 | Family | Track order |
 | --- | --- |
+| ALM-G Paraphonic FM | ALM-G1 chord sequencer and voice → ALM-G2 harmony and FM controls |
 | Exploratory Rhythm Gate | Audio source → EXP-G1 left → EXP-G2 right |
 | Exploratory Transformations | EXP-T1 sequencer and voice → EXP-T2 controls |
 | Exploratory Harmony | EXP-U1 chord sequencer and voice → EXP-U2 harmony and voice controls |
@@ -94,6 +95,26 @@ samples in UW ROM slots. Open [Wavetables](../../README.md#wavetables-for-wtb-03
 to audition and load a single table or all eight members of a pack.
 Loading the machine itself leaves the samples unchanged.
 
+### ALM-G Paraphonic FM
+
+Select **ALM-G1** and **Queue 2 machines**. The original targets are U12
+and U13. Check both destinations before loading. Put [G1 r0005](ALM-G1.png)
+on the left and [G2 r0001](ALM-G2.png) immediately to its right in the kit.
+Use cooperative memory and set G2 to TONAL. Trigger G2 on step 1. Turn its
+track LEVEL down to 0 when monitoring G1 directly. No samples are needed.
+
+For a first chord, trigger G1 and set CHRD on G2 to 9TH. On G1, select
+SLB, INDX and AMT 40. Move + to write a positive depth. Choose FDBK and
+AMT 18, then move −. As B rises, the FM index increases and feedback falls.
+Set G2 FDBK to 24 to hear the full change. Set AMT to 0 and move either
+encoder to clear the selected route. New chords restart all four slopes.
+With STEP, normal G1 trigs on internal rests advance the slope.
+
+Both machines are Quick builds, untested on hardware. Try an empty kit
+first. The pair averaged about 8,901 cycles per block in a short five-voice
+MKI DRAM simulation. This exceeds the combined 4,741 declared for a
+single voice. Motifs and SAVE copies are volatile.
+
 ### Four-Channel Stereo Ducking Mixer
 
 Search for **MIX-S1** and select **Queue 2 machines** to add the pair. Both r0001
@@ -116,8 +137,8 @@ track memory and leave both UW recording slots free.
 
 These are development builds. The current NOI-03 is the r0007
 noise gate test. NOI-04 r0005 passed MDLab DSP certification. The other
-44 entries are Quick builds. DSP checks do not establish firmware or
-hardware compatibility. For 43 machines, MDLab reports the measured
+46 entries are Quick builds. DSP checks do not establish firmware or
+hardware compatibility. For 45 machines, MDLab reports the measured
 MKI mean in all three cycle fields. Peak load can be higher, especially
 with additional voices and effects. NOI-03 and NOI-04 retain their separate
 cycle fields. Back up affected slots before testing on hardware.

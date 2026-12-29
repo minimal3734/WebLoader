@@ -434,6 +434,16 @@
     "contentId": "447163ee1497e83435ad0062abd29afd6dea0a0ac3525138d2469b769e061cec",
     "words": 1020
   },
+  "minimal/ALM-G1.syx": {
+    "hash": "b92d565ec56f0045e522c7101a1c1e4d1ad3f1214220dc607f05457d2816037d",
+    "contentId": "1c14551c4a180d96b66ee63f2dc0e408c372fb31834ca46159518f0bb5e35796",
+    "words": 7296
+  },
+  "minimal/ALM-G2.syx": {
+    "hash": "bb2414d32ce6264819306eb48f12776d7acc8c140dea4ddb4538549ca938fa35",
+    "contentId": "a8005ec6bf7d8c7f6cd599c52ad5e454484a2f590bab9f60a34430c142936519",
+    "words": 77
+  },
   "minimal/DCR-01.syx": {
     "hash": "f86cec3db9abdb808a39e7c37e968cc85bbaa84d61428119a5834e558c280f4d",
     "contentId": "1cbc95b238c43520052e8c807bb6d1c24387fd35b2de3f3822e48ddb71414749",
