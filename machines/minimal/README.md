@@ -98,23 +98,37 @@ Loading the machine itself leaves the samples unchanged.
 ### ALM-G Paraphonic FM
 
 Select **ALM-G1** and **Queue 2 machines**. The original targets are U12
-and U13. Check both destinations before loading. Put [G1 v0.2, r0008](ALM-G1.png)
+and U13. Check both destinations before loading. Put [G1 v0.3, r0010](ALM-G1.png)
 on the left and [G2 v0.1, r0001](ALM-G2.png) immediately to its right.
 G2 is unchanged. Use cooperative memory and set G2 to TONAL. Trigger G2 on
 step 1 and G1 on every step. Set the G2 track LEVEL to 0 when listening to
-G1 directly. No samples are needed. Start fresh as old G1 locks have new meanings.
+G1 directly. No samples are needed. Locks from v0.2 keep their DIM numbers.
 
-**First pattern.** Leave G1 at its defaults and move − once for five hits.
+**First pattern.** Leave G1 at its defaults and move − once for five Funk
+Bass hits. TRIG RAND gives each hit timing, level, volume decay and an FM
+envelope. LEVL and INDX start at ATK 0. Move + to vary the profile.
 For a bass line choose MONO on G2. On G1 choose a DIM, PAR, FUNC, AMT and
 SIZE, then move the indicated encoder once. Its turn direction is immaterial.
 
 | DIM | PAR | FUNC | AMT | SIZE | Encoder | Result |
 | --- | --- | --- | --- | --- | --- | --- |
-| PTCH | VAL | RAND | 4 | 16 | + | Small scale changes |
+| PTCH | 0 | RAND | 4 | 16 | + | Small scale changes |
+| EXPR | 0 | RAND | 18 | 16 | + | Distribute two sets of expression values |
+| ALL | 0 | SHFT | 1 | 16 | + | Shift the whole motif forward one step |
 | INDX | ENVD | SET | 40 | 16 | + | Positive FM envelope |
 | INDX | DEC | RAND | 12 | 16 | + | Different decay times |
 | INDX | LDEP | SET | 12 | 16 | + | Sine modulation |
 | INDX | LFRQ | RAND | 16 | 16 | + | Different speeds |
+
+**Groups.** PAR 0 selects the base value. EXPR (DIM 10) groups VOIC, LEVL,
+INDX, RATI, FDBK and GROV. ALL (DIM 9) adds PTCH and CHRD. RAND keeps
+the hit pattern. With PAR 0, SHFT, REV and PERM move hits and rests together
+with the selected values, envelopes and LFOs. Other PAR settings change
+only the selected modulation parameter.
+
+**FEEL.** Turn − for timing and + for accents. The latter scales differences
+in level, volume decay, FM depth and FM decay. At 0 these use neutral values,
+64 reproduces the stored accents and 127 exaggerates them.
 
 **Selection.** FROM + stores SIZE as the first step. For steps 9–16 set
 SIZE to 9, move + in FROM, then set SIZE to 8 and choose the edit. FROM −
@@ -130,8 +144,9 @@ and five LFOs. For a fixed modulator select TUNE and VOIC, then move +.
 Move − for Ratio. TUNE and CHRD set the signed fine offset in cents.
 
 Both machines are Quick builds, untested on hardware. Try an empty kit
-first. The pair averaged about 8,602 cycles per block in a short five-voice
-MKI DRAM simulation. Editing and switching motifs can take more.
+first. The pair averaged about 8,608 cycles per block in a short five-voice
+MKI DRAM simulation. Group edits reached 22,958 cycles in testing.
+Actual peaks can be higher.
 
 ### Four-Channel Stereo Ducking Mixer
 

@@ -9873,23 +9873,23 @@
     },
     {
       "name": "DEV ALM-G1",
-      "id": "dev.8016a2d02f2d8c512541f008218",
+      "id": "dev.82b9cf4411cf29bc84ff4f2c4ba",
       "category": "ALM",
       "label": "G1",
-      "version": "0.2",
+      "version": "0.3",
       "mdsVersion": "1.1",
-      "bytes": 22388,
-      "programWords": 6949,
+      "bytes": 24628,
+      "programWords": 7666,
       "imports": 7,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 3550,
-        "mkiDram": 3550,
-        "mkiSram": 3550
+        "mkii": 3566,
+        "mkiDram": 3566,
+        "mkiSram": 3566
       },
-      "contentId": "d035fb2b2174408ae8cd9390ae53af1f92af55ec3b389864645b22a0b5b78b43",
-      "sha256": "8a7f42ffad3abb8fbb25926e7b162d9541badca50c47d8cc43c4d64a8865a733",
+      "contentId": "de99807621b90af5b818e282f131ca5a1afc252c47d52e21397a79be36f1f481",
+      "sha256": "75df8b0859f08fc1309b5baa563a6bdda1c8fce93c4bcb3eb75e000cc86458a3",
       "sprite": [
         0,
         0,
@@ -9941,7 +9941,7 @@
           "name": "DIM",
           "default": 0,
           "min": 0,
-          "max": 9
+          "max": 10
         },
         {
           "name": "FUNC",
@@ -9994,7 +9994,10 @@
         "Envelope",
         "LFO",
         "ENVD",
-        "PAR"
+        "PAR",
+        "EXPR",
+        "FEEL",
+        "Funk Bass"
       ],
       "code": "ALM-G1",
       "key": "minimal/ALM-G1.syx",
@@ -10002,7 +10005,7 @@
       "fileVersion": "",
       "file": "machines/minimal/ALM-G1.syx",
       "image": "machines/minimal/ALM-G1.png",
-      "fileHash": "4d44d29941f29009c63b6e6e535758b4341ece52b30f8d205f6373736c50059c",
+      "fileHash": "9dbfeb7b2bdb1957004e74aaff75bbee5717ff21437b98dc242336832168c04e",
       "originalSlot": 12
     },
     {
