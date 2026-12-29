@@ -1,33 +1,33 @@
 {
   "ALM-G1": {
-    "summary": "Play up to five sine FM voices with a shared set of four slopes. Each chord restarts all four. A controls level and B shapes the FM index by default.",
-    "setup": "Put ALM-G2 immediately to the right. Use cooperative memory. Trigger G2 on step 1 and G1 on every step. Move + once for a five-hit pattern. No samples required.",
+    "summary": "Version 0.2 gives each step five attack-decay envelopes and five sine LFOs. One set shapes all voices of the chord. G2 r0001 is unchanged.",
+    "setup": "Put G2 immediately to the right in cooperative memory mode. Trigger G2 on step 1 and G1 on every step. Move − once at defaults for five accented hits. Start with a fresh kit.",
     "controls": {
-      "-": "Move either way for a negative edit. In SLA–SLD, set a negative depth or restore selected stage values.",
-      "+": "Move either way to apply an edit. Try SLB with INDX and AMT 40, then move + to set the depth.",
-      "DIM": "Choose a motif row or target. SLVL, STIM and CURV edit shared stages. ENV, LOOP and STEP choose playback mode.",
-      "FUNC": "Use RAND to vary a row or MOVE to shift its values. SLA–SLD select a slope. With SAVE, + stores and − recalls.",
-      "AMT": "Sets depth or stage value. Zero clears a route. TRIG RAND uses rhythm profiles 1–24.",
-      "SIZE": "Number of steps or stages. With TRIG RAND, choose how many hits to place.",
-      "FROM": "First step or stage. To loop stages 3–8 on B, choose SLB, LOOP, FROM 3 and SIZE 6, then move +.",
-      "MOTF": "Select one of 16 volatile motifs. Each holds its steps, curves, routing and a SAVE copy. Keep G2 active."
+      "-": "Move either way for a negative edit. With SET, write negative ENVD or clear a one-sided value. FROM − returns to step 1.",
+      "+": "Move once to apply. Try INDX, DEC, RAND, AMT 12 and SIZE 16, then move + to vary the decay per step.",
+      "DIM": "PTCH, INDX, RATI, LEVL and FDBK each have all seven PAR choices. TRIG, CHRD, VOIC and GROV use VAL.",
+      "FUNC": "RAND varies a row. SET writes a value. FROM + stores SIZE as the first step. SAVE + stores and − recalls.",
+      "AMT": "SET uses 0–63 for modulation and ±63 for ENVD. RAND uses 1–16 for range, 17–24 for sets. TRIG has 24 rhythm profiles.",
+      "SIZE": "Selection length. After FROM +, set SIZE again for the edit. TRIG RAND uses SIZE as the hit count.",
+      "PAR": "VAL is the base. ATK, DEC and CURV shape signed ENVD. LFRQ sets LFO speed, LDEP adds movement. Set a depth first.",
+      "MOTF": "Select one of eight volatile motifs. Each has a draft and a SAVE copy. Keep G2 active. A kit cannot restore these edits."
     },
-    "cycleNote": "These figures use the single-voice MKI average. The pair averaged about 8,901 cycles with five voices in a short DSP test. Try an empty kit first. Untested on hardware."
+    "cycleNote": "Quick build. All fields report the one-voice MKI mean. The pair averaged 8,602 cycles with five voices in a short DSP test. Try an empty kit. Untested on hardware."
   },
   "ALM-G2": {
-    "summary": "Harmony and two-operator FM controls for ALM-G1. Each voice has its own sine carrier and modulator. The bank passes the left track’s audio through.",
+    "summary": "The same G2 bank works with G1 v0.2. Up to five FM voices share the envelopes and LFOs of each step. G2 passes audio from its left neighbour.",
     "setup": "Queue ALM-G1 to load both machines. Place G2 directly to its right, set G2 to TONAL and trigger it on step 1. Set G2 track LEVEL to 0 when listening to G1 directly.",
     "controls": {
       "ROOT": "Key center. Lock ROOT, QNTZ and CHRD on matching G1 and G2 trigs for chord changes.",
       "QNTZ": "Choose a scale for the root movement and chord tones. Starts in natural minor.",
       "RATI": "Modulator ratio. 24, 48, 72 and 96 give ½, 1, 2 and 4. In Fixed mode, 69 gives 440 Hz.",
-      "INDX": "Increase phase modulation for more overtones. On G1, route slopes to INDX to animate the sound.",
-      "TIME": "Lengthens all timed stages as you turn it up. For clock sync, choose a slope on G1, select GROV and move +.",
+      "INDX": "Raises the FM index. On G1, choose INDX, ENVD, SET and AMT 40, then move + for a brighter attack.",
+      "TIME": "Scales attack and decay on all five targets. At 64 the stored times apply. Add 20 to double them. LFO speed stays independent.",
       "FDBK": "Feeds the modulator back into itself. Raise gradually for brighter, rougher tones.",
       "CHRD": "Choose MONO for bass or 9TH for five voices. Values 14–27 transpose a fixed shape in parallel.",
-      "LEN": "Length of the internal pattern. The 16 shared stages are independent of this setting."
+      "LEN": "Length of the internal pattern. Every new chord restarts its envelopes and sine LFOs. Rests let them continue."
     },
-    "cycleNote": "MKI average in all three fields. Allow extra load for G1. On G1 with SLA–SLD, select VOIC and move + for Fixed or − for Ratio. CHRD sets fine tuning in cents via ± AMT."
+    "cycleNote": "MKI average in all three fields. Allow extra load for G1. On G1 v0.2 choose TUNE and VOIC. Move + for Fixed or − for Ratio. TUNE and CHRD set fine tuning in cents via ± AMT."
   },
   "DCR-01": {
     "summary": "A short delay on one side widens a mono signal. Sweep TIME from 0 to 22 ms to move from a centered sound to a wide stereo image.",

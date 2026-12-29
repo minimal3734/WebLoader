@@ -9873,23 +9873,23 @@
     },
     {
       "name": "DEV ALM-G1",
-      "id": "dev.8986b72638f56c460b213d4658f",
+      "id": "dev.8016a2d02f2d8c512541f008218",
       "category": "ALM",
       "label": "G1",
-      "version": "0.1",
+      "version": "0.2",
       "mdsVersion": "1.1",
-      "bytes": 23464,
-      "programWords": 7296,
-      "imports": 6,
+      "bytes": 22388,
+      "programWords": 6949,
+      "imports": 7,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 4262,
-        "mkiDram": 4262,
-        "mkiSram": 4262
+        "mkii": 3550,
+        "mkiDram": 3550,
+        "mkiSram": 3550
       },
-      "contentId": "1c14551c4a180d96b66ee63f2dc0e408c372fb31834ca46159518f0bb5e35796",
-      "sha256": "b92d565ec56f0045e522c7101a1c1e4d1ad3f1214220dc607f05457d2816037d",
+      "contentId": "d035fb2b2174408ae8cd9390ae53af1f92af55ec3b389864645b22a0b5b78b43",
+      "sha256": "8a7f42ffad3abb8fbb25926e7b162d9541badca50c47d8cc43c4d64a8865a733",
       "sprite": [
         0,
         0,
@@ -9941,19 +9941,19 @@
           "name": "DIM",
           "default": 0,
           "min": 0,
-          "max": 15
+          "max": 9
         },
         {
           "name": "FUNC",
           "default": 0,
           "min": 0,
-          "max": 15
+          "max": 14
         },
         {
           "name": "AMT",
           "default": 13,
           "min": 0,
-          "max": 63
+          "max": 127
         },
         {
           "name": "SIZE",
@@ -9962,19 +9962,19 @@
           "max": 16
         },
         {
-          "name": "FROM",
-          "default": 1,
-          "min": 1,
-          "max": 16
+          "name": "PAR",
+          "default": 0,
+          "min": 0,
+          "max": 6
         },
         {
           "name": "MOTF",
           "default": 1,
           "min": 1,
-          "max": 16
+          "max": 8
         }
       ],
-      "title": "ALM-G Paraphonic FM – Slope and Chord Sequencer",
+      "title": "ALM-G Paraphonic FM – Per-Step FM and Chord Sequencer",
       "type": "Sequencer",
       "keywords": [
         "ALM",
@@ -9988,7 +9988,13 @@
         "Hüllkurve",
         "Modulation",
         "Neighbour",
-        "ALM-G2"
+        "ALM-G2",
+        "Attack",
+        "Decay",
+        "Envelope",
+        "LFO",
+        "ENVD",
+        "PAR"
       ],
       "code": "ALM-G1",
       "key": "minimal/ALM-G1.syx",
@@ -9996,7 +10002,7 @@
       "fileVersion": "",
       "file": "machines/minimal/ALM-G1.syx",
       "image": "machines/minimal/ALM-G1.png",
-      "fileHash": "88fcd76a3e11671d1fc6c9adf056a8977d256a51b77a1a00686775efb40c0d12",
+      "fileHash": "4d44d29941f29009c63b6e6e535758b4341ece52b30f8d205f6373736c50059c",
       "originalSlot": 12
     },
     {
@@ -10116,7 +10122,13 @@
         "Hüllkurve",
         "Modulation",
         "Neighbour",
-        "ALM-G1"
+        "ALM-G1",
+        "Attack",
+        "Decay",
+        "Envelope",
+        "LFO",
+        "ENVD",
+        "PAR"
       ],
       "code": "ALM-G2",
       "key": "minimal/ALM-G2.syx",

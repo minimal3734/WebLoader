@@ -98,22 +98,40 @@ Loading the machine itself leaves the samples unchanged.
 ### ALM-G Paraphonic FM
 
 Select **ALM-G1** and **Queue 2 machines**. The original targets are U12
-and U13. Check both destinations before loading. Put [G1 r0005](ALM-G1.png)
-on the left and [G2 r0001](ALM-G2.png) immediately to its right in the kit.
-Use cooperative memory and set G2 to TONAL. Trigger G2 on step 1. Turn its
-track LEVEL down to 0 when monitoring G1 directly. No samples are needed.
+and U13. Check both destinations before loading. Put [G1 v0.2, r0008](ALM-G1.png)
+on the left and [G2 v0.1, r0001](ALM-G2.png) immediately to its right.
+G2 is unchanged. Use cooperative memory and set G2 to TONAL. Trigger G2 on
+step 1 and G1 on every step. Set the G2 track LEVEL to 0 when listening to
+G1 directly. No samples are needed. Start fresh as old G1 locks have new meanings.
 
-For a first chord, trigger G1 and set CHRD on G2 to 9TH. On G1, select
-SLB, INDX and AMT 40. Move + to write a positive depth. Choose FDBK and
-AMT 18, then move −. As B rises, the FM index increases and feedback falls.
-Set G2 FDBK to 24 to hear the full change. Set AMT to 0 and move either
-encoder to clear the selected route. New chords restart all four slopes.
-With STEP, normal G1 trigs on internal rests advance the slope.
+**First pattern.** Leave G1 at its defaults and move − once for five hits.
+For a bass line choose MONO on G2. On G1 choose a DIM, PAR, FUNC, AMT and
+SIZE, then move the indicated encoder once. Its turn direction is immaterial.
+
+| DIM | PAR | FUNC | AMT | SIZE | Encoder | Result |
+| --- | --- | --- | --- | --- | --- | --- |
+| PTCH | VAL | RAND | 4 | 16 | + | Small scale changes |
+| INDX | ENVD | SET | 40 | 16 | + | Positive FM envelope |
+| INDX | DEC | RAND | 12 | 16 | + | Different decay times |
+| INDX | LDEP | SET | 12 | 16 | + | Sine modulation |
+| INDX | LFRQ | RAND | 16 | 16 | + | Different speeds |
+
+**Selection.** FROM + stores SIZE as the first step. For steps 9–16 set
+SIZE to 9, move + in FROM, then set SIZE to 8 and choose the edit. FROM −
+returns to step 1. SET and value RAND include rests. TRIG RAND uses the full
+pattern. SAVE + stores the motif. SAVE − recalls it. Eight drafts and their
+checkpoints are volatile and depend on G2 remaining active.
+
+**Sound.** Each step has its own ATK, DEC, CURV, ENVD, LFRQ and LDEP for
+PTCH, INDX, RATI, LEVL and FDBK. ENVD is bipolar. Set it with SET + or −.
+CURV 32 is linear. LFRQ 40 gives 4 Hz. G2 TIME scales attack and decay,
+leaving LFO rates alone. Every sounding chord restarts the five envelopes
+and five LFOs. For a fixed modulator select TUNE and VOIC, then move +.
+Move − for Ratio. TUNE and CHRD set the signed fine offset in cents.
 
 Both machines are Quick builds, untested on hardware. Try an empty kit
-first. The pair averaged about 8,901 cycles per block in a short five-voice
-MKI DRAM simulation. This exceeds the combined 4,741 declared for a
-single voice. Motifs and SAVE copies are volatile.
+first. The pair averaged about 8,602 cycles per block in a short five-voice
+MKI DRAM simulation. Editing and switching motifs can take more.
 
 ### Four-Channel Stereo Ducking Mixer
 

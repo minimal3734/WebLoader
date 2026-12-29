@@ -1,6 +1,6 @@
 {
   "ALM-G1": {
-    "title": "ALM-G Paraphonic FM – Slope and Chord Sequencer",
+    "title": "ALM-G Paraphonic FM – Per-Step FM and Chord Sequencer",
     "type": "Sequencer",
     "keywords": [
       "ALM",
@@ -14,7 +14,13 @@
       "Hüllkurve",
       "Modulation",
       "Neighbour",
-      "ALM-G2"
+      "ALM-G2",
+      "Attack",
+      "Decay",
+      "Envelope",
+      "LFO",
+      "ENVD",
+      "PAR"
     ]
   },
   "ALM-G2": {
@@ -32,7 +38,13 @@
       "Hüllkurve",
       "Modulation",
       "Neighbour",
-      "ALM-G1"
+      "ALM-G1",
+      "Attack",
+      "Decay",
+      "Envelope",
+      "LFO",
+      "ENVD",
+      "PAR"
     ]
   },
   "DCR-01": {
