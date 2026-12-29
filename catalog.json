@@ -9873,13 +9873,13 @@
     },
     {
       "name": "DEV ALM-G1",
-      "id": "dev.e93e6f9ffeace76e26e8d192891",
+      "id": "dev.f235250240b165f99bb1d8e8778",
       "category": "ALM",
       "label": "G1",
-      "version": "0.5",
+      "version": "0.6",
       "mdsVersion": "1.1",
-      "bytes": 26996,
-      "programWords": 8424,
+      "bytes": 28164,
+      "programWords": 8798,
       "imports": 7,
       "xWords": 64,
       "yWords": 64,
@@ -9888,8 +9888,8 @@
         "mkiDram": 3536,
         "mkiSram": 3536
       },
-      "contentId": "4633d8ece0706ba000cc41c06e45c474064b24bff4c4c246a7fabec6ea526655",
-      "sha256": "0779a6da2a33a540463b7e36afce7804a0ce85062776732f3313e5cf20ccdba1",
+      "contentId": "8465670a10a738f264a103264e166e1be26195cb5d172931af78b5c5416bbac0",
+      "sha256": "baaac50b58a4773156f1e3903926261ca8c2b156c595b6ceea3028af2b390310",
       "sprite": [
         0,
         0,
@@ -9999,7 +9999,10 @@
         "FEEL",
         "Funk Bass",
         "Donk",
-        "FM Bass"
+        "FM Bass",
+        "Dubstep",
+        "Half-Time",
+        "2-Step"
       ],
       "code": "ALM-G1",
       "key": "minimal/ALM-G1.syx",
@@ -10007,7 +10010,7 @@
       "fileVersion": "",
       "file": "machines/minimal/ALM-G1.syx",
       "image": "machines/minimal/ALM-G1.png",
-      "fileHash": "6fbdb7c0a55a434d968c53df314508bae4a9bc1ecb8c5909e8d2d399b87e7f14",
+      "fileHash": "6b211bff346243c3229fafb1958d9f850b0aa4d9234937451d6ac11a8c0283a9",
       "originalSlot": 12
     },
     {

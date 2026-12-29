@@ -98,7 +98,7 @@ Loading the machine itself leaves the samples unchanged.
 ### ALM-G Paraphonic FM
 
 Select **ALM-G1** and **Queue 2 machines**. The original targets are U12
-and U13. Check both destinations before loading. Put [G1 v0.5, r0015](ALM-G1.png)
+and U13. Check both destinations before loading. Put [G1 v0.6, r0016](ALM-G1.png)
 on the left and [G2 v0.2, r0002](ALM-G2.png) immediately to its right.
 Use cooperative memory and set G2 to TONAL. Trigger G2 on step 1 and G1
 on every step. Set the G2 track LEVEL to 0 when listening to G1 directly.
@@ -106,13 +106,28 @@ The G2 v0.2 dump is unchanged.
 
 **First pattern.** The default donk uses RATI 72 (2:1), INDX 2, TIME 64,
 FDBK 0 and CHRD MONO. A short FM envelope brightens the attack before
-the bass fades. All 24 rhythm profiles use this shape with different accents
-and lengths. With G1 at its defaults move − once for five Funk Bass hits.
+the bass fades. The first 24 figures vary this shape. With G1 at its defaults move − once for five Funk Bass hits.
 
 **TRIG RAND** resets all 16 steps to G2-relative offsets of zero and
 the default envelopes, LFOs and ratio tuning. This clears pitch, chord and
 voicing edits too. Then − applies a base figure and + a variation, each with
 its own accents, timing and FM contours. G2 and SAVE copies stay intact.
+
+**Dubstep bass.** Set LEN 16 and choose TRIG RAND on G1. Use − for
+the patterns below and + for variations. At these densities step 9 stays
+free for the half-time snare in the base pattern. Each new figure uses
+timing, accents and FM envelopes with no LFO depth.
+
+| AMT | Figure | SIZE | Steps |
+| --- | --- | --- | --- |
+| 25 | Half-Time Sub | 5 | 1, 7, 11, 14, 16 |
+| 26 | 2-Step Shuffle | 5 | 1, 4, 7, 12, 15 |
+| 27 | Triplet Bass | 5 | 1, 3, 6, 11, 14 with triplet timing at FEEL − 64 |
+| 28 | Dotted Push | 5 | 1, 4, 7, 10, 13 |
+| 29 | Sub & Stabs | 5 | 1, 6, 8, 11, 12 |
+| 30 | Eighth Wobble | 7 | 1, 3, 5, 7, 11, 13, 15 |
+| 31 | Double Chops | 8 | 1, 5, 6, 7, 12, 13, 14, 15 |
+| 32 | Turnaround | 6 | 1, 7, 13, 14, 15, 16 |
 
 **Decay.** On G1 select LEVL, DEC, RAND and SIZE 16. Move + at AMT 1
 for subtle changes around each stored decay. At AMT 8 the range runs
@@ -123,15 +138,16 @@ from before the first +. Use it before editing another row.
 
 | DIM | FUNC | AMT | SIZE | Encoder | Result |
 | --- | --- | --- | --- | --- | --- |
-| EXPR | RAND | 1 | 16 | + | Slight variation across all expression controls |
+| EXPR | RAND | 1 | 16 | + | Vary expression while keeping the LFOs |
 | EXPR | RAND | 2 | 16 | + | A new, wider variation |
 | EXPR | RAND | 2 | 16 | − | Restore the original five hits with their accents and envelopes |
 | ALL | RAND | 18 | 16 | + | Distribute two complete sets including pitch and chord |
 
 **Groups.** EXPR (DIM 10) groups VOIC, LEVL, INDX, RATI, FDBK and GROV.
-ALL (DIM 9) adds PTCH and CHRD. Group RAND keeps the hit pattern and
-affects base values, envelopes and LFOs together regardless of PAR. AMT
-1–16 sets the range. AMT 17–24 shares one to eight sets across the selection.
+EXPR RAND edits base values, ATK, DEC, CURV and ENVD. Both + and −
+leave LFRQ and LDEP intact. ALL RAND (DIM 9) also edits PTCH, CHRD
+and LFOs. Both preserve the hit pattern and ignore PAR. AMT 1–16
+sets the range. AMT 17–24 shares one to eight sets across the selection.
 A single − restores the selected group and steps from before the first +.
 Do this before another pattern edit, a recall or a motif switch. Keep G2 active.
 For other functions PAR 0 selects the base value. SHFT, REV and PERM
@@ -156,7 +172,7 @@ Move − for Ratio. TUNE and CHRD set the signed fine offset in cents.
 
 Both machines are Quick builds, untested on hardware. Try an empty kit
 first. The pair averaged about 8,608 cycles per block in a short five-voice
-MKI DRAM simulation. Group edits reached 39,772 cycles in testing.
+MKI DRAM simulation. Group edits reached 39,542 cycles in testing.
 Actual peaks can be higher.
 
 ### Four-Channel Stereo Ducking Mixer

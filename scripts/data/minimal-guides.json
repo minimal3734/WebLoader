@@ -1,18 +1,18 @@
 {
   "ALM-G1": {
-    "summary": "In v0.5 TRIG RAND clears all step edits, pitch, chords, voicing and tuning before applying a fresh 2:1 donk figure. Keep a SAVE copy if you want to return to your edits.",
+    "summary": "Version 0.6 adds eight dubstep bass figures. EXPR RAND varies base values and envelopes while keeping LFO speeds and depths intact. ALL RAND includes LFOs.",
     "setup": "Load G2 v0.2 directly to the right in cooperative memory mode. Trigger G2 on step 1 and G1 on every step. Move − once at defaults for five Funk Bass hits.",
     "controls": {
-      "-": "TRIG RAND loads the base figure. For a single envelope or LFO row, EXPR or ALL, undo the RAND series before another edit or motif switch.",
-      "+": "Try LEVL, DEC, RAND, AMT 1 and SIZE 16. Move + to vary the original decay of each step. G2 TIME still scales every duration.",
+      "-": "TRIG RAND clears the current step edits and loads the base figure. SAVE a copy first. In EXPR or ALL RAND, − undoes the series.",
+      "+": "In TRIG RAND, move + for a rhythm variation. For dubstep try AMT 25 with SIZE 5, 30 with SIZE 7 or 31 with SIZE 8.",
       "DIM": "EXPR groups VOIC, LEVL, INDX, RATI, FDBK and GROV. ALL includes PTCH and CHRD. SHFT at PAR 0 moves hits and envelopes together.",
       "FUNC": "FROM + stores SIZE as the first step. FEEL − scales timing and + scales accents including decay and FM. Both start at 64.",
-      "AMT": "DEC varies by ±1 at AMT 1, ±5 at 8 and ±10 at 16. Adding 5 doubles the time. 17–24 give 1–8 sets. TRIG RAND selects one of 24 figures.",
+      "AMT": "TRIG RAND selects 1–32. Try 25 half-time, 26 shuffle, 27 triplets, 28 dotted, 29 stabs, 30 wobble, 31 chops or 32 fill.",
       "SIZE": "Selection length. After FROM +, set SIZE again for the edit. TRIG RAND uses SIZE as the hit count.",
-      "PAR": "0 is the base value. ATK, DEC, CURV and ENVD shape the envelope. LFRQ and LDEP set the LFO. EXPR and ALL RAND ignore PAR.",
+      "PAR": "0 is the base. ATK, DEC, CURV and ENVD shape the envelope. LFRQ and LDEP set the LFO. Both group RAND modes ignore PAR.",
       "MOTF": "Eight volatile motifs. SAVE + stores a copy and − recalls it. Keep G2 active. A kit cannot restore these edits."
     },
-    "cycleNote": "Quick build, untested on hardware. One-voice MKI mean in all fields. Five voices averaged 8,608 cycles for the pair. Group edits reached 39,772 in tests. Try an empty kit."
+    "cycleNote": "Quick build, untested on hardware. One-voice MKI mean in all fields. Five voices averaged 8,608 cycles for the pair. Group edits reached 39,542 in tests. Try an empty kit."
   },
   "ALM-G2": {
     "summary": "The 2:1 donk starts in MONO with a short, bright attack and a round bass tail. Switch CHRD for up to five voices. The voices share the envelopes and LFOs of each step.",
@@ -27,7 +27,7 @@
       "CHRD": "Choose MONO for bass or 9TH for five voices. Values 14–27 transpose a fixed shape in parallel.",
       "LEN": "Length of the internal pattern. Every new chord restarts its envelopes and sine LFOs. Rests let them continue."
     },
-    "cycleNote": "MKI average in all three fields. Allow extra load for G1. On G1 v0.5 choose TUNE and VOIC. Move + for Fixed or − for Ratio. TUNE and CHRD set fine tuning in cents via ± AMT."
+    "cycleNote": "MKI average in all three fields. Allow extra load for G1. On G1 v0.6 choose TUNE and VOIC. Move + for Fixed or − for Ratio. TUNE and CHRD set fine tuning in cents via ± AMT."
   },
   "DCR-01": {
     "summary": "A short delay on one side widens a mono signal. Sweep TIME from 0 to 22 ms to move from a centered sound to a wide stereo image.",
