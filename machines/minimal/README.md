@@ -98,33 +98,32 @@ Loading the machine itself leaves the samples unchanged.
 ### ALM-G Paraphonic FM
 
 Select **ALM-G1** and **Queue 2 machines**. The original targets are U12
-and U13. Check both destinations before loading. Put [G1 v0.3, r0010](ALM-G1.png)
-on the left and [G2 v0.1, r0001](ALM-G2.png) immediately to its right.
-G2 is unchanged. Use cooperative memory and set G2 to TONAL. Trigger G2 on
-step 1 and G1 on every step. Set the G2 track LEVEL to 0 when listening to
-G1 directly. No samples are needed. Locks from v0.2 keep their DIM numbers.
+and U13. Check both destinations before loading. Put [G1 v0.4, r0012](ALM-G1.png)
+on the left and [G2 v0.2, r0002](ALM-G2.png) immediately to its right.
+Use cooperative memory and set G2 to TONAL. Trigger G2 on step 1 and G1
+on every step. Set the G2 track LEVEL to 0 when listening to G1 directly.
+Both machines have changed. Start with a fresh kit for the new defaults.
 
-**First pattern.** Leave G1 at its defaults and move − once for five Funk
-Bass hits. TRIG RAND gives each hit timing, level, volume decay and an FM
-envelope. LEVL and INDX start at ATK 0. Move + to vary the profile.
-For a bass line choose MONO on G2. On G1 choose a DIM, PAR, FUNC, AMT and
-SIZE, then move the indicated encoder once. Its turn direction is immaterial.
+**First pattern.** The default donk uses RATI 72 (2:1), INDX 2, TIME 64,
+FDBK 0 and CHRD MONO. A short FM envelope brightens the attack before
+the bass fades. All 24 rhythm profiles use this shape with different accents
+and lengths. With G1 at its defaults move − once for five Funk Bass hits.
 
-| DIM | PAR | FUNC | AMT | SIZE | Encoder | Result |
-| --- | --- | --- | --- | --- | --- | --- |
-| PTCH | 0 | RAND | 4 | 16 | + | Small scale changes |
-| EXPR | 0 | RAND | 18 | 16 | + | Distribute two sets of expression values |
-| ALL | 0 | SHFT | 1 | 16 | + | Shift the whole motif forward one step |
-| INDX | ENVD | SET | 40 | 16 | + | Positive FM envelope |
-| INDX | DEC | RAND | 12 | 16 | + | Different decay times |
-| INDX | LDEP | SET | 12 | 16 | + | Sine modulation |
-| INDX | LFRQ | RAND | 16 | 16 | + | Different speeds |
+| DIM | FUNC | AMT | SIZE | Encoder | Result |
+| --- | --- | --- | --- | --- | --- |
+| EXPR | RAND | 1 | 16 | + | Slight variation across all expression controls |
+| EXPR | RAND | 2 | 16 | + | A new, wider variation |
+| EXPR | RAND | 2 | 16 | − | Restore the original five hits with their accents and envelopes |
+| ALL | RAND | 18 | 16 | + | Distribute two complete sets including pitch and chord |
 
-**Groups.** PAR 0 selects the base value. EXPR (DIM 10) groups VOIC, LEVL,
-INDX, RATI, FDBK and GROV. ALL (DIM 9) adds PTCH and CHRD. RAND keeps
-the hit pattern. With PAR 0, SHFT, REV and PERM move hits and rests together
-with the selected values, envelopes and LFOs. Other PAR settings change
-only the selected modulation parameter.
+**Groups.** EXPR (DIM 10) groups VOIC, LEVL, INDX, RATI, FDBK and GROV.
+ALL (DIM 9) adds PTCH and CHRD. Group RAND keeps the hit pattern and
+affects base values, envelopes and LFOs together regardless of PAR. AMT
+1–16 sets the range. AMT 17–24 shares one to eight sets across the selection.
+A single − restores the selected group and steps from before the first +.
+Do this before another pattern edit, a recall or a motif switch. Keep G2 active.
+For other functions PAR 0 selects the base value. SHFT, REV and PERM
+at PAR 0 move hits, rests and the corresponding modulation together.
 
 **FEEL.** Turn − for timing and + for accents. The latter scales differences
 in level, volume decay, FM depth and FM decay. At 0 these use neutral values,
@@ -145,7 +144,7 @@ Move − for Ratio. TUNE and CHRD set the signed fine offset in cents.
 
 Both machines are Quick builds, untested on hardware. Try an empty kit
 first. The pair averaged about 8,608 cycles per block in a short five-voice
-MKI DRAM simulation. Group edits reached 22,958 cycles in testing.
+MKI DRAM simulation. Group edits reached 35,602 cycles in testing.
 Actual peaks can be higher.
 
 ### Four-Channel Stereo Ducking Mixer

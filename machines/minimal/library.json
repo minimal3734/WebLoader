@@ -23,7 +23,9 @@
       "PAR",
       "EXPR",
       "FEEL",
-      "Funk Bass"
+      "Funk Bass",
+      "Donk",
+      "FM Bass"
     ]
   },
   "ALM-G2": {
@@ -47,7 +49,9 @@
       "Envelope",
       "LFO",
       "ENVD",
-      "PAR"
+      "PAR",
+      "Donk",
+      "FM Bass"
     ]
   },
   "DCR-01": {

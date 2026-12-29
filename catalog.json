@@ -9873,23 +9873,23 @@
     },
     {
       "name": "DEV ALM-G1",
-      "id": "dev.82b9cf4411cf29bc84ff4f2c4ba",
+      "id": "dev.dea7dcf304c98c50c4926643ff8",
       "category": "ALM",
       "label": "G1",
-      "version": "0.3",
+      "version": "0.4",
       "mdsVersion": "1.1",
-      "bytes": 24628,
-      "programWords": 7666,
+      "bytes": 26124,
+      "programWords": 8145,
       "imports": 7,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 3566,
-        "mkiDram": 3566,
-        "mkiSram": 3566
+        "mkii": 3557,
+        "mkiDram": 3557,
+        "mkiSram": 3557
       },
-      "contentId": "de99807621b90af5b818e282f131ca5a1afc252c47d52e21397a79be36f1f481",
-      "sha256": "75df8b0859f08fc1309b5baa563a6bdda1c8fce93c4bcb3eb75e000cc86458a3",
+      "contentId": "dfe3a90cfb55a95e2fdf937413c274b754a76a25a2ede26a36450afb9f00ce3a",
+      "sha256": "016d133bfc644d74e66abed9698647f873f828418e31a07f1b2af20e20c6210c",
       "sprite": [
         0,
         0,
@@ -9997,7 +9997,9 @@
         "PAR",
         "EXPR",
         "FEEL",
-        "Funk Bass"
+        "Funk Bass",
+        "Donk",
+        "FM Bass"
       ],
       "code": "ALM-G1",
       "key": "minimal/ALM-G1.syx",
@@ -10005,15 +10007,15 @@
       "fileVersion": "",
       "file": "machines/minimal/ALM-G1.syx",
       "image": "machines/minimal/ALM-G1.png",
-      "fileHash": "9dbfeb7b2bdb1957004e74aaff75bbee5717ff21437b98dc242336832168c04e",
+      "fileHash": "212ac0fb491a98ffa904b000f11bd4d943e422cb40ec56d91f309a40bfd82e51",
       "originalSlot": 12
     },
     {
       "name": "DEV ALM-G2",
-      "id": "dev.e40b9328e06de9d39ca401efd10",
+      "id": "dev.048681e221a122f552efd01ca9c",
       "category": "ALM",
       "label": "G2",
-      "version": "0.1",
+      "version": "0.2",
       "mdsVersion": "1.1",
       "bytes": 836,
       "programWords": 77,
@@ -10025,8 +10027,8 @@
         "mkiDram": 479,
         "mkiSram": 479
       },
-      "contentId": "a8005ec6bf7d8c7f6cd599c52ad5e454484a2f590bab9f60a34430c142936519",
-      "sha256": "bb2414d32ce6264819306eb48f12776d7acc8c140dea4ddb4538549ca938fa35",
+      "contentId": "5a7794977f2e82501fa283c985ac340dfd2626bb2a48ac7ebad5d05a0e282431",
+      "sha256": "a7748d0cef5e5c82aadd7f894151ec06d42c0f27cc3125097072f509d6e9dfb2",
       "sprite": [
         0,
         0,
@@ -10082,7 +10084,7 @@
         },
         {
           "name": "INDX",
-          "default": 20,
+          "default": 2,
           "min": 0,
           "max": 127
         },
@@ -10094,13 +10096,13 @@
         },
         {
           "name": "FDBK",
-          "default": 8,
+          "default": 0,
           "min": 0,
           "max": 63
         },
         {
           "name": "CHRD",
-          "default": 3,
+          "default": 0,
           "min": 0,
           "max": 27
         },
@@ -10131,7 +10133,9 @@
         "Envelope",
         "LFO",
         "ENVD",
-        "PAR"
+        "PAR",
+        "Donk",
+        "FM Bass"
       ],
       "code": "ALM-G2",
       "key": "minimal/ALM-G2.syx",
@@ -10139,7 +10143,7 @@
       "fileVersion": "",
       "file": "machines/minimal/ALM-G2.syx",
       "image": "machines/minimal/ALM-G2.png",
-      "fileHash": "c0591885bc7f4046effc5d6c7d5df5b9652304e8a0b7fe566cad5ba7962db13d",
+      "fileHash": "05a2c14c03ff9a04e2091c4744ade2416571524cf796b3d14cf9244282862c40",
       "originalSlot": 13
     },
     {

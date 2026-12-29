@@ -1,33 +1,33 @@
 {
   "ALM-G1": {
-    "summary": "Version 0.3 adds EXPR. Each rhythm profile sets timing, level, length and FM attack character. All voices share the envelopes and sine LFOs of each step.",
-    "setup": "Put G2 immediately to the right in cooperative memory mode. Trigger G2 on step 1 and G1 on every step. Move − once at defaults for five Funk Bass hits. G2 is unchanged.",
+    "summary": "Version 0.4 starts with a 2:1 donk. The 24 rhythm profiles vary level, decay, timing and FM attack. Group RAND covers every parameter on each selected step.",
+    "setup": "Load G2 v0.2 directly to the right in cooperative memory mode. Trigger G2 on step 1 and G1 on every step. Move − once at defaults for five Funk Bass hits.",
     "controls": {
-      "-": "Move either way for a negative edit. With SET, write negative ENVD or clear a one-sided value. FROM − returns to step 1.",
-      "+": "Try EXPR, PAR 0, RAND, AMT 18 and SIZE 16. Move + once to distribute two sets of values without changing notes, chords or hits.",
+      "-": "In EXPR or ALL RAND, one move restores the selected values from before the first +. Use it before another edit or a motif change.",
+      "+": "Try EXPR, RAND, AMT 1 and SIZE 16. Move + a few times to vary the sound. The hit pattern stays in place.",
       "DIM": "EXPR groups VOIC, LEVL, INDX, RATI, FDBK and GROV. ALL includes PTCH and CHRD. SHFT at PAR 0 moves hits and envelopes together.",
       "FUNC": "FROM + stores SIZE as the first step. FEEL − scales timing and + scales accents including decay and FM. Both start at 64.",
-      "AMT": "SET writes a value. RAND uses 1–16 for range, 17–24 for sets. TRIG RAND selects one of 24 profiles and starts LEVL and INDX at ATK 0.",
+      "AMT": "RAND uses 1–16 for range. Values 17–24 distribute one to eight complete sets. TRIG RAND selects one of 24 profiles.",
       "SIZE": "Selection length. After FROM +, set SIZE again for the edit. TRIG RAND uses SIZE as the hit count.",
-      "PAR": "0 selects the base value. ATK, DEC and CURV shape signed ENVD. LFRQ sets LFO speed, LDEP adds movement.",
+      "PAR": "0 is the base value. ATK, DEC, CURV and ENVD shape the envelope. LFRQ and LDEP set the LFO. EXPR and ALL RAND ignore PAR.",
       "MOTF": "Eight volatile motifs. SAVE + stores a copy and − recalls it. Keep G2 active. A kit cannot restore these edits."
     },
-    "cycleNote": "Quick build. All fields report the one-voice MKI mean. The pair averaged 8,608 cycles with five voices in a short DSP test. Edits cost more. Try an empty kit. Untested on hardware."
+    "cycleNote": "Quick build, untested on hardware. One-voice MKI mean in all fields. Five voices averaged 8,608 cycles for the pair. Group edits reached 35,602 in tests. Try an empty kit."
   },
   "ALM-G2": {
-    "summary": "The same G2 bank works with G1 v0.3. Up to five FM voices share the envelopes and LFOs of each step. G2 passes audio from its left neighbour.",
+    "summary": "The 2:1 donk starts in MONO with a short, bright attack and a round bass tail. Switch CHRD for up to five voices. The voices share the envelopes and LFOs of each step.",
     "setup": "Queue ALM-G1 to load both machines. Place G2 directly to its right, set G2 to TONAL and trigger it on step 1. Set G2 track LEVEL to 0 when listening to G1 directly.",
     "controls": {
       "ROOT": "Key center. Lock ROOT, QNTZ and CHRD on matching G1 and G2 trigs for chord changes.",
       "QNTZ": "Choose a scale for the root movement and chord tones. Starts in natural minor.",
       "RATI": "Modulator ratio. 24, 48, 72 and 96 give ½, 1, 2 and 4. In Fixed mode, 69 gives 440 Hz.",
-      "INDX": "Raises the FM index. On G1, choose INDX, ENVD, SET and AMT 40, then move + for a brighter attack.",
+      "INDX": "Modulator level. The donk starts at 2 and G1 adds a short envelope. Raise INDX for a brighter tail.",
       "TIME": "Scales attack and decay on all five targets. At 64 the stored times apply. Add 20 to double them. LFO speed stays independent.",
       "FDBK": "Feeds the modulator back into itself. Raise gradually for brighter, rougher tones.",
       "CHRD": "Choose MONO for bass or 9TH for five voices. Values 14–27 transpose a fixed shape in parallel.",
       "LEN": "Length of the internal pattern. Every new chord restarts its envelopes and sine LFOs. Rests let them continue."
     },
-    "cycleNote": "MKI average in all three fields. Allow extra load for G1. On G1 v0.3 choose TUNE and VOIC. Move + for Fixed or − for Ratio. TUNE and CHRD set fine tuning in cents via ± AMT."
+    "cycleNote": "MKI average in all three fields. Allow extra load for G1. On G1 v0.4 choose TUNE and VOIC. Move + for Fixed or − for Ratio. TUNE and CHRD set fine tuning in cents via ± AMT."
   },
   "DCR-01": {
     "summary": "A short delay on one side widens a mono signal. Sweep TIME from 0 to 22 ms to move from a centered sound to a wide stereo image.",

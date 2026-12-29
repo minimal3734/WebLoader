@@ -1,15 +1,15 @@
 {
   "ALM-G1": {
-    "revision": "r0010",
+    "revision": "r0012",
     "slot": 12,
     "certified": false,
-    "sysex_sha256": "9dbfeb7b2bdb1957004e74aaff75bbee5717ff21437b98dc242336832168c04e"
+    "sysex_sha256": "212ac0fb491a98ffa904b000f11bd4d943e422cb40ec56d91f309a40bfd82e51"
   },
   "ALM-G2": {
-    "revision": "r0001",
+    "revision": "r0002",
     "slot": 13,
     "certified": false,
-    "sysex_sha256": "c0591885bc7f4046effc5d6c7d5df5b9652304e8a0b7fe566cad5ba7962db13d"
+    "sysex_sha256": "05a2c14c03ff9a04e2091c4744ade2416571524cf796b3d14cf9244282862c40"
   },
   "DCR-01": {
     "revision": "r0007",
