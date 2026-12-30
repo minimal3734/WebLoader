@@ -11829,23 +11829,23 @@
     },
     {
       "name": "DEV MUT-A1",
-      "id": "dev.887f404ea8f7656272900cf2369",
+      "id": "dev.280f39941f2e9651ad5867b0863",
       "category": "MUT",
       "label": "A1",
-      "version": "0.1",
+      "version": "0.2",
       "mdsVersion": "1.1",
-      "bytes": 3200,
-      "programWords": 898,
+      "bytes": 5728,
+      "programWords": 1708,
       "imports": 1,
       "xWords": 64,
-      "yWords": 32,
+      "yWords": 64,
       "cycles": {
-        "mkii": 8535,
-        "mkiDram": 8535,
-        "mkiSram": 8535
+        "mkii": 9061,
+        "mkiDram": 9061,
+        "mkiSram": 9061
       },
-      "contentId": "65fc8e3a2407e47eafecfafab13bb3746fc14fa750b93ab394635c92cb595566",
-      "sha256": "6e5ab997d6be387857afcaaa6e7ff8be9895083f68d97cb8146c681e92217b06",
+      "contentId": "f1020b1eeb83451b0334ca5d3a6efc191a52228f7fbeb0603e6d7233da5cd74d",
+      "sha256": "75e1bc0d13c5c65e896160d707c3234bb5f8dfff12b8a0a4df5aec2c44be45a8",
       "sprite": [
         0,
         0,
@@ -11946,28 +11946,28 @@
       "fileVersion": "",
       "file": "machines/minimal/MUT-A1.syx",
       "image": "machines/minimal/MUT-A1.png",
-      "fileHash": "f396c604ffc46d2289f9f6998547c3c7998278135513e492597653d8438226d4",
+      "fileHash": "cb557ceb02bf12700caceabc44d612d6fd1177d08914a83a42a78fbf16e4e7ca",
       "originalSlot": 15
     },
     {
       "name": "DEV MUT-A2",
-      "id": "dev.5d7c8549dc83dbe892d68adfd53",
+      "id": "dev.77117add9e08b38599cd65e1f4a",
       "category": "MUT",
       "label": "A2",
-      "version": "0.1",
+      "version": "0.2",
       "mdsVersion": "1.1",
-      "bytes": 928,
-      "programWords": 123,
+      "bytes": 1064,
+      "programWords": 135,
       "imports": 1,
       "xWords": 16,
       "yWords": 9,
       "cycles": {
-        "mkii": 898,
-        "mkiDram": 898,
-        "mkiSram": 898
+        "mkii": 924,
+        "mkiDram": 924,
+        "mkiSram": 924
       },
-      "contentId": "0ef08c7eb2c386c3a15830ddb0068582f0c95a5ceaa1628b33b4033b3eedac93",
-      "sha256": "e7931e7f415bec43090d51d07e6bee88e0dd31ef5c95da2a4341a45419979806",
+      "contentId": "a9b9bc1c8ec680edb6a5c2c57757ba9fca49312e0dd50fb42015d614104bce71",
+      "sha256": "effc2309ea64f6b4bdf3df063fbfb72cebabf209618fa3e45a157b63ec284f6d",
       "sprite": [
         0,
         0,
@@ -12013,7 +12013,7 @@
           "name": "WAV1",
           "default": 0,
           "min": 0,
-          "max": 3
+          "max": 5
         },
         {
           "name": "DEP1",
@@ -12031,7 +12031,7 @@
           "name": "WAV2",
           "default": 2,
           "min": 0,
-          "max": 3
+          "max": 5
         },
         {
           "name": "DEP2",
@@ -12043,11 +12043,11 @@
           "name": "PAR",
           "default": 0,
           "min": 0,
-          "max": 10
+          "max": 18
         },
         {
           "name": "VAL",
-          "default": 3,
+          "default": 0,
           "min": 0,
           "max": 127
         }
@@ -12068,7 +12068,7 @@
       "fileVersion": "",
       "file": "machines/minimal/MUT-A2.syx",
       "image": "machines/minimal/MUT-A2.png",
-      "fileHash": "1ed7135d2095a833b7704726cc0f1f6e34dd730e58710bb9b41dcfdfd2570eac",
+      "fileHash": "33f92dea221b6b3e6f6bae6a951202cb7fb223a755a77de444e5b6159335b4e3",
       "originalSlot": 16
     },
     {

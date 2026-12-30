@@ -280,3 +280,15 @@ test('Catalog rejects blank titles and invalid keywords and protects decoded fie
   }
   assert.deepEqual(readEntry({ ...entry, name: 'changed', sha256: 'changed' }, 'test'), entry);
 });
+
+test('MUT 0.2 ships both trigger-aware halves and starts on PRE 0', () => {
+  const pair = machines.filter(m => m.manufacturer === 'minimal' && /^MUT-A[12]$/.test(m.code));
+  assert.deepEqual(pair.map(m => m.originalSlot), [15, 16]);
+  assert.deepEqual(pair.map(m => m.version), ['0.2', '0.2']);
+  const p = pair[1].parameters;
+  assert.deepEqual(p.slice(6).map(v => [v.name, v.min, v.max, v.default]), [
+    ['PAR', 0, 18, 0], ['VAL', 0, 127, 0],
+  ]);
+  assert.equal(p[1].max, 5);
+  assert.equal(p[4].max, 5);
+});
