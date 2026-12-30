@@ -514,6 +514,16 @@
     "contentId": "184805ff8af710c698d41e56a136ff2b477f12d02f7df2684040a49367d8377e",
     "words": 266
   },
+  "minimal/MUT-A1.syx": {
+    "hash": "6e5ab997d6be387857afcaaa6e7ff8be9895083f68d97cb8146c681e92217b06",
+    "contentId": "65fc8e3a2407e47eafecfafab13bb3746fc14fa750b93ab394635c92cb595566",
+    "words": 898
+  },
+  "minimal/MUT-A2.syx": {
+    "hash": "e7931e7f415bec43090d51d07e6bee88e0dd31ef5c95da2a4341a45419979806",
+    "contentId": "0ef08c7eb2c386c3a15830ddb0068582f0c95a5ceaa1628b33b4033b3eedac93",
+    "words": 123
+  },
   "minimal/NOI-03.syx": {
     "hash": "84360741530fe02988919df9be1157ca21b7fa64c2b551135998f2cff52249e9",
     "contentId": "bf01f70bd2dec6e5aafc45dba3143d78650ff6dcfecc76eda139fe2375a2c8f9",

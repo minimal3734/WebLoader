@@ -11828,6 +11828,250 @@
       "originalSlot": 2
     },
     {
+      "name": "DEV MUT-A1",
+      "id": "dev.887f404ea8f7656272900cf2369",
+      "category": "MUT",
+      "label": "A1",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 3200,
+      "programWords": 898,
+      "imports": 1,
+      "xWords": 64,
+      "yWords": 32,
+      "cycles": {
+        "mkii": 8535,
+        "mkiDram": 8535,
+        "mkiSram": 8535
+      },
+      "contentId": "65fc8e3a2407e47eafecfafab13bb3746fc14fa750b93ab394635c92cb595566",
+      "sha256": "6e5ab997d6be387857afcaaa6e7ff8be9895083f68d97cb8146c681e92217b06",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "FREQ",
+          "default": 88,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "RES",
+          "default": 36,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "ENV",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SENS",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "ATK",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "REL",
+          "default": 45,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DRIV",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SPRD",
+          "default": 64,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Mutator Dual Filter – Filter and Left Output",
+      "type": "Neighbour effect",
+      "keywords": [
+        "Stereo",
+        "Envelope",
+        "Sidechain",
+        "LFO",
+        "Mutator",
+        "MUT-A2"
+      ],
+      "code": "MUT-A1",
+      "key": "minimal/MUT-A1.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/MUT-A1.syx",
+      "image": "machines/minimal/MUT-A1.png",
+      "fileHash": "f396c604ffc46d2289f9f6998547c3c7998278135513e492597653d8438226d4",
+      "originalSlot": 15
+    },
+    {
+      "name": "DEV MUT-A2",
+      "id": "dev.5d7c8549dc83dbe892d68adfd53",
+      "category": "MUT",
+      "label": "A2",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 928,
+      "programWords": 123,
+      "imports": 1,
+      "xWords": 16,
+      "yWords": 9,
+      "cycles": {
+        "mkii": 898,
+        "mkiDram": 898,
+        "mkiSram": 898
+      },
+      "contentId": "0ef08c7eb2c386c3a15830ddb0068582f0c95a5ceaa1628b33b4033b3eedac93",
+      "sha256": "e7931e7f415bec43090d51d07e6bee88e0dd31ef5c95da2a4341a45419979806",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "SPD1",
+          "default": 56,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "WAV1",
+          "default": 0,
+          "min": 0,
+          "max": 3
+        },
+        {
+          "name": "DEP1",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "SPD2",
+          "default": 68,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "WAV2",
+          "default": 2,
+          "min": 0,
+          "max": 3
+        },
+        {
+          "name": "DEP2",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PAR",
+          "default": 0,
+          "min": 0,
+          "max": 10
+        },
+        {
+          "name": "VAL",
+          "default": 3,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Mutator Dual Filter – Modulation and Right Output",
+      "type": "Parameter bank",
+      "keywords": [
+        "Stereo",
+        "Envelope",
+        "Sidechain",
+        "LFO",
+        "Mutator",
+        "MUT-A1"
+      ],
+      "code": "MUT-A2",
+      "key": "minimal/MUT-A2.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/MUT-A2.syx",
+      "image": "machines/minimal/MUT-A2.png",
+      "fileHash": "1ed7135d2095a833b7704726cc0f1f6e34dd730e58710bb9b41dcfdfd2570eac",
+      "originalSlot": 16
+    },
+    {
       "name": "DEV NOI-03 HOUST",
       "id": "dev.5ed2e76c2d737120a90c10f30e2",
       "category": "NOI",

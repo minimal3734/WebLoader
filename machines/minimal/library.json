@@ -309,6 +309,30 @@
       "Absenkung"
     ]
   },
+  "MUT-A1": {
+    "title": "Mutator Dual Filter – Filter and Left Output",
+    "type": "Neighbour effect",
+    "keywords": [
+      "Stereo",
+      "Envelope",
+      "Sidechain",
+      "LFO",
+      "Mutator",
+      "MUT-A2"
+    ]
+  },
+  "MUT-A2": {
+    "title": "Mutator Dual Filter – Modulation and Right Output",
+    "type": "Parameter bank",
+    "keywords": [
+      "Stereo",
+      "Envelope",
+      "Sidechain",
+      "LFO",
+      "Mutator",
+      "MUT-A1"
+    ]
+  },
   "NOI-03": {
     "title": "Schlappi Interstellar Radio",
     "type": "Synth",

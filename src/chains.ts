@@ -9,6 +9,7 @@ const fixedChains = [
   ['minimal', 'EXP-T1', 'EXP-T2'],
   ['minimal', 'EXP-U1', 'EXP-U2'],
   ['minimal', 'MIX-S1', 'MIX-S2'],
+  ['minimal', 'MUT-A1', 'MUT-A2'],
   ['minimal', 'NOI-H1', 'NOI-H2'],
   ['minimal', 'NOI-T1', 'NOI-T2'],
   ['minimal', 'RVB-D1', 'RVB-D2'],

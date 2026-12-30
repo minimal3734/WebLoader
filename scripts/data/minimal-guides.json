@@ -215,6 +215,36 @@
       "HOLD": "Time at full depth before recovery. 0 skips the hold, 32 gives 46 ms and 127 gives 731 ms."
     }
   },
+  "MUT-A1": {
+    "summary": "A pair of resonant four-pole low-pass filters follows drum hits. Open both sides together or spread their cutoff frequencies across the stereo field.",
+    "setup": "Queue A1 for both machines. Place a source, A1 and A2 on consecutive tracks. Pan A1 left and A2 right. Keep the source active at LEVEL 0 for wet sound only. Start quietly.",
+    "controls": {
+      "FREQ": "Base cutoff for both sides. Try 70 with a drum loop.",
+      "RES": "Filter feedback. Try 48, then raise it gradually.",
+      "ENV": "Envelope sweep. At 64 the envelope leaves cutoff unchanged. Try 100 to brighten attacks.",
+      "SENS": "Detector gain. Raise it for quieter signals or to open the gate more often.",
+      "ATK": "Rise time of the envelope. Zero follows peaks immediately.",
+      "REL": "Fall time. Increase to sustain the sweep between hits.",
+      "DRIV": "Input gain before the filters. High settings clip the signal.",
+      "SPRD": "64 centers both filters. Turn up for a darker left and brighter right, down to reverse."
+    },
+    "cycleNote": "Quick build. No hardware test. All fields use the linked MKI DRAM mean, rounded up. Peaks may be higher."
+  },
+  "MUT-A2": {
+    "summary": "The right output and modulation bank for MUT-A1. Combine two oscillators for a shared filter sweep or invert the right side for stereo movement.",
+    "setup": "Place A2 directly after A1 and pan right. For opposing sweeps set PAR to LINK and VAL to 1, then INVT to 2. Raise DEP1 to 60.",
+    "controls": {
+      "SPD1": "Free LFO 1 speed, about one cycle in 90 seconds to 100 Hz.",
+      "WAV1": "Triangle, square, rising ramp or falling ramp.",
+      "DEP1": "LFO 1 amount. Zero disables it.",
+      "SPD2": "Free LFO 2 speed. Try a slower rate than SPD1.",
+      "WAV2": "Same four shapes as WAV1. Try opposite ramps with LINK.",
+      "DEP2": "LFO 2 amount. LINK adds both oscillators before inversion.",
+      "PAR": "IN1–4 select tracks before A1. EXT and GATE use 1 left, 2 right, 3 both. DST1/2 use 1 filter, 2 level, 3 both. MIX 127 is wet.",
+      "VAL": "Change to write. For inputs add 1 left, 2 right, 4 left key, 8 right key. LINK and INVT activate above zero. Values reset when A1 initializes."
+    },
+    "cycleNote": "Quick build. No hardware test. All fields use the linked MKI DRAM mean, rounded up. Peaks may be higher."
+  },
   "NOI-03": {
     "summary": "Two square oscillators produce radio noise or process an external signal. This test revision adds a noise gate to patches that use the S input.",
     "setup": "Trigger with PTCH at --F and MODE at 1 for feedback noise. Use --S for the nearest track to the left. Lower the level before switching to ER.",

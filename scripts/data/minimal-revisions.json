@@ -95,6 +95,18 @@
     "certified": false,
     "sysex_sha256": "9ea39b970fdc8d45ed736426c0996bfe80a6762fd4eaf288ea37427a04ce7194"
   },
+  "MUT-A1": {
+    "revision": "r0003",
+    "slot": 15,
+    "certified": false,
+    "sysex_sha256": "f396c604ffc46d2289f9f6998547c3c7998278135513e492597653d8438226d4"
+  },
+  "MUT-A2": {
+    "revision": "r0002",
+    "slot": 16,
+    "certified": false,
+    "sysex_sha256": "1ed7135d2095a833b7704726cc0f1f6e34dd730e58710bb9b41dcfdfd2570eac"
+  },
   "NOI-03": {
     "revision": "r0007",
     "slot": 1,

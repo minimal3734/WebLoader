@@ -1,6 +1,6 @@
 # minimal · MDLab
 
-This set contains 47 MDS 1.1 User Machines for MDX X.20-C. Choose
+This set contains 49 MDS 1.1 User Machines for MDX X.20-C. Choose
 **minimal** under **Author** or search by title, original module, keyword
 or MD code. Open a card for setup and a row for each knob. The small
 numbers below the knob name give its raw range. **Start** shows the raw
@@ -24,6 +24,7 @@ independent. Select a different free slot for each machine you intend to use.
 | Exploratory Transformations | EXP-T1 sequencer and voice → EXP-T2 controls |
 | Exploratory Harmony | EXP-U1 chord sequencer and voice → EXP-U2 harmony and voice controls |
 | Four-Channel Stereo Ducking Mixer | Four sources → MIX-S1 left → MIX-S2 right |
+| Mutator Dual Filter | Audio source → MUT-A1 left → MUT-A2 right |
 | Hikari Monos CV | NOI-H1 voice → NOI-H2 filter controls |
 | Noise Texture Synth | NOI-T1 voice → NOI-T2 controls |
 | el-visio Dattorro Stereo Plate | Source → RVB-D1 left → RVB-D2 right |
@@ -197,7 +198,7 @@ track memory and leave both UW recording slots free.
 
 These are development builds. The current NOI-03 is the r0007
 noise gate test. NOI-04 r0005 passed MDLab DSP certification. The other
-46 entries are Quick builds. DSP checks do not establish firmware or
+48 entries are Quick builds. DSP checks do not establish firmware or
 hardware compatibility. For 45 machines, MDLab reports the measured
 MKI mean in all three cycle fields. Peak load can be higher, especially
 with additional voices and effects. NOI-03 and NOI-04 retain their separate

@@ -45,7 +45,7 @@ test('The minimal catalog contains the active MDLab snapshot with its original d
   const local = filterMachines(machines, { manufacturer: 'minimal' });
   const snapshots = JSON.parse(await readFile(new URL('scripts/data/minimal-revisions.json', root), 'utf8'));
   const guides = JSON.parse(await readFile(new URL('scripts/data/minimal-guides.json', root), 'utf8'));
-  assert.equal(local.length, 47);
+  assert.equal(local.length, 49);
   assert.ok(!local.some(m => /^RVB-X[1-6]$/.test(m.code)));
   assert.deepEqual(codes('Modular Reverb'), []);
   assert.deepEqual(local.map(m => m.code), Object.keys(snapshots).sort());
