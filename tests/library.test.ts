@@ -281,15 +281,19 @@ test('Catalog rejects blank titles and invalid keywords and protects decoded fie
   assert.deepEqual(readEntry({ ...entry, name: 'changed', sha256: 'changed' }, 'test'), entry);
 });
 
-test('MUT 0.4 keeps the aligned A2 controls and adds FILT after SYNC', () => {
+test('MUT 0.5 aligns both parameter banks on D and H', () => {
   const pair = machines.filter(m => m.manufacturer === 'minimal' && /^MUT-A[12]$/.test(m.code));
   assert.deepEqual(pair.map(m => m.originalSlot), [15, 16]);
-  assert.deepEqual(pair.map(m => m.version), ['0.4', '0.4']);
-  const p = pair[1].parameters;
-  assert.deepEqual(p.map(v => v.name), ['SPD1', 'WAV1', 'DEP1', 'PAR', 'SPD2', 'WAV2', 'DEP2', 'VAL']);
-  assert.deepEqual([p[3], p[7]].map(v => [v.name, v.min, v.max, v.default]), [
-    ['PAR', 0, 19, 0], ['VAL', 0, 127, 0],
+  assert.deepEqual(pair.map(m => m.version), ['0.5', '0.5']);
+  assert.deepEqual(pair.map(m => m.parameters.map(v => v.name)), [
+    ['FREQ', 'RES', 'ENV', 'PAR', 'SENS', 'ATK', 'REL', 'VAL'],
+    ['SPD1', 'WAV1', 'DEP1', 'PAR', 'SPD2', 'WAV2', 'DEP2', 'VAL'],
   ]);
-  assert.equal(p[1].max, 5);
-  assert.equal(p[5].max, 5);
+  for (const { parameters: p } of pair) {
+    assert.deepEqual([p[3], p[7]].map(v => [v.name, v.min, v.max, v.default]), [
+      ['PAR', 0, 17, 0], ['VAL', 0, 127, 0],
+    ]);
+  }
+  assert.equal(pair[1].parameters[1].max, 5);
+  assert.equal(pair[1].parameters[5].max, 5);
 });

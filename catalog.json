@@ -11829,23 +11829,23 @@
     },
     {
       "name": "DEV MUT-A1",
-      "id": "dev.f68e86ec98149d7017b05ad54a4",
+      "id": "dev.a05a7cbf71b6d106de0995f78b4",
       "category": "MUT",
       "label": "A1",
-      "version": "0.4",
+      "version": "0.5",
       "mdsVersion": "1.1",
-      "bytes": 6964,
-      "programWords": 2104,
+      "bytes": 9592,
+      "programWords": 2898,
       "imports": 1,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 9120,
-        "mkiDram": 9120,
-        "mkiSram": 9120
+        "mkii": 9771,
+        "mkiDram": 9771,
+        "mkiSram": 9771
       },
-      "contentId": "734c585737bda0d9f812dc56842b517b4bdb4fdc248bb5ccdcfcbfb55d98a669",
-      "sha256": "8c6c350e863e7eaf0721eea0af98f994fde9ac3897ae906a1c65e144bd61313e",
+      "contentId": "2576d0f6b95bf55fd43367f226b88e57d957223281abe6086278dd584af240a9",
+      "sha256": "3c4461e457cab912887c29564e7a80bce2d3a64bf793d7fc45612bd096e4c582",
       "sprite": [
         0,
         0,
@@ -11900,6 +11900,12 @@
           "max": 127
         },
         {
+          "name": "PAR",
+          "default": 0,
+          "min": 0,
+          "max": 17
+        },
+        {
           "name": "SENS",
           "default": 64,
           "min": 0,
@@ -11918,14 +11924,8 @@
           "max": 127
         },
         {
-          "name": "DRIV",
+          "name": "VAL",
           "default": 0,
-          "min": 0,
-          "max": 127
-        },
-        {
-          "name": "SPRD",
-          "default": 64,
           "min": 0,
           "max": 127
         }
@@ -11946,17 +11946,17 @@
       "fileVersion": "",
       "file": "machines/minimal/MUT-A1.syx",
       "image": "machines/minimal/MUT-A1.png",
-      "fileHash": "fc782765236e045f8b8d5b720d8497d0549392f592de51d8ff6d1f942ef31662",
+      "fileHash": "d33dbb5ebe86910c5edb57cee06fba863fb4281ec8ae4fd8f39c73b602a15979",
       "originalSlot": 15
     },
     {
       "name": "DEV MUT-A2",
-      "id": "dev.7742a88fc4aa706d04cc4d2546d",
+      "id": "dev.2fbd48197501b4b5ebf0355bd80",
       "category": "MUT",
       "label": "A2",
-      "version": "0.4",
+      "version": "0.5",
       "mdsVersion": "1.1",
-      "bytes": 1096,
+      "bytes": 1080,
       "programWords": 143,
       "imports": 1,
       "xWords": 16,
@@ -11966,8 +11966,8 @@
         "mkiDram": 956,
         "mkiSram": 956
       },
-      "contentId": "846930e2b14db49c05fe279cfbf397743b93fb8f706866bbfc9d50932794a37f",
-      "sha256": "46601409d8e5b102771dcd8e5caac4af0cccd4fd83ac29ada2c96cba86d906d0",
+      "contentId": "f22811cfca788f1d3e53fe8340dff14ee10fdcc613e5013308bf07496bb19c9f",
+      "sha256": "cd0278c5697ed42449b112360c371eab2c12e64c5f8fd810f66f743b7a678da9",
       "sprite": [
         0,
         0,
@@ -12025,7 +12025,7 @@
           "name": "PAR",
           "default": 0,
           "min": 0,
-          "max": 19
+          "max": 17
         },
         {
           "name": "SPD2",
@@ -12068,7 +12068,7 @@
       "fileVersion": "",
       "file": "machines/minimal/MUT-A2.syx",
       "image": "machines/minimal/MUT-A2.png",
-      "fileHash": "a2a0914d282c3b3aba956955c842e080f6d052b0319ec88cbf51612fd799900e",
+      "fileHash": "1db35d26cc0d65d8a23d3a2579559e8c927e2f295cbc5a0b0b792d78f46d01ec",
       "originalSlot": 16
     },
     {

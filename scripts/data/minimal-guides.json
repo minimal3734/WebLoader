@@ -216,32 +216,32 @@
     }
   },
   "MUT-A1": {
-    "summary": "On A2 set PAR to FILT and compare 0 Classic, 1 Warm (four poles), 2 Bite (two poles), 3 Bark (band-pass) and 4 Fold (wavefolding into four poles).",
-    "setup": "Load both 0.4 machines. Place a source, A1 and A2 on consecutive tracks. Pan A1 left and A2 right. Set source LEVEL to 0 for wet sound only. Start quietly at FREQ 92, RES 68 and DRIV 35.",
+    "summary": "Filter, envelope and two VCAs. A1 PAR starts with FILT. Choose 0 Classic, 1 Warm, 2 Bite, 3 Bark or 4 Fold. For an inverse filter sweep try A2 PRE 20. PRE 21 sweeps left and right in opposite directions.",
+    "setup": "Load both 0.5 machines. Place a source, A1 and A2 on consecutive tracks. Pan A1 left and A2 right. For ducking place a kick two tracks before A1 and choose PRE 12 on A2.",
     "controls": {
-      "FREQ": "Base cutoff for both sides. Try 70 with a drum loop.",
-      "RES": "Feedback. Warm, Bite, Bark and Fold can sustain a tone after a hit near maximum resonance. Turn down to stop it.",
-      "ENV": "Envelope sweep. At 64 the envelope leaves cutoff unchanged. Try 100 to brighten attacks.",
-      "SENS": "Detector gain. Raise it for quieter signals or to open the gate more often.",
-      "ATK": "Rise time of the envelope. Zero follows peaks immediately.",
-      "REL": "Fall time. Increase to sustain the sweep between hits.",
-      "DRIV": "Push the input into saturation. In Fold, raise this slowly to generate extra harmonics.",
-      "SPRD": "64 centers both filters. Turn up for a darker left and brighter right, down to reverse."
+      "FREQ": "Base cutoff. Try 100 with ENV at 20 to close the filter on peaks.",
+      "RES": "Filter feedback. Models 1–4 can sustain a tone near maximum. Start quietly.",
+      "ENV": "Below 64 closes on peaks, 64 is neutral, above 64 opens. Try ENV 36 with RENV 120 for opposite sweeps.",
+      "PAR": "Select FILT, DRIV, SPRD, MIX, GAIN, VCA1/2, AMT1/2, VATK, VREL, HOLD, CURV or a right offset. Offsets and CURV are centered at 64.",
+      "SENS": "Detector gain for both filter and VCA. Raise to open the gate more often.",
+      "ATK": "Filter attack. VATK separately controls VCA response.",
+      "REL": "Filter release. VREL controls VCA recovery independently.",
+      "VAL": "Change to write. VCA modes 0 off, 1 envelope, 2 duck, 3 gate, 4 inverse gate, 5 trigger. AMT sets depth. GAIN 64 is unity."
     },
-    "cycleNote": "Quick build. The header reports Classic at default settings. Other filters take more cycles. Leave extra DSP headroom."
+    "cycleNote": "Quick build. The header reports Classic at default settings. Other filters and VCA processing need extra DSP headroom."
   },
   "MUT-A2": {
-    "summary": "PRE values 0–5: Manual, Wah, Counter Sweep, Auto Pan, Stairs, Clock Chop. Values 6–11: Fall, Side Wah, Gate, Split, Random, Dual Mono.",
-    "setup": "Load both 0.4 machines. Select PRE on D and turn H. For 5 play regular A1 trigs, for 6 trigger A1, for 9 trigger both tracks. For 7, 8 and 11 add a second source two tracks before A1.",
+    "summary": "PRE 0 Manual, 1 Wah, 2 Counter, 3 Pan, 4 Stairs, 5 Chop, 6 Fall, 7 Side Wah, 8 Gate, 9 Split, 10 Random, 11 Dual. 12 Duck, 13 Pump, 14 Gate, 15 Inverse Gate, 16 Tremolo, 17 Stereo Duck, 18 Trance Gate, 19 Resonant Pump, 20 Inverse Wah, 21 Stereo Wah.",
+    "setup": "Load both 0.5 machines. Select PRE on D, then turn H. Use T−2 as key for 7, 8, 12–15 and 19. For 17 use T−2 and T−3. For 18 trigger A1 and A2 separately.",
     "controls": {
       "SPD1": "Free speed or clock ratio. MOD1 selects 0 free, 1 A1 trig sync, 2 one-shot, 3 hold.",
       "WAV1": "Triangle, square, up, down, sine or sample and hold.",
       "DEP1": "LFO 1 depth. RST1 selects 0 off, 1 A1, 2 A2, 3 either trig.",
-      "PAR": "Turn fully right for FILT. IN1–4 add 1 left, 2 right, 4 left key, 8 right key. DST1/2 use 1 filter, 2 level, 3 both.",
+      "PAR": "PRE, routing and LFO settings. IN1–4 add 1 left, 2 right, 4 left key, 8 right key. EXT selects key sides. GATE affects only the filter detector. DST1/2 use 1 filter, 2 level, 3 both.",
       "SPD2": "Same modes via MOD2. In sync, each 16 speed steps doubles the rate from 1/16 to 8 cycles per A1 interval.",
       "WAV2": "Same shapes. PHS1 and PHS2 offset periodic waves by a quarter cycle per 32 steps.",
       "DEP2": "LFO 2 depth. SYNC 1 resets LFO 2 from 1. Use 2 for the reverse. LINK sums both and INVT flips the right side.",
-      "VAL": "Change to write. FILT selects 0 Classic, 1 Warm, 2 Bite, 3 Bark or 4–127 Fold. It survives PRE changes. PRE 0 restores manual control. The display keeps showing kit values."
+      "VAL": "Change to write. A1 now holds FILT and MIX. PRE 0 restores manual control. FILT survives preset changes. Displays keep showing kit values."
     },
     "cycleNote": "Quick build. No hardware test. All fields use the linked MKI DRAM mean, rounded up. Peaks may be higher."
   },
