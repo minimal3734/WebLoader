@@ -102,10 +102,10 @@
     "sysex_sha256": "cb557ceb02bf12700caceabc44d612d6fd1177d08914a83a42a78fbf16e4e7ca"
   },
   "MUT-A2": {
-    "revision": "r0004",
+    "revision": "r0006",
     "slot": 16,
     "certified": false,
-    "sysex_sha256": "33f92dea221b6b3e6f6bae6a951202cb7fb223a755a77de444e5b6159335b4e3"
+    "sysex_sha256": "109337cc74494cb1fee834728bdeafea3cfc4ba0d73691cf3b2fe0c6a6b36cac"
   },
   "NOI-03": {
     "revision": "r0007",

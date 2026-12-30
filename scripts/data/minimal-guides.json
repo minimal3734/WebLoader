@@ -217,7 +217,7 @@
   },
   "MUT-A1": {
     "summary": "A pair of resonant four-pole low-pass filters follows drum hits. Open both sides together or spread their cutoff frequencies across the stereo field.",
-    "setup": "Update both halves to 0.2. Place a source, A1 and A2 on consecutive tracks. Pan A1 left and A2 right. Set source LEVEL to 0 for wet sound only. On A2 try PAR PRE with VAL 2.",
+    "setup": "Use A1 0.2 with A2 0.3. Place a source, A1 and A2 on consecutive tracks. Pan A1 left and A2 right. Set source LEVEL to 0 for wet sound only. On A2 try PAR PRE with VAL 2.",
     "controls": {
       "FREQ": "Base cutoff for both sides. Try 70 with a drum loop.",
       "RES": "Filter feedback. Try 48, then raise it gradually.",
@@ -232,15 +232,15 @@
   },
   "MUT-A2": {
     "summary": "PRE values 0–5: Manual, Wah, Counter Sweep, Auto Pan, Stairs, Clock Chop. Values 6–11: Fall, Side Wah, Gate, Split, Random, Dual Mono.",
-    "setup": "Load both 0.2 machines. Select PRE with PAR, then turn VAL. For 5 play regular A1 trigs, for 6 trigger A1, for 9 trigger both tracks independently. For 7, 8 and 11 add a second source two tracks before A1.",
+    "setup": "Use with A1 0.2. Check old locks on D–G. Select PRE on D and turn H. For 5 play regular A1 trigs, for 6 trigger A1, for 9 trigger both tracks. For 7, 8 and 11 add a second source two tracks before A1.",
     "controls": {
       "SPD1": "Free speed or clock ratio. MOD1 selects 0 free, 1 A1 trig sync, 2 one-shot, 3 hold.",
       "WAV1": "Triangle, square, up, down, sine or sample and hold.",
       "DEP1": "LFO 1 depth. RST1 selects 0 off, 1 A1, 2 A2, 3 either trig.",
+      "PAR": "PRE first, then routing and LFO settings. IN1–4 add 1 left, 2 right, 4 left key, 8 right key. DST1/2 use 1 filter, 2 level, 3 both.",
       "SPD2": "Same modes via MOD2. In sync, each 16 speed steps doubles the rate from 1/16 to 8 cycles per A1 interval.",
       "WAV2": "Same shapes. PHS1 and PHS2 offset periodic waves by a quarter cycle per 32 steps.",
       "DEP2": "LFO 2 depth. SYNC 1 resets LFO 2 from 1. Use 2 for the reverse. LINK sums both and INVT flips the right side.",
-      "PAR": "PRE first, then routing and LFO settings. IN1–4 add 1 left, 2 right, 4 left key, 8 right key. DST1/2 use 1 filter, 2 level, 3 both.",
       "VAL": "Turn to write. Presets replace internal values. Kit displays stay unchanged. Moving a knob or locking it takes over that parameter. PRE 0 restores manual control."
     },
     "cycleNote": "Quick build. No hardware test. All fields use the linked MKI DRAM mean, rounded up. Peaks may be higher."
