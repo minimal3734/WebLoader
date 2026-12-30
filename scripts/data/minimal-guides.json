@@ -216,32 +216,32 @@
     }
   },
   "MUT-A1": {
-    "summary": "A pair of resonant four-pole low-pass filters follows drum hits. Open both sides together or spread their cutoff frequencies across the stereo field.",
-    "setup": "Use A1 0.2 with A2 0.3. Place a source, A1 and A2 on consecutive tracks. Pan A1 left and A2 right. Set source LEVEL to 0 for wet sound only. On A2 try PAR PRE with VAL 2.",
+    "summary": "On A2 set PAR to FILT and compare 0 Classic, 1 Warm (four poles), 2 Bite (two poles), 3 Bark (band-pass) and 4 Fold (wavefolding into four poles).",
+    "setup": "Load both 0.4 machines. Place a source, A1 and A2 on consecutive tracks. Pan A1 left and A2 right. Set source LEVEL to 0 for wet sound only. Start quietly at FREQ 92, RES 68 and DRIV 35.",
     "controls": {
       "FREQ": "Base cutoff for both sides. Try 70 with a drum loop.",
-      "RES": "Filter feedback. Try 48, then raise it gradually.",
+      "RES": "Feedback. Warm, Bite, Bark and Fold can sustain a tone after a hit near maximum resonance. Turn down to stop it.",
       "ENV": "Envelope sweep. At 64 the envelope leaves cutoff unchanged. Try 100 to brighten attacks.",
       "SENS": "Detector gain. Raise it for quieter signals or to open the gate more often.",
       "ATK": "Rise time of the envelope. Zero follows peaks immediately.",
       "REL": "Fall time. Increase to sustain the sweep between hits.",
-      "DRIV": "Input gain before the filters. High settings clip the signal.",
+      "DRIV": "Push the input into saturation. In Fold, raise this slowly to generate extra harmonics.",
       "SPRD": "64 centers both filters. Turn up for a darker left and brighter right, down to reverse."
     },
-    "cycleNote": "Quick build. No hardware test. All fields use the linked MKI DRAM mean, rounded up. Peaks may be higher."
+    "cycleNote": "Quick build. The header reports Classic at default settings. Other filters take more cycles. Leave extra DSP headroom."
   },
   "MUT-A2": {
     "summary": "PRE values 0–5: Manual, Wah, Counter Sweep, Auto Pan, Stairs, Clock Chop. Values 6–11: Fall, Side Wah, Gate, Split, Random, Dual Mono.",
-    "setup": "Use with A1 0.2. Check old locks on D–G. Select PRE on D and turn H. For 5 play regular A1 trigs, for 6 trigger A1, for 9 trigger both tracks. For 7, 8 and 11 add a second source two tracks before A1.",
+    "setup": "Load both 0.4 machines. Select PRE on D and turn H. For 5 play regular A1 trigs, for 6 trigger A1, for 9 trigger both tracks. For 7, 8 and 11 add a second source two tracks before A1.",
     "controls": {
       "SPD1": "Free speed or clock ratio. MOD1 selects 0 free, 1 A1 trig sync, 2 one-shot, 3 hold.",
       "WAV1": "Triangle, square, up, down, sine or sample and hold.",
       "DEP1": "LFO 1 depth. RST1 selects 0 off, 1 A1, 2 A2, 3 either trig.",
-      "PAR": "PRE first, then routing and LFO settings. IN1–4 add 1 left, 2 right, 4 left key, 8 right key. DST1/2 use 1 filter, 2 level, 3 both.",
+      "PAR": "Turn fully right for FILT. IN1–4 add 1 left, 2 right, 4 left key, 8 right key. DST1/2 use 1 filter, 2 level, 3 both.",
       "SPD2": "Same modes via MOD2. In sync, each 16 speed steps doubles the rate from 1/16 to 8 cycles per A1 interval.",
       "WAV2": "Same shapes. PHS1 and PHS2 offset periodic waves by a quarter cycle per 32 steps.",
       "DEP2": "LFO 2 depth. SYNC 1 resets LFO 2 from 1. Use 2 for the reverse. LINK sums both and INVT flips the right side.",
-      "VAL": "Turn to write. Presets replace internal values. Kit displays stay unchanged. Moving a knob or locking it takes over that parameter. PRE 0 restores manual control."
+      "VAL": "Change to write. FILT selects 0 Classic, 1 Warm, 2 Bite, 3 Bark or 4–127 Fold. It survives PRE changes. PRE 0 restores manual control. The display keeps showing kit values."
     },
     "cycleNote": "Quick build. No hardware test. All fields use the linked MKI DRAM mean, rounded up. Peaks may be higher."
   },
