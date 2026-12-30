@@ -99,7 +99,7 @@ Loading the machine itself leaves the samples unchanged.
 ### ALM-G Paraphonic FM
 
 Select **ALM-G1** and **Queue 2 machines**. The original targets are U12
-and U13. Check both destinations before loading. Put [G1 v0.6, r0016](ALM-G1.png)
+and U13. Check both destinations before loading. Put [G1 v0.7, r0017](ALM-G1.png)
 on the left and [G2 v0.2, r0002](ALM-G2.png) immediately to its right.
 Use cooperative memory and set G2 to TONAL. Trigger G2 on step 1 and G1
 on every step. Set the G2 track LEVEL to 0 when listening to G1 directly.
@@ -107,12 +107,19 @@ The G2 v0.2 dump is unchanged.
 
 **First pattern.** The default donk uses RATI 72 (2:1), INDX 2, TIME 64,
 FDBK 0 and CHRD MONO. A short FM envelope brightens the attack before
-the bass fades. The first 24 figures vary this shape. With G1 at its defaults move − once for five Funk Bass hits.
+the bass fades. With G1 at its defaults move − once for five Funk Bass hits.
 
 **TRIG RAND** resets all 16 steps to G2-relative offsets of zero and
 the default envelopes, LFOs and ratio tuning. This clears pitch, chord and
 voicing edits too. Then − applies a base figure and + a variation, each with
 its own accents, timing and FM contours. G2 and SAVE copies stay intact.
+
+**Feedback.** All 32 figures now vary FDBK ENVD and DEC. At FEEL + 64,
+each hit adds 1–12 steps of feedback, then returns to the live G2 value.
+If G2 FDBK is 52–63 when you load the figure, G1 stores a dip instead.
+Feedback decays two DEC steps faster than INDX. Slightly wider INDX
+depths make bright stabs stand out from softer notes. Try AMT 29, SIZE 5
+and − with G2 FDBK at 0.
 
 **Dubstep bass.** Set LEN 16 and choose TRIG RAND on G1. Use − for
 the patterns below and + for variations. At these densities step 9 stays
@@ -155,7 +162,7 @@ For other functions PAR 0 selects the base value. SHFT, REV and PERM
 at PAR 0 move hits, rests and the corresponding modulation together.
 
 **FEEL.** Turn − for timing and + for accents. The latter scales differences
-in level, volume decay, FM depth and FM decay. At 0 these use neutral values,
+in level, volume decay, FM depth, FM decay and feedback depth. At 0 these use neutral values,
 64 reproduces the stored accents and 127 exaggerates them.
 
 **Selection.** FROM + stores SIZE as the first step. For steps 9–16 set
@@ -172,8 +179,8 @@ and five LFOs. For a fixed modulator select TUNE and VOIC, then move +.
 Move − for Ratio. TUNE and CHRD set the signed fine offset in cents.
 
 Both machines are Quick builds, untested on hardware. Try an empty kit
-first. The pair averaged about 8,608 cycles per block in a short five-voice
-MKI DRAM simulation. Group edits reached 39,542 cycles in testing.
+first. The pair averaged about 8,602 cycles per block in a short five-voice
+MKI DRAM simulation. Group edits reached 39,530 cycles in testing.
 Actual peaks can be higher.
 
 ### Four-Channel Stereo Ducking Mixer
