@@ -217,7 +217,7 @@
   },
   "MUT-A1": {
     "summary": "Filter, envelope and two VCAs. A1 PAR starts with FILT. Choose 0 Classic, 1 Warm, 2 Bite, 3 Bark or 4 Fold. For an inverse filter sweep try A2 PRE 20. PRE 21 sweeps left and right in opposite directions.",
-    "setup": "Load both 0.5 machines. Place a source, A1 and A2 on consecutive tracks. Pan A1 left and A2 right. For ducking place a kick two tracks before A1 and choose PRE 12 on A2.",
+    "setup": "Load both 0.6 machines. Place a source, A1 and A2 on consecutive tracks. Pan A1 left and A2 right. For ducking place a kick two tracks before A1 and choose PRE 12 on A2.",
     "controls": {
       "FREQ": "Base cutoff. Try 100 with ENV at 20 to close the filter on peaks.",
       "RES": "Filter feedback. Models 1–4 can sustain a tone near maximum. Start quietly.",
@@ -226,13 +226,13 @@
       "SENS": "Detector gain for both filter and VCA. Raise to open the gate more often.",
       "ATK": "Filter attack. VATK separately controls VCA response.",
       "REL": "Filter release. VREL controls VCA recovery independently.",
-      "VAL": "Change to write. VCA modes 0 off, 1 envelope, 2 duck, 3 gate, 4 inverse gate, 5 trigger. AMT sets depth. GAIN 64 is unity."
+      "VAL": "Stop PAR, then turn VAL. Changes during selection are ignored until both settle for 6 ms. VCA modes 0 off, 1 envelope, 2 duck, 3 gate, 4 inverse gate, 5 trigger. AMT sets depth. GAIN 64 is unity."
     },
     "cycleNote": "Quick build. The header reports Classic at default settings. Other filters and VCA processing need extra DSP headroom."
   },
   "MUT-A2": {
     "summary": "PRE 0 Manual, 1 Wah, 2 Counter, 3 Pan, 4 Stairs, 5 Chop, 6 Fall, 7 Side Wah, 8 Gate, 9 Split, 10 Random, 11 Dual. 12 Duck, 13 Pump, 14 Gate, 15 Inverse Gate, 16 Tremolo, 17 Stereo Duck, 18 Trance Gate, 19 Resonant Pump, 20 Inverse Wah, 21 Stereo Wah.",
-    "setup": "Load both 0.5 machines. Select PRE on D, then turn H. Use T−2 as key for 7, 8, 12–15 and 19. For 17 use T−2 and T−3. For 18 trigger A1 and A2 separately.",
+    "setup": "Load both 0.6 machines. Select PRE on D, then turn H. Use T−2 as key for 7, 8, 12–15 and 19. For 17 use T−2 and T−3. For 18 trigger A1 and A2 separately.",
     "controls": {
       "SPD1": "Free speed or clock ratio. MOD1 selects 0 free, 1 A1 trig sync, 2 one-shot, 3 hold.",
       "WAV1": "Triangle, square, up, down, sine or sample and hold.",
@@ -241,7 +241,7 @@
       "SPD2": "Same modes via MOD2. In sync, each 16 speed steps doubles the rate from 1/16 to 8 cycles per A1 interval.",
       "WAV2": "Same shapes. PHS1 and PHS2 offset periodic waves by a quarter cycle per 32 steps.",
       "DEP2": "LFO 2 depth. SYNC 1 resets LFO 2 from 1. Use 2 for the reverse. LINK sums both and INVT flips the right side.",
-      "VAL": "Change to write. A1 now holds FILT and MIX. PRE 0 restores manual control. FILT survives preset changes. Displays keep showing kit values."
+      "VAL": "Stop PAR, then turn VAL. Changes during selection are ignored until both settle for 6 ms. PRE 0 restores manual control. FILT survives preset changes. Displays keep showing kit values."
     },
     "cycleNote": "Quick build. No hardware test. All fields use the linked MKI DRAM mean, rounded up. Peaks may be higher."
   },
