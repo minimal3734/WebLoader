@@ -9873,13 +9873,13 @@
     },
     {
       "name": "DEV ALM-G1",
-      "id": "dev.8edfd20b13803d51dbd9c8361b9",
+      "id": "dev.ad286bb9dcd5689df38996a58ae",
       "category": "ALM",
       "label": "G1",
-      "version": "0.9",
+      "version": "0.10",
       "mdsVersion": "1.1",
-      "bytes": 32400,
-      "programWords": 10153,
+      "bytes": 32320,
+      "programWords": 10127,
       "imports": 7,
       "xWords": 64,
       "yWords": 64,
@@ -9888,8 +9888,8 @@
         "mkiDram": 3559,
         "mkiSram": 3559
       },
-      "contentId": "b62d54ae8ccaed8ef6fc0eab2174c8060b83dd3bdc7be8cc14062bc3637f487e",
-      "sha256": "65c06824d883ff85fd989e235fe9b5187055a2c8f5845de1418c4a8f5b13f504",
+      "contentId": "5bf43f4d0d728854dab76505ca5368713fe168f25d837faa9f203ba8fc23717f",
+      "sha256": "d66503835d5ad2e5cd4d580200df9dfbf311ba92ae1c84d123cde9aacbfd9015",
       "sprite": [
         0,
         0,
@@ -10010,7 +10010,7 @@
       "fileVersion": "",
       "file": "machines/minimal/ALM-G1.syx",
       "image": "machines/minimal/ALM-G1.png",
-      "fileHash": "26c10d05b3477706929dff59a7ad047c7c52170bf946e35e448988c635e124d3",
+      "fileHash": "cd63237cd0184aace5bc4a2fc08530e6626e1040d4f813e66da20e29e7ee5bd0",
       "originalSlot": 12
     },
     {
