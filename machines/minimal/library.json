@@ -243,6 +243,18 @@
       "Natural minor"
     ]
   },
+  "FM1-00": {
+    "title": "Two-Operator FM Mono Synth",
+    "type": "Synth",
+    "keywords": [
+      "FM",
+      "Phasenmodulation",
+      "AHD",
+      "LFO",
+      "presets",
+      "mono"
+    ]
+  },
   "LPG-01": {
     "title": "Steady State Fate SSG Mono Low Pass Gate",
     "type": "Filter",

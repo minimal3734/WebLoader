@@ -146,6 +146,20 @@
     },
     "cycleNote": "U2 only. All three fields report the MKI mean. Include the load of EXP-U1 and leave room for extra voices."
   },
+  "FM1-00": {
+    "summary": "One track, two sine operators. Shape volume, carrier pitch, FM index, modulator pitch and feedback independently. Each has an envelope and a sine LFO with separate envelopes for rate and depth.",
+    "setup": "Select PRE and turn VAL to load a sound. Try KICK at PTCH 8 or WAVE at 28. Trigger a note, then select MOLV and raise DEC for a longer bright attack. Knobs keep their last displayed values when switching targets. Moving one can cause a jump. Edits are lost on DSP initialization.",
+    "controls": {
+      "PTCH": "Tunes both operators. Loading a preset keeps this setting.",
+      "ATK": "Time to reach peak modulation. Set to 0 for an immediate attack.",
+      "HOLD": "Time at the peak. For all three times, 60 gives about 46 ms, 90 about 370 ms and 120 about 3 s.",
+      "DEC": "Time to return to LEVL. Set CALV level to 0 for a fading note.",
+      "LEVL": "Base value. For CAFQ and MOFQ, 64 gives unison and 16 steps equal one octave.",
+      "DPTH": "Envelope amount. Below 64 lowers the value, above 64 raises it. At 64 the envelope has no effect.",
+      "PAR": "Select CALV for volume, CAFQ for carrier pitch, MOLV for FM index, MOFQ for modulator pitch or FBLV for feedback. The next two positions after each select its LFO rate and depth. PRE (15) selects presets.",
+      "VAL": "On PRE, turn to 0 INIT, 1 KICK, 2 BASS, 3 DONK, 4 BELL, 5 METL, 6 REED or 7 WAVE. Higher slots are unused. On other targets, 0–8 select attack/decay pairs LL, LE, LG, EL, EE, EG, GL, GE, GG. L is linear. E and G are opposite curves. E gives a fast initial decay."
+    }
+  },
   "LPG-01": {
     "summary": "Filter cutoff and volume decay together. Use STRK for the attack and TIMB and SHPE to color the sound. DEC at 127 holds the gate open.",
     "setup": "Place the gate after the source. Set the source LEVEL to 0 and trigger both tracks together.",

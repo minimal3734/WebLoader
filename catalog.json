@@ -11236,6 +11236,128 @@
       "originalSlot": 11
     },
     {
+      "name": "DEV FM1-00",
+      "id": "dev.66a62741d240ddfa8ce14adf028",
+      "category": "FM1",
+      "label": "00",
+      "version": "0.1",
+      "mdsVersion": "1.1",
+      "bytes": 3736,
+      "programWords": 1028,
+      "imports": 2,
+      "xWords": 63,
+      "yWords": 63,
+      "cycles": {
+        "mkii": 2712,
+        "mkiDram": 2712,
+        "mkiSram": 2712
+      },
+      "contentId": "a8146dc70950bec50908d19c30039e8b335844ca80589f363616157eda21a62e",
+      "sha256": "150b418adfe98f2cf0baef5149a77fcf173f912066acefd2e18ff11f2e57bc78",
+      "sprite": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parameters": [
+        {
+          "name": "PTCH",
+          "default": 32,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "ATK",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "HOLD",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DEC",
+          "default": 98,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "LEVL",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "DPTH",
+          "default": 115,
+          "min": 0,
+          "max": 127
+        },
+        {
+          "name": "PAR",
+          "default": 15,
+          "min": 0,
+          "max": 15
+        },
+        {
+          "name": "VAL",
+          "default": 0,
+          "min": 0,
+          "max": 127
+        }
+      ],
+      "title": "Two-Operator FM Mono Synth",
+      "type": "Synth",
+      "keywords": [
+        "FM",
+        "Phasenmodulation",
+        "AHD",
+        "LFO",
+        "presets",
+        "mono"
+      ],
+      "code": "FM1-00",
+      "key": "minimal/FM1-00.syx",
+      "manufacturer": "minimal",
+      "fileVersion": "",
+      "file": "machines/minimal/FM1-00.syx",
+      "image": "machines/minimal/FM1-00.png",
+      "fileHash": "503a6178790200f132cd3768cbe43f0543b62ce59c4371b1a6968960d1316179",
+      "originalSlot": 1
+    },
+    {
       "name": "DEV LPG-01",
       "id": "dev.f228787b1378ee6b40806b95080",
       "category": "LPG",

@@ -1,6 +1,6 @@
 # Machinedrum WebLoader
 
-Browse 223 MDS User Machines by seven authors, view their descriptions, and load them into
+Browse 224 MDS User Machines by seven authors, view their descriptions, and load them into
 **MDX X.20** over WebMIDI. The **Wavetables** view supports
 individual tables and original sample packs for WTB-03, WTB-04, EXP-T and EXP-U.
 
@@ -15,7 +15,7 @@ individual tables and original sample packs for WTB-03, WTB-04, EXP-T and EXP-U.
 The app runs in your browser. GitHub Pages serves the static files; MIDI
 access stays on the device running the browser.
 
-**Development builds.** Of the 49 machines by **minimal**, 48 are Quick
+**Development builds.** Of the 50 machines by **minimal**, 49 are Quick
 builds. Most use average MKI cycle counts, which can understate peak DSP
 load. Check the [development notes](machines/minimal/README.md#development-status)
 and back up affected slots before testing.
@@ -234,7 +234,7 @@ search keywords. Include common aliases and local spellings where useful.
 It checks for missing or unused entries and rebuilds `catalog.json`, preserving
 package names, content IDs, hashes and image paths.
 
-The 49 machines by **minimal** are an [MDLab development snapshot](machines/minimal/README.md).
+The 50 machines by **minimal** are an [MDLab development snapshot](machines/minimal/README.md).
 Their cards explain each knob alongside its range and default value. Scroll
 to the bottom for the reported DSP cycles for MKII, MKI DRAM and MKI SRAM.
 

@@ -1,6 +1,6 @@
 # minimal · MDLab
 
-This set contains 49 MDS 1.1 User Machines for MDX X.20-C. Choose
+This set contains 50 MDS 1.1 User Machines for MDX X.20-C. Choose
 **minimal** under **Author** or search by title, original module, keyword
 or MD code. Open a card for setup and a row for each knob. The small
 numbers below the knob name give its raw range. **Start** shows the raw
@@ -13,6 +13,8 @@ can exceed these declarations, especially with extra voices or effects.
 The library uses descriptive titles. The MD still shows the short code.
 
 ## Using the machines
+
+**[FM1-00](FM1-00.png)** uses a single track. Select PRE and turn VAL to 0–7 for INIT, KICK, BASS, DONK, BELL, METL, REED or WAVE. Edits are volatile.
 
 The order below refers to adjacent kit tracks. The destination U slots are
 independent. Select a different free slot for each machine you intend to use.
@@ -205,8 +207,8 @@ track memory and leave both UW recording slots free.
 
 These are development builds. The current NOI-03 is the r0007
 noise gate test. NOI-04 r0005 passed MDLab DSP certification. The other
-48 entries are Quick builds. DSP checks do not establish firmware or
-hardware compatibility. For 45 machines, MDLab reports the measured
+49 entries are Quick builds. DSP checks do not establish firmware or
+hardware compatibility. For 46 machines, MDLab reports the measured
 MKI mean in all three cycle fields. Peak load can be higher, especially
 with additional voices and effects. NOI-03 and NOI-04 retain their separate
 cycle fields. Back up affected slots before testing on hardware.
