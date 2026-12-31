@@ -147,17 +147,19 @@
     "cycleNote": "U2 only. All three fields report the MKI mean. Include the load of EXP-U1 and leave room for extra voices."
   },
   "FM1-00": {
-    "summary": "One track, two sine operators. Shape volume, carrier pitch, FM index, modulator pitch and feedback independently. Each has an envelope and a sine LFO with separate envelopes for rate and depth.",
-    "setup": "Select PRE and turn VAL to load a sound. Try KICK at PTCH 8 or WAVE at 28. Trigger a note, then select MOLV and raise DEC for a longer bright attack. Knobs keep their last displayed values when switching targets. Moving one can cause a jump. Edits are lost on DSP initialization.",
+    "summary": "Two sine operators, five envelopes and five sine LFOs with envelopes for rate and depth. Start a pattern, select RBAS, then turn VAL to audition bass sounds. Try seed 39 at PTCH 19.",
+    "setup": "PAR selects a page. Only a change of VAL loads a sound. If the number already matches, turn away and back. The display retains old knob values when switching pages. Moving a knob can cause a jump.",
+    "trackMemoryNote": "R1 and R2 stay free. Each track holds 32 volatile slots. DSP initialization clears them and all edits. To recreate a random sound, note the family, VAL and PTCH.",
+    "cycleNote": "The MKI mean appears in all three fields. Changing sounds can briefly cost more. The isolated MKI editor test reached 7,560 cycles during mutation.",
     "controls": {
-      "PTCH": "Tunes both operators. Loading a preset keeps this setting.",
-      "ATK": "Time to reach peak modulation. Set to 0 for an immediate attack.",
-      "HOLD": "Time at the peak. For all three times, 60 gives about 46 ms, 90 about 370 ms and 120 about 3 s.",
-      "DEC": "Time to return to LEVL. Set CALV level to 0 for a fading note.",
-      "LEVL": "Base value. For CAFQ and MOFQ, 64 gives unison and 16 steps equal one octave.",
-      "DPTH": "Envelope amount. Below 64 lowers the value, above 64 raises it. At 64 the envelope has no effect.",
-      "PAR": "Select CALV for volume, CAFQ for carrier pitch, MOLV for FM index, MOFQ for modulator pitch or FBLV for feedback. The next two positions after each select its LFO rate and depth. PRE (15) selects presets.",
-      "VAL": "On PRE, turn to 0 INIT, 1 KICK, 2 BASS, 3 DONK, 4 BELL, 5 METL, 6 REED or 7 WAVE. Higher slots are unused. On other targets, 0–8 select attack/decay pairs LL, LE, LG, EL, EE, EG, GL, GE, GG. L is linear. E and G are opposite curves. E gives a fast initial decay."
+      "PTCH": "Tunes both operators. Loading a sound preserves pitch.",
+      "ATK": "Time to peak. On MUT and EVOL, controls changes to operator tuning and pitch envelopes.",
+      "HOLD": "Time at the peak. On MUT and EVOL, controls changes to envelope times.",
+      "DEC": "Time back to LEVL. On MUT and EVOL, controls changes to FM index and feedback.",
+      "LEVL": "Base value. For CAFQ and MOFQ, 64 is unison and 16 steps are one octave. On MUT and EVOL, sets the amount of LFO variation.",
+      "DPTH": "Envelope amount around 64. On MUT and EVOL, sets overall variation. On SAVE, choose slot 0–31 with VAL, then turn DPTH up to 127 to overwrite it.",
+      "PAR": "CALV volume, CAFQ carrier pitch, MOLV FM index, MOFQ modulator pitch, FBLV feedback. Each is followed by LFO rate and depth. PRE selects factory sounds. USR recalls slots 0–31. On KEEP, move VAL to store in the first free slot once per visit. A full bank stays unchanged.",
+      "VAL": "PRE 0–7 selects INIT, KICK, BASS, DONK, BELL, METL, REED or WAVE. RAND mixes families. RKIK, RBAS, RPRC, RBEL, RKEY, RTEX and RWLD each offer seeds 0–127. Turn VAL on MUT for variations of one source, EVOL to build on each result, or UNDO to revert one change. On envelope pages 0–8 select LL, LE, LG, EL, EE, EG, GL, GE, GG for attack and decay."
     }
   },
   "LPG-01": {

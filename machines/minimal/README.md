@@ -14,7 +14,19 @@ The library uses descriptive titles. The MD still shows the short code.
 
 ## Using the machines
 
-**[FM1-00](FM1-00.png)** uses a single track. Select PRE and turn VAL to 0–7 for INIT, KICK, BASS, DONK, BELL, METL, REED or WAVE. Edits are volatile.
+**[FM1-00](FM1-00.png)** r0002 is a single-track FM synth. Start a pattern,
+set PTCH to 19, choose RBAS and turn VAL to 39. To keep it, select KEEP
+and move VAL once. The first free slot is 0 on a fresh instance. Select
+USR and move VAL to 0 to hear it again. KEEP never overwrites a sound.
+For an explicit overwrite choose SAVE, select slot 0–31, then turn DPTH
+up to 127. The DSP clears all 32 user slots on initialization.
+
+RAND mixes seven families. In each family, VAL 0–127 selects a repeatable
+seed. Try RKIK 17, RBAS 39, RPRC 65, RBEL 53, RKEY 27, RTEX 82 and RWLD 91.
+MUT varies a fixed source until you leave the page. EVOL varies each result
+in turn. Adjust ATK for pitch, HOLD for times, DEC for tone, LEVL for motion
+and DPTH for overall strength, then move VAL. On UNDO turn VAL to restore
+the previous sound. PRE 0–7 retains the original factory presets.
 
 The order below refers to adjacent kit tracks. The destination U slots are
 independent. Select a different free slot for each machine you intend to use.

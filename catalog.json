@@ -11237,23 +11237,23 @@
     },
     {
       "name": "DEV FM1-00",
-      "id": "dev.66a62741d240ddfa8ce14adf028",
+      "id": "dev.84396b98d84db8e854b11d3197a",
       "category": "FM1",
       "label": "00",
-      "version": "0.1",
+      "version": "0.2",
       "mdsVersion": "1.1",
-      "bytes": 3736,
-      "programWords": 1028,
-      "imports": 2,
-      "xWords": 63,
-      "yWords": 63,
+      "bytes": 11476,
+      "programWords": 3467,
+      "imports": 3,
+      "xWords": 64,
+      "yWords": 64,
       "cycles": {
-        "mkii": 2712,
-        "mkiDram": 2712,
-        "mkiSram": 2712
+        "mkii": 2722,
+        "mkiDram": 2722,
+        "mkiSram": 2722
       },
-      "contentId": "a8146dc70950bec50908d19c30039e8b335844ca80589f363616157eda21a62e",
-      "sha256": "150b418adfe98f2cf0baef5149a77fcf173f912066acefd2e18ff11f2e57bc78",
+      "contentId": "74e08795d9df1995cf129b3567cd0452f9598181a5773d2295e1dbbafe9a4a97",
+      "sha256": "16935b2bb828e2f4d025ec1d7c44bf5f88bf8a0fa141ac3524af24896c8ba079",
       "sprite": [
         0,
         0,
@@ -11329,7 +11329,7 @@
           "name": "PAR",
           "default": 15,
           "min": 0,
-          "max": 15
+          "max": 29
         },
         {
           "name": "VAL",
@@ -11354,7 +11354,7 @@
       "fileVersion": "",
       "file": "machines/minimal/FM1-00.syx",
       "image": "machines/minimal/FM1-00.png",
-      "fileHash": "503a6178790200f132cd3768cbe43f0543b62ce59c4371b1a6968960d1316179",
+      "fileHash": "3cd925fcb0c365489d50fe496b4576faafcdc4d72479a2cb7015b423ac21c11b",
       "originalSlot": 1
     },
     {

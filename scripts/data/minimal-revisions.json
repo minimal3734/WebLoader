@@ -66,10 +66,10 @@
     "sysex_sha256": "985b3f9b4e07cf8cbdf4887e8d7f5080f2fcf5e52c77977f52dc62874ade6d16"
   },
   "FM1-00": {
-    "revision": "r0001",
+    "revision": "r0002",
     "slot": 1,
     "certified": false,
-    "sysex_sha256": "503a6178790200f132cd3768cbe43f0543b62ce59c4371b1a6968960d1316179"
+    "sysex_sha256": "3cd925fcb0c365489d50fe496b4576faafcdc4d72479a2cb7015b423ac21c11b"
   },
   "LPG-01": {
     "revision": "r0005",
