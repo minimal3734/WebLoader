@@ -9873,23 +9873,23 @@
     },
     {
       "name": "DEV ALM-G1",
-      "id": "dev.4469414d396c1e0ffc073c78e82",
+      "id": "dev.9c66ab9295baba0e66546fed3ec",
       "category": "ALM",
       "label": "G1",
-      "version": "0.7",
+      "version": "0.8",
       "mdsVersion": "1.1",
-      "bytes": 28308,
-      "programWords": 8843,
+      "bytes": 32020,
+      "programWords": 10031,
       "imports": 7,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 3533,
-        "mkiDram": 3533,
-        "mkiSram": 3533
+        "mkii": 3558,
+        "mkiDram": 3558,
+        "mkiSram": 3558
       },
-      "contentId": "30f2e8b7fc1da55b437523e9331bc4ee06e6fecfde1cd746b0eb13334f736fcc",
-      "sha256": "6fa2fc5707b76600f503010d8932f802da4a7409ecf7d590d1e541691a032955",
+      "contentId": "c33230365276c65df41226d7000b0033169ae3b78944cf5cae752af07614f99f",
+      "sha256": "87cb21159f6bda28c7fe662b5702a977f7943eba5700d800c54d42d23b6f2ef2",
       "sprite": [
         0,
         0,
@@ -9965,7 +9965,7 @@
           "name": "PAR",
           "default": 0,
           "min": 0,
-          "max": 6
+          "max": 14
         },
         {
           "name": "MOTF",
@@ -10010,7 +10010,7 @@
       "fileVersion": "",
       "file": "machines/minimal/ALM-G1.syx",
       "image": "machines/minimal/ALM-G1.png",
-      "fileHash": "1b59d87736cc615d01b7b8d48d883258e95330820a3abb7f2bc2ab7620d25e8b",
+      "fileHash": "42408397701b3b571085af9d64a64d2928aa430b82c3e6038dffbba9812f8de1",
       "originalSlot": 12
     },
     {

@@ -113,7 +113,7 @@ Loading the machine itself leaves the samples unchanged.
 ### ALM-G Paraphonic FM
 
 Select **ALM-G1** and **Queue 2 machines**. The original targets are U12
-and U13. Check both destinations before loading. Put [G1 v0.7, r0017](ALM-G1.png)
+and U13. Check both destinations before loading. Put [G1 v0.8, r0021](ALM-G1.png)
 on the left and [G2 v0.2, r0002](ALM-G2.png) immediately to its right.
 Use cooperative memory and set G2 to TONAL. Trigger G2 on step 1 and G1
 on every step. Set the G2 track LEVEL to 0 when listening to G1 directly.
@@ -168,12 +168,39 @@ from before the first +. Use it before editing another row.
 **Groups.** EXPR (DIM 10) groups VOIC, LEVL, INDX, RATI, FDBK and GROV.
 EXPR RAND edits base values, ATK, DEC, CURV and ENVD. Both + and −
 leave LFRQ and LDEP intact. ALL RAND (DIM 9) also edits PTCH, CHRD
-and LFOs. Both preserve the hit pattern and ignore PAR. AMT 1–16
-sets the range. AMT 17–24 shares one to eight sets across the selection.
+and LFOs. Both preserve the hit pattern. With PAR 0–6 the original
+group RAND works as before. AMT 1–16 sets the range. AMT 17–24 shares one to eight sets across the selection.
 A single − restores the selected group and steps from before the first +.
 Do this before another pattern edit, a recall or a motif switch. Keep G2 active.
 For other functions PAR 0 selects the base value. SHFT, REV and PERM
 at PAR 0 move hits, rests and the corresponding modulation together.
+
+**Sound families.** Start with TRIG RAND, AMT 10, SIZE 8 and +.
+Switch to EXPR RAND, set SIZE 16 and turn PAR past LDEP to 8. At AMT 16
+each + gives the clave a new percussion kit. Try PAR 7 for bass or 10 for
+noise. One − restores your original selection even after changing families.
+
+| PAR | Family | Typical sound |
+| --- | --- | --- |
+| 7 | Bass | Low octaves and simple ratios |
+| 8 | Percussion | Kicks, toms, rims and ticks with short pitch sweeps |
+| 9 | Texture | Moving ratios with swelling or inverted envelopes |
+| 10 | Noise | Rough FM bursts with high feedback |
+| 11 | Metallic | Inharmonic bells and ringing bars |
+| 12 | Pluck | Fast attacks with short, pitched tails |
+| 13 | Pad | Gradual attacks, slow decays and gentle movement |
+| 14 | Glitch | Broken accents, octave leaps and sharp ratio changes |
+
+With PAR 7–14, AMT 1–16 blends from the values before the first + toward
+a fresh sound in the family. AMT 16 takes the full sound. AMT 17–24
+shares one to eight complete sounds, giving priority to audible steps.
+Each family combines eight starting sounds with variations in colour,
+decay and curvature. ALL also varies harmony and LFO motion.
+In EXPR only percussion changes the pitch envelope. Rolling another
+family or using − restores that envelope on the selected steps. EXPR
+preserves pitch steps, chord shapes and all LFO controls.
+Use PAR 0–6 again for individual sound edits and group operations
+such as SHFT. The numeric family choices add no new display labels.
 
 **FEEL.** Turn − for timing and + for accents. The latter scales differences
 in level, volume decay, FM depth, FM decay and feedback depth. At 0 these use neutral values,
@@ -193,8 +220,8 @@ and five LFOs. For a fixed modulator select TUNE and VOIC, then move +.
 Move − for Ratio. TUNE and CHRD set the signed fine offset in cents.
 
 Both machines are Quick builds, untested on hardware. Try an empty kit
-first. The pair averaged about 8,602 cycles per block in a short five-voice
-MKI DRAM simulation. Group edits reached 39,530 cycles in testing.
+first. The pair averaged about 8,630 cycles per block in a short five-voice
+MKI DRAM simulation. Group edits reached 41,968 cycles in testing.
 Actual peaks can be higher.
 
 ### Four-Channel Stereo Ducking Mixer
