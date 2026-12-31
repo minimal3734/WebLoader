@@ -1,18 +1,18 @@
 {
   "ALM-G1": {
-    "summary": "Version 0.8 adds sound families to EXPR and ALL RAND. Choose PAR 7–14 and move +. Start with EXPR, PAR 8, AMT 16 and SIZE 16 for a percussion kit.",
+    "summary": "Version 0.9 adds TONE on DIM 11. Try TONE RAND with PAR 8, AMT 16 and SIZE 16 for new percussion colours that keep your pitch envelopes and ratios.",
     "setup": "Load G2 v0.2 directly to the right in cooperative memory mode. Trigger G2 on step 1 and G1 on every step. Move − once at defaults for five Funk Bass hits.",
     "controls": {
-      "-": "TRIG RAND clears step edits and loads a base figure. SAVE a copy first. In EXPR or ALL RAND, − restores the selection from before the first +.",
+      "-": "TRIG RAND clears step edits and loads a base figure. SAVE a copy first. In group RAND, − restores the selection from before the first +.",
       "+": "Move + for a fresh draw. In group RAND, AMT 1–16 sets how strongly the family shapes each sound. AMT 17–24 shares 1–8 sounds.",
-      "DIM": "EXPR keeps notes, chords and LFOs. Percussion adds pitch sweeps. ALL can also change notes, chords and LFOs.",
-      "FUNC": "FROM + sets the first step to SIZE. FEEL − scales timing. FEEL + scales accents, FM and feedback depth. Both start at 64.",
+      "DIM": "TONE RAND varies LEVL, INDX, FDBK and GROV. EXPR adds RATI, VOIC and percussion pitch sweeps. ALL can also change notes, chords and LFOs.",
+      "FUNC": "FROM + sets the first step to SIZE. FEEL − scales timing and + scales accents. Tuning is on FUNC 14 without a label. See G2.",
       "AMT": "TRIG RAND selects figures 1–32. Try 10 clave, 13 funk or 25–32 dubstep. For group RAND, choose a family with PAR.",
       "SIZE": "Selection length. After FROM +, set SIZE again for the edit. TRIG RAND uses SIZE as the hit count.",
-      "PAR": "EXPR or ALL RAND uses 7 bass, 8 percussion, 9 texture, 10 noise, 11 metallic, 12 pluck, 13 pad, 14 glitch. Use 0–6 for regular edits.",
+      "PAR": "Group RAND uses 7 bass, 8 percussion, 9 texture, 10 noise, 11 metallic, 12 pluck, 13 pad, 14 glitch. Use 0–6 for regular edits.",
       "MOTF": "Eight volatile motifs. SAVE + stores a copy and − recalls it. Keep G2 active. A kit cannot restore these edits."
     },
-    "cycleNote": "Quick build, untested on hardware. One-voice MKI mean in all fields. Five voices averaged 8,630 cycles for the pair. Group edits reached 41,968 in tests. Try an empty kit."
+    "cycleNote": "Quick build, untested on hardware. One-voice MKI mean in all fields. Five voices averaged 8,630 cycles for the pair. Group edits reached 42,800 in tests. Try an empty kit."
   },
   "ALM-G2": {
     "summary": "The 2:1 donk starts in MONO with a short, bright attack and a round bass tail. Switch CHRD for up to five voices. The voices share the envelopes and LFOs of each step.",
@@ -27,7 +27,7 @@
       "CHRD": "Choose MONO for bass or 9TH for five voices. Values 14–27 transpose a fixed shape in parallel.",
       "LEN": "Length of the internal pattern. Every new chord restarts its envelopes and sine LFOs. Rests let them continue."
     },
-    "cycleNote": "MKI average in all three fields. Allow extra load for G1. On G1 v0.8 choose TUNE and VOIC. Move + for Fixed or − for Ratio. TUNE and CHRD set fine tuning in cents via ± AMT."
+    "cycleNote": "MKI average in all three fields. On G1 v0.9 select FUNC 14 (TUNE) and VOIC. Move + for Fixed or − for Ratio. Use CHRD with FUNC 14 for fine tuning in cents via ± AMT."
   },
   "DCR-01": {
     "summary": "A short delay on one side widens a mono signal. Sweep TIME from 0 to 22 ms to move from a centered sound to a wide stereo image.",

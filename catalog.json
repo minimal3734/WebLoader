@@ -9873,23 +9873,23 @@
     },
     {
       "name": "DEV ALM-G1",
-      "id": "dev.9c66ab9295baba0e66546fed3ec",
+      "id": "dev.8edfd20b13803d51dbd9c8361b9",
       "category": "ALM",
       "label": "G1",
-      "version": "0.8",
+      "version": "0.9",
       "mdsVersion": "1.1",
-      "bytes": 32020,
-      "programWords": 10031,
+      "bytes": 32400,
+      "programWords": 10153,
       "imports": 7,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 3558,
-        "mkiDram": 3558,
-        "mkiSram": 3558
+        "mkii": 3559,
+        "mkiDram": 3559,
+        "mkiSram": 3559
       },
-      "contentId": "c33230365276c65df41226d7000b0033169ae3b78944cf5cae752af07614f99f",
-      "sha256": "87cb21159f6bda28c7fe662b5702a977f7943eba5700d800c54d42d23b6f2ef2",
+      "contentId": "b62d54ae8ccaed8ef6fc0eab2174c8060b83dd3bdc7be8cc14062bc3637f487e",
+      "sha256": "65c06824d883ff85fd989e235fe9b5187055a2c8f5845de1418c4a8f5b13f504",
       "sprite": [
         0,
         0,
@@ -9941,7 +9941,7 @@
           "name": "DIM",
           "default": 0,
           "min": 0,
-          "max": 10
+          "max": 11
         },
         {
           "name": "FUNC",
@@ -10010,7 +10010,7 @@
       "fileVersion": "",
       "file": "machines/minimal/ALM-G1.syx",
       "image": "machines/minimal/ALM-G1.png",
-      "fileHash": "42408397701b3b571085af9d64a64d2928aa430b82c3e6038dffbba9812f8de1",
+      "fileHash": "26c10d05b3477706929dff59a7ad047c7c52170bf946e35e448988c635e124d3",
       "originalSlot": 12
     },
     {

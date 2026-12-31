@@ -154,8 +154,8 @@ test('ALM-G1 queues the FM bank with matching defaults and original slots', () =
     ['-', '+', 'DIM', 'FUNC', 'AMT', 'SIZE', 'PAR', 'MOTF'],
     ['ROOT', 'QNTZ', 'RATI', 'INDX', 'TIME', 'FDBK', 'CHRD', 'LEN'],
   ]);
-  assert.deepEqual(pair.map(m => m.version), ['0.8', '0.2']);
-  assert.deepEqual(pair[0].parameters.map(p => p.max), [127, 127, 10, 14, 127, 16, 14, 8]);
+  assert.deepEqual(pair.map(m => m.version), ['0.9', '0.2']);
+  assert.deepEqual(pair[0].parameters.map(p => p.max), [127, 127, 11, 14, 127, 16, 14, 8]);
   assert.deepEqual(pair[1].parameters.map(p => p.default), [22, 2, 72, 2, 64, 0, 0, 16]);
 });
 

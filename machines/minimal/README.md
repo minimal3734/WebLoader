@@ -113,7 +113,7 @@ Loading the machine itself leaves the samples unchanged.
 ### ALM-G Paraphonic FM
 
 Select **ALM-G1** and **Queue 2 machines**. The original targets are U12
-and U13. Check both destinations before loading. Put [G1 v0.8, r0021](ALM-G1.png)
+and U13. Check both destinations before loading. Put [G1 v0.9, r0022](ALM-G1.png)
 on the left and [G2 v0.2, r0002](ALM-G2.png) immediately to its right.
 Use cooperative memory and set G2 to TONAL. Trigger G2 on step 1 and G1
 on every step. Set the G2 track LEVEL to 0 when listening to G1 directly.
@@ -165,10 +165,17 @@ from before the first +. Use it before editing another row.
 | EXPR | RAND | 2 | 16 | − | Restore the original five hits with their accents and envelopes |
 | ALL | RAND | 18 | 16 | + | Distribute two complete sets including pitch and chord |
 
-**Groups.** EXPR (DIM 10) groups VOIC, LEVL, INDX, RATI, FDBK and GROV.
+**TONE (DIM 11).** Use TONE RAND to keep a bass line in tune. It varies
+LEVL, INDX, FDBK and GROV, including ATK, DEC, CURV and ENVD for the
+first three. It leaves PTCH, CHRD, VOIC, RATI, pitch and ratio envelopes
+and all LFOs untouched. Existing pitch sweeps keep playing, even on PAR 8.
+A TONE − only restores the TONE rows. To undo a pitch sweep from EXPR,
+use EXPR −.
+
+**Other groups.** EXPR (DIM 10) groups VOIC, LEVL, INDX, RATI, FDBK and GROV.
 EXPR RAND edits base values, ATK, DEC, CURV and ENVD. Both + and −
 leave LFRQ and LDEP intact. ALL RAND (DIM 9) also edits PTCH, CHRD
-and LFOs. Both preserve the hit pattern. With PAR 0–6 the original
+and LFOs. All three groups preserve the hit pattern. With PAR 0–6 the original
 group RAND works as before. AMT 1–16 sets the range. AMT 17–24 shares one to eight sets across the selection.
 A single − restores the selected group and steps from before the first +.
 Do this before another pattern edit, a recall or a motif switch. Keep G2 active.
@@ -179,6 +186,8 @@ at PAR 0 move hits, rests and the corresponding modulation together.
 Switch to EXPR RAND, set SIZE 16 and turn PAR past LDEP to 8. At AMT 16
 each + gives the clave a new percussion kit. Try PAR 7 for bass or 10 for
 noise. One − restores your original selection even after changing families.
+For percussion without new pitch sweeps, choose TONE before the first +.
+TONE uses the same eight families and skips their ratio and voicing changes.
 
 | PAR | Family | Typical sound |
 | --- | --- | --- |
@@ -216,12 +225,13 @@ checkpoints are volatile and depend on G2 remaining active.
 PTCH, INDX, RATI, LEVL and FDBK. ENVD is bipolar. Set it with SET + or −.
 CURV 32 is linear. LFRQ 40 gives 4 Hz. G2 TIME scales attack and decay,
 leaving LFO rates alone. Every sounding chord restarts the five envelopes
-and five LFOs. For a fixed modulator select TUNE and VOIC, then move +.
-Move − for Ratio. TUNE and CHRD set the signed fine offset in cents.
+and five LFOs. **TUNE** appears as **FUNC 14** without a text label.
+Select FUNC 14 and VOIC, then move + for a fixed modulator or − for Ratio.
+With FUNC 14 and CHRD, ± sets the fine offset to ± AMT cents.
 
 Both machines are Quick builds, untested on hardware. Try an empty kit
 first. The pair averaged about 8,630 cycles per block in a short five-voice
-MKI DRAM simulation. Group edits reached 41,968 cycles in testing.
+MKI DRAM simulation. Group edits reached 42,800 cycles in testing.
 Actual peaks can be higher.
 
 ### Four-Channel Stereo Ducking Mixer
