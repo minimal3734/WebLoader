@@ -42,10 +42,10 @@
     "sysex_sha256": "e83b8e830d0c3800194f9eaff8a78e456f98c51b9305ee07dba37e7f7d74ee54"
   },
   "EXP-T1": {
-    "revision": "r0040",
+    "revision": "r0006",
     "slot": 7,
     "certified": false,
-    "sysex_sha256": "3df7874e76c8bae2b5a51303402181e848a1e96064542969e511a3a77949f3e6"
+    "sysex_sha256": "d883a539c802f86486f62a55540ea0ab6733a84aeacc1bdb5246f1a5140fe058"
   },
   "EXP-T2": {
     "revision": "r0012",

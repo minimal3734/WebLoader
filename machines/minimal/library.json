@@ -156,7 +156,15 @@
       "TMBR",
       "SEL",
       "Masks",
-      "BEAT"
+      "BEAT",
+      "Envelopes",
+      "ATK",
+      "FATK",
+      "FDEC",
+      "FENV",
+      "PATK",
+      "PDEC",
+      "PENV"
     ]
   },
   "EXP-T2": {

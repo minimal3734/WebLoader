@@ -10686,23 +10686,23 @@
     },
     {
       "name": "DEV EXP-T1",
-      "id": "dev.639cb0d0b8f901981f203d140a0",
+      "id": "dev.3953e5baa479ba3cbfc865a5d17",
       "category": "EXP",
       "label": "T1",
       "version": "0.1",
       "mdsVersion": "1.1",
-      "bytes": 24516,
-      "programWords": 7643,
-      "imports": 13,
+      "bytes": 27016,
+      "programWords": 8419,
+      "imports": 17,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 2657,
-        "mkiDram": 2657,
-        "mkiSram": 2657
+        "mkii": 2705,
+        "mkiDram": 2705,
+        "mkiSram": 2705
       },
-      "contentId": "04802dfc2e8506fb1847e4b75b11460156e84561310f549fe6f7cab2d112d8f3",
-      "sha256": "2d39707e8c0057dde87912fe9bc41d985e6f09f2c0e460a422445571fe8b7c1f",
+      "contentId": "7f655809311671eda6c14bddd432213b0629100e88fc1d6bc49075434e91c985",
+      "sha256": "26fd562ee6f16ba5cde56425c8a5785a26d990dce1552907ef1f414718ce2653",
       "sprite": [
         0,
         0,
@@ -10754,7 +10754,7 @@
           "name": "DIM",
           "default": 0,
           "min": 0,
-          "max": 10
+          "max": 17
         },
         {
           "name": "FUNC",
@@ -10810,7 +10810,15 @@
         "TMBR",
         "SEL",
         "Masks",
-        "BEAT"
+        "BEAT",
+        "Envelopes",
+        "ATK",
+        "FATK",
+        "FDEC",
+        "FENV",
+        "PATK",
+        "PDEC",
+        "PENV"
       ],
       "code": "EXP-T1",
       "key": "minimal/EXP-T1.syx",
@@ -10818,7 +10826,7 @@
       "fileVersion": "",
       "file": "machines/minimal/EXP-T1.syx",
       "image": "machines/minimal/EXP-T1.png",
-      "fileHash": "3df7874e76c8bae2b5a51303402181e848a1e96064542969e511a3a77949f3e6",
+      "fileHash": "d883a539c802f86486f62a55540ea0ab6733a84aeacc1bdb5246f1a5140fe058",
       "originalSlot": 7
     },
     {

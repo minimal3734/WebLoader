@@ -87,19 +87,19 @@
     "cycleNote": "G2 only. All fields show the MKI mean. Count G1 and the source separately."
   },
   "EXP-T1": {
-    "summary": "Monophonic wavetable sequencer with 32 rhythm profiles, step masks and triplets. Each motif has 16 steps with six value offsets per step.",
+    "summary": "Monophonic wavetable sequencer with 32 rhythm profiles. Give each step its own volume attack, pitch bend and wavetable sweep.",
     "setup": "Use cooperative memory with EXP-T2 immediately to the right. Trigger T1 on every step and T2 on step 1. Load a WTB-03 pack in UW ROM1.",
     "controls": {
       "-": "Either direction applies −. TRIG RAND recalls the basic rhythm with its accents and timing. FEEL sets timing directly.",
       "+": "Either direction applies +. The default TRIG RAND generates a five-hit Funk Bass variation. FEEL sets accent depth.",
-      "DIM": "TRIG, PTCH, LEVL, DEC, POS, WAVE and GROV. ARTI groups accents and timing. TMBR groups POS and WAVE. EXPR keeps pitch. ALL includes it.",
+      "DIM": "TRIG, PTCH, LEVL, DEC, POS, WAVE, GROV, then ARTI, TMBR, EXPR and ALL. DIM 11–17 add ATK, FATK, FDEC, FENV, PATK, PDEC and PENV. Only ALL includes the envelopes.",
       "FUNC": "RAND, MOVE, SHFT, SPRD, SMTH, REV, SORT, PERM, TRPL, SAVE and CLIP plus FEEL. In FEEL, 0 removes offsets, 64 preserves them and 127 nearly doubles them.",
       "AMT": "32 TRIG RAND profiles. Value RAND reaches the full range at 16. 17–24 distribute one to eight sets. 25–32 keep eight.",
       "SIZE": "Selection or paste length. TRIG RAND sets the hit count across the loop or within the mask.",
       "SEL": "1–16 start at a step. 17–24 select fixed grids. 25–32 select hits, rests or values above or below the active mean.",
       "MOTF": "Select one of 16 drafts. In SAVE, + stores and − recalls a snapshot. All motif memory is volatile."
     },
-    "cycleNote": "T1 only. All three fields report the MKI mean with LPG off. Editing can cost more. Add T2 separately."
+    "cycleNote": "T1 only. The MKI mean excludes LPG and modulation. A moving POS used about 8,155 cycles per block in a DSP test. Group edits can cost much more. Start with few tracks."
   },
   "EXP-T2": {
     "summary": "Voice controls for EXP-T1. The bank holds motifs 7–16 and the clipboard. It also passes the mono voice to the next neighbour.",

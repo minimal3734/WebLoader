@@ -66,7 +66,7 @@
   },
   "browser_reference_fixture": {
     "path": "tests/fixtures/catalog-reference.json",
-    "sha256": "72e1a8844fb6f0424de9cbf83113aa7fc947508ba65adfde7921a468da0c53bb",
+    "sha256": "c4119d6dc3f3932b323ed0d4e93801e7e943372e90e21ecceda8756c2c4f947e",
     "source": "Python mdlab.protocol reference hashes, content IDs and word counts for 224 machines"
   },
   "github_pages": {
@@ -209,15 +209,15 @@
     "machine_count": 50,
     "source_pins": {
       "path": "scripts/data/minimal-revisions.json",
-      "sha256": "a08d8153bdb3309ab1f696497937fc30366eae1a12de8803c223a8101a4e3e66"
+      "sha256": "14d5890b0e92fe410520a4691f4111e70eb5b001902a65c3b189a554a3485414"
     },
     "metadata": {
       "path": "machines/minimal/library.json",
-      "sha256": "02a4fed15c50ca57c46e0bced1228d5540a747a1f30c9a49356e49b5f5e86526"
+      "sha256": "b288ba3433f801b63d885ac809ac9d3c187fe40c259af3aaa3262ef141ac104b"
     },
     "guides": {
       "path": "scripts/data/minimal-guides.json",
-      "sha256": "1c1bc048fbe606ee339eee60ec0c766e800e97efaded339a3da38e0cfcd2b09e"
+      "sha256": "c592af4b859646eb462edaf7affaa5dcb556ac055e28234a1a8c09eb56a68305"
     },
     "license": {
       "path": "machines/minimal/RVB-05.LICENSE.txt",
@@ -234,7 +234,12 @@
     "card_tools": {
       "playwright": "1.62.1",
       "chrome": "159.0.8154.113",
-      "fonts": "Windows Arial and Consolas"
+      "fonts": "Windows Arial and Consolas",
+      "EXP-T1": {
+        "playwright": "1.62.1",
+        "chromium": "156.0.8078.79",
+        "fonts": "Liberation Sans and DejaVu Sans Mono"
+      }
     }
   },
   "wtb_wavetables": {

@@ -55,10 +55,13 @@ The reference covers 24 profiles and per-step PAN, HOLD and GROV.
 
 **EXP-T** · [Function reference](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-T.html) · [Print PDF](EXP-T.pdf) · [EXP-T1 card](EXP-T1.png) · [EXP-T2 card](EXP-T2.png)
 
-T1 r0040 and T2 r0012 combine a monophonic wavetable voice with 32 rhythm
-profiles and 16 selection masks. T1 advances on normal track trigs. T2 belongs
-immediately to its right. The reference covers each SEL mask, the DIM matrix
-and the separate timing and accent controls in FEEL.
+The EXP-T1 envelope update (cloud build r0006, following r0040) works
+with the existing T2 r0012 on the next track to the right. T1 advances on
+normal track trigs. DIM 11–17 add volume attack, pitch and position envelopes
+to each step. ALL now includes all seven new rows. For a first sweep, see
+[Step envelopes](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-T.html#env).
+Moving POS takes about three times the DSP load of a steady tone in offline
+tests. Start with few tracks. This Quick build has not been hardware tested.
 
 **EXP-U** · [Function reference](https://minimal3734.github.io/WebLoader/machines/minimal/EXP-U.html) · [Print PDF](EXP-U.pdf) · [EXP-U1 card](EXP-U1.png) · [EXP-U2 card](EXP-U2.png)
 
