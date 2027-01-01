@@ -1,7 +1,7 @@
 {
   "ALM-G1": {
-    "summary": "Version 0.10 keeps GROV on each step during TONE, EXPR and ALL edits. Use GROV (DIM 8) for timing changes. TRIG RAND loads the timing of the new figure.",
-    "setup": "Load G2 v0.2 directly to the right in cooperative memory mode. Trigger G2 on step 1 and G1 on every step. Move − once at defaults for five Funk Bass hits.",
+    "summary": "Version 0.11 adds two unison sounds. Select MONO, 2 or 3 on G2 CHRD. Each oscillator has its own FM pair. All share the pitch envelope, timing and LFOs.",
+    "setup": "Load G2 v0.3 directly to the right in cooperative memory mode. Trigger G2 on step 1 and G1 on every step. Move − once at defaults for five Funk Bass hits.",
     "controls": {
       "-": "TRIG RAND clears step edits and loads a base figure. SAVE a copy first. In group RAND, − restores the selection from before the first +.",
       "+": "Move + for a fresh draw. In group RAND, AMT 1–16 sets how strongly the family shapes each sound. AMT 17–24 shares 1–8 sounds.",
@@ -12,10 +12,10 @@
       "PAR": "Group RAND uses 7 bass, 8 percussion, 9 texture, 10 noise, 11 metallic, 12 pluck, 13 pad, 14 glitch. Use 0–6 for regular edits.",
       "MOTF": "Eight volatile motifs. SAVE + stores a copy and − recalls it. Keep G2 active. A kit cannot restore these edits."
     },
-    "cycleNote": "Quick build, untested on hardware. One-voice MKI mean in all fields. Five voices averaged 8,630 cycles for the pair. Group edits reached 41,310 in tests. Try an empty kit."
+    "cycleNote": "Quick build, untested on hardware. One-voice MKI mean in all fields. Five voices averaged 8,658 cycles for the pair. Group edits reached 39,990 in tests. Try an empty kit."
   },
   "ALM-G2": {
-    "summary": "The 2:1 donk starts in MONO with a short, bright attack and a round bass tail. Switch CHRD for up to five voices. The voices share the envelopes and LFOs of each step.",
+    "summary": "Load G1 v0.11 with G2 v0.3. To keep older CHRD locks, leave 0 at MONO, add 2 to values 1–14 and add 4 to values 15–27.",
     "setup": "Queue ALM-G1 to load both machines. Place G2 directly to its right, set G2 to TONAL and trigger it on step 1. Set G2 track LEVEL to 0 when listening to G1 directly.",
     "controls": {
       "ROOT": "Key center. Lock ROOT, QNTZ and CHRD on matching G1 and G2 trigs for chord changes.",
@@ -24,7 +24,7 @@
       "INDX": "Modulator level. The donk starts at 2 and G1 adds a short envelope. Raise INDX for a brighter tail.",
       "TIME": "Scales attack and decay on all five targets. At 64 the stored times apply. Add 20 to double them. LFO speed stays independent.",
       "FDBK": "Modulator feedback, 0–63. TRIG RAND adds a brief rise that falls back to this value. At 52 or above it programs a dip.",
-      "CHRD": "Choose MONO for bass or 9TH for five voices. Values 14–27 transpose a fixed shape in parallel.",
+      "CHRD": "After MONO, 2 gives a gentle beat (±4 cents). 3 adds a centre voice and spreads the outer pair to ±11 cents. 16–31 are parallel shapes.",
       "LEN": "Length of the internal pattern. Every new chord restarts its envelopes and sine LFOs. Rests let them continue."
     },
     "cycleNote": "MKI average in all three fields. On G1 select FUNC 14 (TUNE) and VOIC. Move + for Fixed or − for Ratio. Use CHRD with FUNC 14 for fine tuning in cents via ± AMT."

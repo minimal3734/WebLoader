@@ -9873,23 +9873,23 @@
     },
     {
       "name": "DEV ALM-G1",
-      "id": "dev.ad286bb9dcd5689df38996a58ae",
+      "id": "dev.821353cae9f9355e3c346b9a3d8",
       "category": "ALM",
       "label": "G1",
-      "version": "0.10",
+      "version": "0.11",
       "mdsVersion": "1.1",
-      "bytes": 32320,
-      "programWords": 10127,
+      "bytes": 32496,
+      "programWords": 10183,
       "imports": 7,
       "xWords": 64,
       "yWords": 64,
       "cycles": {
-        "mkii": 3559,
-        "mkiDram": 3559,
-        "mkiSram": 3559
+        "mkii": 3586,
+        "mkiDram": 3586,
+        "mkiSram": 3586
       },
-      "contentId": "5bf43f4d0d728854dab76505ca5368713fe168f25d837faa9f203ba8fc23717f",
-      "sha256": "d66503835d5ad2e5cd4d580200df9dfbf311ba92ae1c84d123cde9aacbfd9015",
+      "contentId": "89ca6bc65856115c79dea5a2b391ff0c29a7f69a75aefdeeaa2a5081f3f0e6c3",
+      "sha256": "4c0fc43e59cbdf77bf4f1b3435a0510fb9f06e34003affd94a4fc7c9a1da9568",
       "sprite": [
         0,
         0,
@@ -10010,17 +10010,17 @@
       "fileVersion": "",
       "file": "machines/minimal/ALM-G1.syx",
       "image": "machines/minimal/ALM-G1.png",
-      "fileHash": "cd63237cd0184aace5bc4a2fc08530e6626e1040d4f813e66da20e29e7ee5bd0",
+      "fileHash": "ce39a295431e2c2e8958d5a2470febbdc42acb652a7d81945459ff60f3c41520",
       "originalSlot": 12
     },
     {
       "name": "DEV ALM-G2",
-      "id": "dev.048681e221a122f552efd01ca9c",
+      "id": "dev.ed9fb4193e222fb8a677e425dae",
       "category": "ALM",
       "label": "G2",
-      "version": "0.2",
+      "version": "0.3",
       "mdsVersion": "1.1",
-      "bytes": 836,
+      "bytes": 852,
       "programWords": 77,
       "imports": 0,
       "xWords": 12,
@@ -10030,8 +10030,8 @@
         "mkiDram": 479,
         "mkiSram": 479
       },
-      "contentId": "5a7794977f2e82501fa283c985ac340dfd2626bb2a48ac7ebad5d05a0e282431",
-      "sha256": "a7748d0cef5e5c82aadd7f894151ec06d42c0f27cc3125097072f509d6e9dfb2",
+      "contentId": "e840d2794f3bd9394202f1bf5dda408a32100e7b30e2aceb2320374a255281f0",
+      "sha256": "e688497b19d50f639c477396d9a49ff74f3de88b3d4cbb7cda0e31ccfd1bcb07",
       "sprite": [
         0,
         0,
@@ -10107,7 +10107,7 @@
           "name": "CHRD",
           "default": 0,
           "min": 0,
-          "max": 27
+          "max": 31
         },
         {
           "name": "LEN",
@@ -10146,7 +10146,7 @@
       "fileVersion": "",
       "file": "machines/minimal/ALM-G2.syx",
       "image": "machines/minimal/ALM-G2.png",
-      "fileHash": "05a2c14c03ff9a04e2091c4744ade2416571524cf796b3d14cf9244282862c40",
+      "fileHash": "f235851caa234de272f95e47b4ff696994991035229ff25421d7404e7a3163b2",
       "originalSlot": 13
     },
     {

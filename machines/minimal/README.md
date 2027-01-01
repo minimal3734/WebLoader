@@ -113,11 +113,32 @@ Loading the machine itself leaves the samples unchanged.
 ### ALM-G Paraphonic FM
 
 Select **ALM-G1** and **Queue 2 machines**. The original targets are U12
-and U13. Check both destinations before loading. Put [G1 v0.10, r0023](ALM-G1.png)
-on the left and [G2 v0.2, r0002](ALM-G2.png) immediately to its right.
+and U13. Check both destinations before loading. Put [G1 v0.11, r0024](ALM-G1.png)
+on the left and [G2 v0.3, r0003](ALM-G2.png) immediately to its right.
 Use cooperative memory and set G2 to TONAL. Trigger G2 on step 1 and G1
 on every step. Set the G2 track LEVEL to 0 when listening to G1 directly.
-The G2 v0.2 dump is unchanged.
+
+**Unison.** Turn G2 CHRD one or two steps above MONO. The display reads
+**2** for a pair at −4 and +4 cents and **3** for a centre oscillator
+with two more at −11 and +11 cents. Each has its own FM modulator and
+feedback. They play one note with shared envelopes, LFOs and octave shifts.
+In Ratio each modulator follows its carrier. In Fixed they share one frequency.
+Try a longer TIME to hear the beating.
+
+**Updating existing kits.** Load G1 v0.11 before or together with G2 v0.3.
+G1 v0.11 can also read G2 v0.2 with its original chord numbers. When switching
+to G2 v0.3, adjust CHRD on the kit and any parameter locks or MIDI automation.
+The first family now spans 0–15 and the parallel family spans 16–31.
+
+| G2 v0.2 | G2 v0.3 | Sound |
+| --- | --- | --- |
+| 0 | 0 | MONO |
+| 1–13 | 3–15 | FIF through CLST |
+| 14 | 16 | Parallel MONO |
+| 15–27 | 19–31 | Parallel FIF through CLST |
+
+Use values 1 and 2 for the new unisons, or 17 and 18 in the parallel family.
+G1 CHRD SET uses the same new numbers.
 
 **First pattern.** The default donk uses RATI 72 (2:1), INDX 2, TIME 64,
 FDBK 0 and CHRD MONO. A short FM envelope brightens the attack before
@@ -165,7 +186,7 @@ from before the first +. Use it before editing another row.
 | EXPR | RAND | 2 | 16 | − | Restore the original five hits with their accents and envelopes |
 | ALL | RAND | 18 | 16 | + | Distribute two complete sets including pitch and chord |
 
-**Timing.** In G1 v0.10, TONE, EXPR and ALL leave the GROV offset on each
+**Timing.** Since G1 v0.10, TONE, EXPR and ALL leave the GROV offset on each
 step intact. This includes RAND + and − across all eight sound families.
 Select GROV (DIM 8) to edit the offsets directly. For triplets use TRPL
 with GROV or TRIG. TRIG RAND still loads the timing of the new figure.
@@ -236,8 +257,8 @@ Select FUNC 14 and VOIC, then move + for a fixed modulator or − for Ratio.
 With FUNC 14 and CHRD, ± sets the fine offset to ± AMT cents.
 
 Both machines are Quick builds, untested on hardware. Try an empty kit
-first. The pair averaged about 8,630 cycles per block in a short five-voice
-MKI DRAM simulation. Group edits reached 41,310 cycles in testing.
+first. The pair averaged about 8,658 cycles per block in a short five-voice
+MKI DRAM simulation. Group edits reached 39,990 cycles in testing.
 Actual peaks can be higher.
 
 ### Four-Channel Stereo Ducking Mixer

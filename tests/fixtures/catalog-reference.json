@@ -435,13 +435,13 @@
     "words": 1020
   },
   "minimal/ALM-G1.syx": {
-    "hash": "d66503835d5ad2e5cd4d580200df9dfbf311ba92ae1c84d123cde9aacbfd9015",
-    "contentId": "5bf43f4d0d728854dab76505ca5368713fe168f25d837faa9f203ba8fc23717f",
-    "words": 10127
+    "hash": "4c0fc43e59cbdf77bf4f1b3435a0510fb9f06e34003affd94a4fc7c9a1da9568",
+    "contentId": "89ca6bc65856115c79dea5a2b391ff0c29a7f69a75aefdeeaa2a5081f3f0e6c3",
+    "words": 10183
   },
   "minimal/ALM-G2.syx": {
-    "hash": "a7748d0cef5e5c82aadd7f894151ec06d42c0f27cc3125097072f509d6e9dfb2",
-    "contentId": "5a7794977f2e82501fa283c985ac340dfd2626bb2a48ac7ebad5d05a0e282431",
+    "hash": "e688497b19d50f639c477396d9a49ff74f3de88b3d4cbb7cda0e31ccfd1bcb07",
+    "contentId": "e840d2794f3bd9394202f1bf5dda408a32100e7b30e2aceb2320374a255281f0",
     "words": 77
   },
   "minimal/DCR-01.syx": {
